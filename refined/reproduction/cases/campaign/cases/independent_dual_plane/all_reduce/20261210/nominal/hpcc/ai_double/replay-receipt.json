@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261210/nominal/hpcc/ai_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "4ae11d199cbb63c5bddfde65924c1021c6ef855b8a7e2fa834734d48af686e6c",
+    "qlen.txt": "f8706c3065f8f4432350e29a4ade8b27b937f2c13d3206efcefefd22c6dfef24",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "f621d70db83472bc1b07cb693883c1a888fe9f0e05446660c804cbcd25fbd7be"
+  },
+  "status": "PASSED"
+}

@@ -1,0 +1,17 @@
+{
+  "model": "nsu_proxy",
+  "traffic": "many_to_one",
+  "seed": 20261220,
+  "load": "high_bulk",
+  "logical_hosts": 16,
+  "planes": 1,
+  "offered_flows": 15,
+  "offered_bytes": 4456448,
+  "source_flow_sha256": "cb2c78791eae0a7672901ee7cc3fb0fd6149c9b83ad8bface5383e7baf54ec92",
+  "topology_sha256": "b0e98b1337e873322b57642cef73669f996192e802c2ba45a5b5b2f4106a8ef4",
+  "files": {
+    "expected.json": "4e8d919c50abfef1210093a75ab094378e236ca375cfe66c0a1130bb0bf561f9",
+    "flow.txt": "cb2c78791eae0a7672901ee7cc3fb0fd6149c9b83ad8bface5383e7baf54ec92",
+    "trace.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

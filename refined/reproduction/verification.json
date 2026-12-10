@@ -1,0 +1,11 @@
+{
+  "replayed_cases": 279,
+  "fresh_executions": 279,
+  "verified_cases_reused": 0,
+  "fct_queue_pfc_files_identical": 837,
+  "collective_event_logs_identical": 90,
+  "total_exact_file_matches": 927,
+  "different_raw_files": 0,
+  "clean_engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "status": "PASSED"
+}

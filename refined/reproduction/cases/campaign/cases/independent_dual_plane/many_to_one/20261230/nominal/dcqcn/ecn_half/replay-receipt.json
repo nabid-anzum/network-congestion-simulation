@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/many_to_one/20261230/nominal/dcqcn/ecn_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "2477bb8c300b2bd8379142b33ec58c7412cc6074c6bc12e434955e6fc474078d",
+    "qlen.txt": "d39a8e04b62b2ba334634eaf70e7ab075e8e70ff23e9594238d639dcfa003a18",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

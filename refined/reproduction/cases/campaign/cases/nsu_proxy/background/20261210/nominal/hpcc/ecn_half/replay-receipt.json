@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/nsu_proxy/background/20261210/nominal/hpcc/ecn_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "f4f422f0e05a80701d9f64ac3628a358542cab33a612881d8064de289acd5135",
+    "qlen.txt": "d3f6aa92850660b7cfce509c88aa0cf659d130cb1c344ba708d60351e5cc75dd",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/nsu_proxy/all_reduce/20261210/nominal/hpcc/ecn_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "9e916ed966725c43779bb10070b8f2cd4915381444205bedbb8fcb52967eea42",
+    "qlen.txt": "a62aeba44bae0cce3d8262ee11ffa4b7e10a4ac759a88ad5f14de9fac9481233",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "de648f4c8795b50f5ae16809a4cb17f6c6d3e4bede42a290ba0949b8af839f79"
+  },
+  "status": "PASSED"
+}

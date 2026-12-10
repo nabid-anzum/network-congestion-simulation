@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/background/20261220/nominal/hpcc/ai_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "24d4a889f713e442c356cd5dc7c2f15b70c57579b030048f6f42357e3f64af74",
+    "qlen.txt": "ca4d762bed093a13e8f1a5646fea6dca91acbdc4f7f07e8f81609e18cbcf594d",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

@@ -1,0 +1,16 @@
+{
+  "fresh_simulations": 6,
+  "offered_flows": 378,
+  "completed_flows": 378,
+  "queue_samples": 46081536,
+  "independent_switching_fabrics": 2,
+  "cross_plane_links": 0,
+  "single_rail_idle_plane_validation": "PASSED",
+  "flow_identity_validation": "PASSED",
+  "queue_histogram_validation": "PASSED",
+  "pfc_validation": "PASSED",
+  "physical_nsu_calibration": "NOT_ESTABLISHED",
+  "shared_host_resource_model": "NOT_IMPLEMENTED",
+  "statistical_scope": "supplemental_single_seed_feasibility",
+  "status": "PASSED"
+}

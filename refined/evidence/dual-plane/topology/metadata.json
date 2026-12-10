@@ -1,0 +1,19 @@
+{
+  "model": "independent_dual_plane",
+  "logical_hosts": 64,
+  "simulated_endpoints": 128,
+  "switches": 24,
+  "links": 192,
+  "connected_components": [
+    76,
+    76
+  ],
+  "cross_plane_links": 0,
+  "switch_ports_monitored": 256,
+  "link_speed_gbps": 100,
+  "link_delay_us": 1,
+  "oversubscription_per_plane": 2,
+  "shared_host_resource_model": false,
+  "routing_policy": "static_per_flow_rail_assignment",
+  "graph_validation": "PASSED"
+}

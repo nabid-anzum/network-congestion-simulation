@@ -1,0 +1,176 @@
+{
+  "author": "Nabid Anzum",
+  "title": "Simulating Network Congestion",
+  "figures": {
+    "short-flow-fct": {
+      "file": "figures/short-flow-fct.png",
+      "width": 1835,
+      "height": 1152
+    },
+    "overall-fct": {
+      "file": "figures/overall-fct.png",
+      "width": 1835,
+      "height": 1152
+    },
+    "mean-queue": {
+      "file": "figures/mean-queue.png",
+      "width": 1835,
+      "height": 1152
+    },
+    "peak-queue": {
+      "file": "figures/peak-queue.png",
+      "width": 1835,
+      "height": 1152
+    },
+    "collective-completion": {
+      "file": "figures/collective-completion.png",
+      "width": 1835,
+      "height": 864
+    },
+    "pfc-pauses": {
+      "file": "figures/pfc-pauses.png",
+      "width": 1620,
+      "height": 864
+    },
+    "heldout-tuning": {
+      "file": "figures/heldout-tuning.png",
+      "width": 1835,
+      "height": 936
+    }
+  },
+  "slides": [
+    {
+      "title": "Simulating Network Congestion",
+      "subtitle": "DCQCN, TIMELY and HPCC in ns-3",
+      "items": [
+        "Nabid Anzum",
+        "CSE 598 | North South University",
+        "Refined simulation and reproducibility study"
+      ]
+    },
+    {
+      "title": "Research objectives",
+      "items": [
+        "Compare three congestion-control algorithms.",
+        "Model a representative NSU cluster and a larger dual-plane network.",
+        "Measure short-flow FCT, queue occupancy and PFC pauses.",
+        "Evaluate ECN and sender rate-increase settings."
+      ]
+    },
+    {
+      "title": "Two network models",
+      "items": [
+        "NSU proxy: 16 hosts, 4 leaves, 2 spines.",
+        "Dual-plane: 64 logical hosts, 128 endpoints, 24 switches.",
+        "Two isolated switching fabrics with static rail assignment.",
+        "100 Gbps links, 1 us delay and 2:1 oversubscription per fabric."
+      ]
+    },
+    {
+      "title": "Congestion control and traffic",
+      "items": [
+        "DCQCN uses ECN feedback.",
+        "TIMELY uses round-trip delay.",
+        "HPCC uses in-band switch telemetry.",
+        "Workloads: synchronized all-reduce, incast and background."
+      ],
+      "sources": [
+        "https://doi.org/10.1145/2785956.2787484",
+        "https://doi.org/10.1145/2785956.2787510",
+        "https://doi.org/10.1145/3341302.3342085"
+      ]
+    },
+    {
+      "title": "Dependency-aware all-reduce",
+      "items": [
+        "Eight ranks per group; 14 communication phases.",
+        "Seven reduce-scatter and seven all-gather phases.",
+        "Each next phase waits for all eight transfers to complete.",
+        "5,460 campaign phase dependencies independently verified."
+      ]
+    },
+    {
+      "title": "Experimental design",
+      "items": [
+        "108 baseline cases across two networks and three workloads.",
+        "144 additional development tuning cases.",
+        "6 additional held-out tuning evaluations.",
+        "77,834 completed flows across all 258 campaign cases."
+      ]
+    },
+    {
+      "title": "Short-flow completion time",
+      "figure": "short-flow-fct",
+      "takeaway": "HPCC wins short-flow p95 in 12 of 12 matched baseline scenarios."
+    },
+    {
+      "title": "Overall tail completion time",
+      "figure": "overall-fct",
+      "takeaway": "DCQCN wins 9 scenarios; TIMELY wins 3."
+    },
+    {
+      "title": "Mean queue occupancy",
+      "figure": "mean-queue",
+      "takeaway": "HPCC has the lowest mean queue metric in all 12 scenarios."
+    },
+    {
+      "title": "Peak queue occupancy",
+      "figure": "peak-queue",
+      "takeaway": "HPCC has the lowest peak queue metric in all 12 scenarios."
+    },
+    {
+      "title": "PFC and rail distribution",
+      "figure": "pfc-pauses",
+      "takeaway": "All 258 refined cases recorded zero pauses; this figure is a separate feasibility test."
+    },
+    {
+      "title": "Collective completion time",
+      "figure": "collective-completion",
+      "takeaway": "DCQCN wins three conditions; TIMELY wins the high-bulk dual-plane condition."
+    },
+    {
+      "title": "Held-out tuning results",
+      "figure": "heldout-tuning",
+      "takeaway": "None of the three changed candidates satisfied every acceptance criterion."
+    },
+    {
+      "title": "Recommended baseline parameters",
+      "items": [
+        "ECN Kmin / Kmax: 400 / 1600.",
+        "DCQCN RATE_AI / RATE_HAI: 20 / 200 Mb/s.",
+        "TIMELY RATE_AI / RATE_HAI: 100 / 500 Mb/s.",
+        "HPCC RATE_AI / RATE_HAI: 40 / 40 Mb/s."
+      ]
+    },
+    {
+      "title": "Reproducibility",
+      "items": [
+        "1,146 successful executions, including repeats and tests.",
+        "258 refined cases independently audited.",
+        "279 supplemental clean-build replay cases.",
+        "927 exact supplemental measurement and event file matches."
+      ]
+    },
+    {
+      "title": "Limitations",
+      "items": [
+        "Actual NSU hardware and Project 6 measurements unavailable.",
+        "Static rail allocation; no shared host resource model.",
+        "Communication-only all-reduce; no numerical tensor reduction.",
+        "Three-seed descriptive evidence; external-machine replay untested."
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "items": [
+        "HPCC leads for short-flow latency and queue occupancy.",
+        "DCQCN and TIMELY lead for overall tail latency.",
+        "Retain baseline settings for all refined scenarios.",
+        "Source, results and reproduction: github.com/nabid-anzum/network-congestion-simulation"
+      ],
+      "sources": [
+        "https://github.com/alibaba-edu/High-Precision-Congestion-Control"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "case": "collective-tests/cases/nsu_proxy/hpcc/synchronized",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "8be8cf138db87895d19be74d61b1477a9deaec7defd2f864b99c3846bc0daf45",
+    "qlen.txt": "2cbeec47b42b3cb36c80a18dfc435e38002b21e36ee5e75b47476430b76a14b0",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "c694c16aa9aa85217a8b1294e27fa9b0fcccddb62c733f3688e100d8754f99b7"
+  },
+  "status": "PASSED"
+}

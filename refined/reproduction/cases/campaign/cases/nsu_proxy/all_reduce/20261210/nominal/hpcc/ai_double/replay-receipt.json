@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/nsu_proxy/all_reduce/20261210/nominal/hpcc/ai_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "1b4bd647253803cc9d3eede26222392328bea87d7b0a56689fdf5b014c27186b",
+    "qlen.txt": "a9f78580aa91a09aa2e4210e357953a823a42ba62c37f228bf92e96ee333293f",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "f75a0af73636ea339292cc8a86b6b26eb6e1d7f901df3ea8189b68f00c1b5365"
+  },
+  "status": "PASSED"
+}

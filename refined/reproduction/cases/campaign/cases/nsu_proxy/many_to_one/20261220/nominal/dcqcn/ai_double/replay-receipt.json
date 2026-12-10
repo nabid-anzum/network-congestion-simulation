@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/nsu_proxy/many_to_one/20261220/nominal/dcqcn/ai_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "4d7fb82ad221b7b9945b4e7b69a95a181a16e0cddd1765aebe682c93f385629d",
+    "qlen.txt": "5125a11bc918e1a1b94899533283ca93e871002e265ef755dc2ad51d8867e490",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

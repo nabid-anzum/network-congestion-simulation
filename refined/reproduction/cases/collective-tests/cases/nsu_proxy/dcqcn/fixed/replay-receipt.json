@@ -1,0 +1,10 @@
+{
+  "case": "collective-tests/cases/nsu_proxy/dcqcn/fixed",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "79cf9a8d14e878329ff0e5482dffd5c9178f300a0ff7bba72ee5e8f6d722c0cf",
+    "qlen.txt": "289bf30a2cc29fc5f3b1a6812913c85bdd9510e151b505474b8359ade59dfca6",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/background/20261220/nominal/dcqcn/ai_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "af4d68a1c17e7adb2b454e0f08c6b4a17a935aa0b3035c25412f36389bd7e718",
+    "qlen.txt": "1f99806ad2a63ab5893a5d6a704f2bde9192d5b6836186651fb4a77997e060de",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

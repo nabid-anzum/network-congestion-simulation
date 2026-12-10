@@ -1,0 +1,21 @@
+{
+  "model": "independent_dual_plane",
+  "traffic": "all_reduce",
+  "seed": 20261220,
+  "load": "nominal",
+  "logical_hosts": 64,
+  "planes": 2,
+  "offered_flows": 896,
+  "offered_bytes": 146800640,
+  "source_flow_sha256": null,
+  "topology_sha256": "65241a2388aab96f1bf49ef8e4c83aba5aaeaa2be9b3fc282ce72b2a0a688bf9",
+  "files": {
+    "collective-plan.txt": "824fcc07e870641f3c5a0cea980e6fcfc4f3f911b14d1dc5a077de20f63c8e74",
+    "empty-flow.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "expected.json": "9b0932acee3bbf0fac4afec272bd9f59bf9975c6bbce080ce0940276ae925d59",
+    "fixed-flow.txt": "14d4980204926821000d0d3852467e0965de3ba61e7cbffd50f5936ffa6c60bb",
+    "logical-flows.csv": "f6c069b926e63679cc16cde1fe241ecc3f536a01f177fc5006937052f10b81ea",
+    "trace.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "workload-metadata.json": "6f83f95a1b4b33670d279c398a532b90710510f22b46cc856584db869c0a5581"
+  }
+}

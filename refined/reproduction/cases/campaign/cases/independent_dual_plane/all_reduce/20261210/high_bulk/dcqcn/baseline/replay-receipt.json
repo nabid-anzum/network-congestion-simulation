@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261210/high_bulk/dcqcn/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "9873577a7d3ad2cd9f62ed5e6087f23fbac8760e752756fb65cb5adb8423ee6a",
+    "qlen.txt": "86da40a870a4374a2244ecdbb5b24e07fe19a894fc17bea1beb696a47c56318f",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "03c5ec4638f013c604fcf117650384d248c9aa81ad5ffcd06a2514b90863bade"
+  },
+  "status": "PASSED"
+}

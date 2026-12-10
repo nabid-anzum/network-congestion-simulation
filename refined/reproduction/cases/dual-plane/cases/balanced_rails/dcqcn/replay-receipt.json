@@ -1,0 +1,10 @@
+{
+  "case": "dual-plane/cases/balanced_rails/dcqcn",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "5f122f142b9248367cf7fc8665c973f1d5cf4f586329d71b803797beef14b3d5",
+    "qlen.txt": "0927a973eb666db53f3e0562249bd938226b24101c223c17ea3ae9d76a395ff7",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

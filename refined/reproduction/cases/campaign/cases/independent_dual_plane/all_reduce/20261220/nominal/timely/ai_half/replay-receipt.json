@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261220/nominal/timely/ai_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "dd78e6689b01d39efbd4ba57d03110b32e6c31466d18e8bbcd029aacb43d8154",
+    "qlen.txt": "931bc406a12d4fdc727e43fdfb16374e6603abd4069db84f2d78f5cdef987b79",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "93452a02fff247a5b35b159efcb24cfb05d2bcbfab80abbf1454bd1badf0e46c"
+  },
+  "status": "PASSED"
+}

@@ -1,0 +1,34 @@
+{
+  "model": "nsu_proxy",
+  "seed": 20261210,
+  "logical_hosts": 16,
+  "rails": 1,
+  "groups": [
+    [
+      12,
+      15,
+      5,
+      1,
+      13,
+      11,
+      0,
+      8
+    ],
+    [
+      4,
+      6,
+      2,
+      10,
+      3,
+      14,
+      7,
+      9
+    ]
+  ],
+  "phases_per_group": 14,
+  "transfers": 224,
+  "offered_bytes": 36700160,
+  "fixed_phase_gap_ns": 60000,
+  "synchronized_phase_gap_ns": 1,
+  "communication_only": true
+}

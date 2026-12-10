@@ -1,0 +1,30 @@
+--- original/scratch/third.cc
++++ modified/scratch/third.cc
+@@ -791,7 +791,7 @@
+ 				std::string v;
+ 				conf >> v;
+ 				trace_output_file = v;
+-				if (argc > 2)
++				if (argc == 3)
+ 				{
+ 					trace_output_file = trace_output_file + std::string(argv[2]);
+ 				}
+@@ -1282,6 +1282,7 @@
+ 	}
+ 
+ 	FILE *trace_output = fopen(trace_output_file.c_str(), "w");
++	MscRequire(trace_output != NULL, "Cannot open trace output file");
+ 	if (enable_trace)
+ 		qbb.EnableTracing(trace_output, trace_nodes);
+ 
+@@ -1315,8 +1316,8 @@
+ 			}
+ 	}
+ 
+-	if (argc > 2) {
+-		MscRequire(argc == 4, "Expected plan and event paths");
++	MscRequire(argc <= 4, "Unexpected arguments");
++	if (argc == 4) {
+ 		MscInitialize(argv[2], argv[3]);
+ 	}
+ 

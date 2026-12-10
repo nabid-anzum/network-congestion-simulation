@@ -1,0 +1,62 @@
+{
+  "identity": {
+    "model": "independent_dual_plane",
+    "traffic": "background",
+    "algorithm": "dcqcn",
+    "seed": 20261210,
+    "load": "nominal",
+    "profile": "ecn_half",
+    "input_receipt_sha256": "89ef06a2e12d647142902d198e09e955bfb997ca6b85954ab73fd928ea15f85e",
+    "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d"
+  },
+  "parameters": {
+    "KMIN_MAP": "1 100000000000 200",
+    "KMAX_MAP": "1 100000000000 800",
+    "RATE_AI": "20Mb/s",
+    "RATE_HAI": "200Mb/s"
+  },
+  "metrics": {
+    "offered_flows": 512,
+    "completed_flows": 512,
+    "offered_bytes": 174063616,
+    "short_fct_p95_us": 81.382,
+    "overall_fct_p95_us": 425.639,
+    "collective_mean_us": null,
+    "collective_max_us": null,
+    "groups": 0,
+    "completed_phases": 0,
+    "dependency_checks": 0,
+    "phase_overlaps": 0,
+    "pfc_pause_frames": 0,
+    "pfc_resume_frames": 0,
+    "queue_samples": 7680256,
+    "queue_mean_bin_kb": 4.608279593805206,
+    "queue_p95_bin_kb": 0,
+    "queue_peak_bin_kb": 1309,
+    "status": "PASSED",
+    "model": "independent_dual_plane",
+    "traffic": "background",
+    "algorithm": "dcqcn",
+    "seed": 20261210,
+    "load": "nominal",
+    "profile": "ecn_half",
+    "input_receipt_sha256": "89ef06a2e12d647142902d198e09e955bfb997ca6b85954ab73fd928ea15f85e",
+    "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+    "ecn_kmin": 200,
+    "ecn_kmax": 800,
+    "rate_ai": "20Mb/s",
+    "rate_hai": "200Mb/s",
+    "plane_a_flows": 256,
+    "plane_b_flows": 256,
+    "runtime_seconds": 4.402
+  },
+  "files": {
+    "completed-flows.csv": "d63cd362080a6b6fae84fd16499ea49aff5ff23a49dbd34fc088cc9db41535ce",
+    "config.txt": "f3e754c3b21a0c8fcbbd765af85e023bf71a2c46be740fb685572114d982ae83",
+    "fct.txt": "3f90e07842ef004da5678ea1e3ed6b1e3d7b2021c2fd01c81696fff7f8dcdf01",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "qlen.txt": "a024c038c4d72be91bd712b49e052bbea986fec4102e8ab14acd764b2a271751",
+    "simulation.log": "e444a7d94020407a16b8dcb99513c806eef48152f62a07a56fca22c73d967e2c",
+    "trace.bin": "b426f55da9717cbe7da9ac2b1ccf7e615f8b8a1442d499e9c2e999c5ca20627d"
+  }
+}

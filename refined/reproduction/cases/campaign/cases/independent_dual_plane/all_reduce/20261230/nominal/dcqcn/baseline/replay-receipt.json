@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261230/nominal/dcqcn/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "3a6eafd228c25eec0ac69eca59907cf3e62b35cd9f4bea23aff1e69a1bcf11f6",
+    "qlen.txt": "1773f17e87b7d2df5adbe3e43a42a157b1bbe21a24cb4cb9f81cd6d1d4a88830",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "7de51461ad356762a27f617fa62c041d57fb49f28c11cace9088ad4a79dea118"
+  },
+  "status": "PASSED"
+}

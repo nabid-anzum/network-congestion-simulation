@@ -1,0 +1,42 @@
+{
+  "public_report": {
+    "pages": 15,
+    "rendered_pages": 15,
+    "identity_validation": "PASSED",
+    "student_id_included": false,
+    "human_visual_review": "PENDING"
+  },
+  "private_report": {
+    "pages": 15,
+    "rendered_pages": 15,
+    "identity_validation": "PASSED",
+    "student_id_included": true,
+    "human_visual_review": "PENDING"
+  },
+  "public_presentation": {
+    "slides": 17,
+    "speaker_notes": 17,
+    "aspect_ratio": "16:9",
+    "xml_validation": "PASSED",
+    "slide_bounds_validation": "PASSED",
+    "identity_validation": "PASSED",
+    "student_id_included": false,
+    "actual_slide_rendering": "NOT_PERFORMED",
+    "human_visual_review": "PENDING"
+  },
+  "private_presentation": {
+    "slides": 17,
+    "speaker_notes": 17,
+    "aspect_ratio": "16:9",
+    "xml_validation": "PASSED",
+    "slide_bounds_validation": "PASSED",
+    "identity_validation": "PASSED",
+    "student_id_included": true,
+    "actual_slide_rendering": "NOT_PERFORMED",
+    "human_visual_review": "PENDING"
+  },
+  "png_figures": 7,
+  "svg_figures": 7,
+  "public_student_id_exclusion": "PASSED",
+  "status": "PASSED"
+}

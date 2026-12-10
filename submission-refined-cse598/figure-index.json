@@ -1,0 +1,37 @@
+{
+  "short-flow-fct": {
+    "file": "figures/short-flow-fct.png",
+    "width": 1835,
+    "height": 1152
+  },
+  "overall-fct": {
+    "file": "figures/overall-fct.png",
+    "width": 1835,
+    "height": 1152
+  },
+  "mean-queue": {
+    "file": "figures/mean-queue.png",
+    "width": 1835,
+    "height": 1152
+  },
+  "peak-queue": {
+    "file": "figures/peak-queue.png",
+    "width": 1835,
+    "height": 1152
+  },
+  "collective-completion": {
+    "file": "figures/collective-completion.png",
+    "width": 1835,
+    "height": 864
+  },
+  "pfc-pauses": {
+    "file": "figures/pfc-pauses.png",
+    "width": 1620,
+    "height": 864
+  },
+  "heldout-tuning": {
+    "file": "figures/heldout-tuning.png",
+    "width": 1835,
+    "height": 936
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/background/20261220/nominal/timely/ai_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "3311db5c06bd7796c55d3f235423ca414278c954653667e2cc2cc8fc361b7515",
+    "qlen.txt": "d95d59a7f47c00f2843b9b3020d14a11692dbbb92b8d22deed22188c9182339d",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

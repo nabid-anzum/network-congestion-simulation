@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261210/nominal/timely/ecn_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "4131a74803e031eab0d5778d39b365683a273b5ea965aacee873a20f88db0c6e",
+    "qlen.txt": "da4889b801999f66d4c4b4c1ffd9ad7d012e9ba056e044186b4cda020fbaf084",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "82b80c177197add6fc56d0069981d8211daf68c430bb1460857da0c4ef35d37f"
+  },
+  "status": "PASSED"
+}

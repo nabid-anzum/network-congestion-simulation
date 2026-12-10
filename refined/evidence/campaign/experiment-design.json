@@ -1,0 +1,52 @@
+{
+  "models": [
+    "nsu_proxy",
+    "independent_dual_plane"
+  ],
+  "traffic_patterns": [
+    "all_reduce",
+    "many_to_one",
+    "background"
+  ],
+  "algorithms": [
+    "dcqcn",
+    "timely",
+    "hpcc"
+  ],
+  "seeds": [
+    20261210,
+    20261220,
+    20261230
+  ],
+  "development_seeds": [
+    20261210,
+    20261220
+  ],
+  "heldout_seed": 20261230,
+  "loads": [
+    "nominal",
+    "high_bulk"
+  ],
+  "profiles": [
+    "baseline",
+    "ecn_half",
+    "ecn_double",
+    "ai_half",
+    "ai_double"
+  ],
+  "planned_baselines": 108,
+  "planned_extra_development_runs": 144,
+  "maximum_extra_heldout_runs": 36,
+  "minimum_tuning_improvement_pct": 1,
+  "guardrail_maximum_ratio": 1.1,
+  "heldout_scope": "excluded_from_current_parameter_selection",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "helper_source_sha256": "a652939ad0dfc3b653d213fbf98900f78fdbed96bff3b08e97165f4e848a8e4e",
+  "runner_sha256": "e38d0e8c8bbe1e210e5d72dc0b17de5c7e8ca9238da16963098c92d7991780fd",
+  "queue_monitoring_window_ns": [
+    1997000000,
+    2000000000
+  ],
+  "all_reduce": "completion_dependent_14_phase_ring",
+  "rail_policy": "static_flow_assignment"
+}

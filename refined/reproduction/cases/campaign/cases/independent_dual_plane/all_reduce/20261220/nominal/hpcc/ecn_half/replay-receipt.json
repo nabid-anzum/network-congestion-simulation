@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261220/nominal/hpcc/ecn_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "9df54dcf8bf04349fa4608d27e5844d3adc918ba3e9ff1da646c194f9afcd7d4",
+    "qlen.txt": "5529d0ea3018611bd965100ee6ce1f335220a9a202ad89b8052ccfb91e371047",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "ef24849d6618189305a15614cc6181ff0c67e2898727555d6d5d14c98c2972b7"
+  },
+  "status": "PASSED"
+}

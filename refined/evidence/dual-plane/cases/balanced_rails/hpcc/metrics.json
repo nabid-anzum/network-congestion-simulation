@@ -1,0 +1,22 @@
+{
+  "algorithm": "hpcc",
+  "profile": "balanced_rails",
+  "offered_flows": 63,
+  "completed_flows": 63,
+  "short_flows": 16,
+  "short_fct_p95_us": 195.101,
+  "overall_fct_p95_us": 891.53,
+  "queue_mean_bin_kb": 0.8967020109746342,
+  "queue_p95_bin_kb": 0,
+  "queue_peak_bin_kb": 1997,
+  "queue_samples": 7680256,
+  "pfc_pause_frames": 0,
+  "pfc_resume_frames": 0,
+  "plane_a_flows": 32,
+  "plane_b_flows": 31,
+  "plane_a_peak_queue": 1997,
+  "plane_b_peak_queue": 1969,
+  "plane_a_pfc_pauses": 0,
+  "plane_b_pfc_pauses": 0,
+  "status": "PASSED"
+}

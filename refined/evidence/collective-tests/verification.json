@@ -1,0 +1,17 @@
+{
+  "fresh_simulations": 15,
+  "original_mode_regression_simulations": 3,
+  "regression_raw_files_identical": 9,
+  "all_reduce_simulations": 12,
+  "synchronized_simulations": 6,
+  "all_reduce_offered_flows": 6720,
+  "all_reduce_completed_flows": 6720,
+  "synchronized_dependency_checks": 390,
+  "synchronized_phase_overlaps": 0,
+  "all_reduce_queue_samples": 51841728,
+  "collective_completion_verification": "PASSED",
+  "communication_only_model": true,
+  "physical_nsu_calibration": "NOT_ESTABLISHED",
+  "statistical_scope": "single_seed_supplemental_tests",
+  "status": "PASSED"
+}

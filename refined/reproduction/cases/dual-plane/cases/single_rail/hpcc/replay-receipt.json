@@ -1,0 +1,10 @@
+{
+  "case": "dual-plane/cases/single_rail/hpcc",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "d722aee62d943be5eb25988d4294dd354e67b4e2fa4352f3d62cbd7fc0336ece",
+    "qlen.txt": "ece489336876de581d54e43a0e65413b60d11e7faf09457931901ecf5d95acec",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

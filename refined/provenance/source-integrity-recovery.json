@@ -1,0 +1,13 @@
+{
+  "diagnosis": "verified_line_ending_normalization",
+  "original_catalog_source_sha256": "e70bbb971f89ebc352487742da5eae6c2e47c7f68a688a37ed7a35dc92b82393",
+  "corrected_original_source_sha256": "6f62abfe2d62399752444b3794db25fd7438342bdd338272b4d6b9458714a0a9",
+  "modified_source_sha256": "a78ade0b9251b11be8d098b0abd2b3f5447fe1350a5f1728300bba18e8f00f6e",
+  "archive_source_member": "simulation/scratch/third.cc",
+  "accepted_original_matches_archive": true,
+  "modified_source_unchanged": true,
+  "experiment_catalog_cases_unchanged": true,
+  "reference_measurements_unchanged": true,
+  "independent_audit_reused": true,
+  "status": "PASSED"
+}

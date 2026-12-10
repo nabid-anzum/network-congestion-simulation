@@ -1,0 +1,11 @@
+{
+  "case": "collective-tests/cases/nsu_proxy/dcqcn/synchronized",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "14ef2f5b148c0c7c856ac0599dbacabb90569f8ce4e7466c0c105a0bc9469b60",
+    "qlen.txt": "e292659fad931f2820c72dcca6e4abe8035f9cd3cbf7b11012c8994a43d9ad16",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "5361d5133558351639320aefcf0b795027a7879fa2ce1cbae37fbd2045745677"
+  },
+  "status": "PASSED"
+}

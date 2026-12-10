@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/many_to_one/20261230/nominal/timely/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "116e80c7e1bba61bd31548a65f099b84def6d3917858b4f3a073ff2d032e6b5a",
+    "qlen.txt": "86295cb9c787206477a7e8e695157488b1f5a949a7a2a58a7bca7089aae0b4e6",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

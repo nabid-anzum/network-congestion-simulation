@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/many_to_one/20261210/nominal/hpcc/ecn_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "c501a3bed566f4b3110f778b5ab0846d25db7dbf0fbb6cbef82e9c1f410ae71b",
+    "qlen.txt": "efcb1fed12007fadeee496e537d59197b3884c917ce6a7ef01337b8b3586d0d7",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

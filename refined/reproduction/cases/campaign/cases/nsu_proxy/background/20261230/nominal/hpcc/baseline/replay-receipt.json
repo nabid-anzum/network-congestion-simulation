@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/nsu_proxy/background/20261230/nominal/hpcc/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "d15239a357c34dbbee28cd752cf049f0ef7973cd497192efd316b4bd397193ba",
+    "qlen.txt": "fa75517d8f2ddaec7ae407dfa64283204b8101645b855e3b117792bd6443e482",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

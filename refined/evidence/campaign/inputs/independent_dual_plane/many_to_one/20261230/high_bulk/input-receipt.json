@@ -1,0 +1,17 @@
+{
+  "model": "independent_dual_plane",
+  "traffic": "many_to_one",
+  "seed": 20261230,
+  "load": "high_bulk",
+  "logical_hosts": 64,
+  "planes": 2,
+  "offered_flows": 63,
+  "offered_bytes": 19005440,
+  "source_flow_sha256": "cedd4f3ddde6e8aab45be29586e959dd590aac601de7fc5613f8d16f4ba4889e",
+  "topology_sha256": "65241a2388aab96f1bf49ef8e4c83aba5aaeaa2be9b3fc282ce72b2a0a688bf9",
+  "files": {
+    "expected.json": "96e1f591d63806b5e4dde9ad74c103c52f0e11c975b685b77ad29e15311a64a5",
+    "flow.txt": "0bb7836ea35182b3df7923d2f272827548b66d17709779b18a7d202affdc8277",
+    "trace.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

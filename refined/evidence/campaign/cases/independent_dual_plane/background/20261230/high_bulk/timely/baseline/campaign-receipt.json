@@ -1,0 +1,62 @@
+{
+  "identity": {
+    "model": "independent_dual_plane",
+    "traffic": "background",
+    "algorithm": "timely",
+    "seed": 20261230,
+    "load": "high_bulk",
+    "profile": "baseline",
+    "input_receipt_sha256": "725f56f5fdf92478e80dbb5dc8308dd9ff84c256b50e6b41f9d2d6f38623bbf1",
+    "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d"
+  },
+  "parameters": {
+    "KMIN_MAP": "1 100000000000 400",
+    "KMAX_MAP": "1 100000000000 1600",
+    "RATE_AI": "100Mb/s",
+    "RATE_HAI": "500Mb/s"
+  },
+  "metrics": {
+    "offered_flows": 512,
+    "completed_flows": 512,
+    "offered_bytes": 257949696,
+    "short_fct_p95_us": 194.737,
+    "overall_fct_p95_us": 330.6,
+    "collective_mean_us": null,
+    "collective_max_us": null,
+    "groups": 0,
+    "completed_phases": 0,
+    "dependency_checks": 0,
+    "phase_overlaps": 0,
+    "pfc_pause_frames": 0,
+    "pfc_resume_frames": 0,
+    "queue_samples": 7680256,
+    "queue_mean_bin_kb": 16.471874114612845,
+    "queue_p95_bin_kb": 0,
+    "queue_peak_bin_kb": 3125,
+    "status": "PASSED",
+    "model": "independent_dual_plane",
+    "traffic": "background",
+    "algorithm": "timely",
+    "seed": 20261230,
+    "load": "high_bulk",
+    "profile": "baseline",
+    "input_receipt_sha256": "725f56f5fdf92478e80dbb5dc8308dd9ff84c256b50e6b41f9d2d6f38623bbf1",
+    "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+    "ecn_kmin": 400,
+    "ecn_kmax": 1600,
+    "rate_ai": "100Mb/s",
+    "rate_hai": "500Mb/s",
+    "plane_a_flows": 256,
+    "plane_b_flows": 256,
+    "runtime_seconds": 6.094
+  },
+  "files": {
+    "completed-flows.csv": "90b31e670fb068a33a8db5d92757ec4be33faa8dafbcc1304315eacbfda9ea7b",
+    "config.txt": "84a06e17e4978fee203588c0181d96744273de4f9744a2f56a51a698759c05e5",
+    "fct.txt": "184f5aa8125c498cfa27107e37d72d6f110900da7a2e1b1ea6afa482cb508127",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "qlen.txt": "d55d479654ece2ebcfde825ddcf07318fa7f485e82a90eefbc1eb88a9b06a748",
+    "simulation.log": "82d499995d05aa3f081ebad920f7ef1f9a8b9273f70d8e6fa3f8cd168da598fb",
+    "trace.bin": "b426f55da9717cbe7da9ac2b1ccf7e615f8b8a1442d499e9c2e999c5ca20627d"
+  }
+}

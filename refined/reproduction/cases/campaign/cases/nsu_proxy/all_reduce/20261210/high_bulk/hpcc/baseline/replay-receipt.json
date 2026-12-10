@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/nsu_proxy/all_reduce/20261210/high_bulk/hpcc/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "758483007565f677f703d80d436ab380e36daf802b3dd29633cc8df83b958c4f",
+    "qlen.txt": "37f2b529f5538c444233cdd6c6d89040d01be11f1b78ce0c6312f0e98c53dc7e",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "0621566ee62d54e3898c5703c029b5c18cedd266091cf9b9756e2515b51093bc"
+  },
+  "status": "PASSED"
+}

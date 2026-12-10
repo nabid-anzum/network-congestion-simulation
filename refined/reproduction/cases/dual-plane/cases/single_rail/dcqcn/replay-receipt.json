@@ -1,0 +1,10 @@
+{
+  "case": "dual-plane/cases/single_rail/dcqcn",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "38aebb17f02cc4852f29fd770cf4e8c9c91320984631508fb32a140a03f202e6",
+    "qlen.txt": "fd277c7f5fa5ce52ef7eb991dad120e9a905ddd258c777d5978f23a7e6af62db",
+    "pfc.txt": "ca0fcbcc8054febf7bfe9089ad6c458d90d6caf9299ddbca0c9e2fc1fe135b8e"
+  },
+  "status": "PASSED"
+}

@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/nsu_proxy/all_reduce/20261210/nominal/hpcc/ai_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "784948edce7d1aaf91eac0ba999122efbff7741931ffa841cfae7b9a3802e29b",
+    "qlen.txt": "dd6de1b9abc110d59368d1259b553345651ef5786990b4d3623c44f47c993747",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "5b9ac8c20e4fc0da02c2ddccb20794ea3604712814d5ee2ef43d148753e3a281"
+  },
+  "status": "PASSED"
+}

@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/background/20261230/nominal/hpcc/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "044a372107da4aebf1543f4a42fdfc386bfa880f1a592e546558cf3ad9a4422d",
+    "qlen.txt": "062e9b945f9d4c68f2cce72661436ddcabfaa37db72a3eacf23639af1f328758",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

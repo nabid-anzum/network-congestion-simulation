@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261210/high_bulk/hpcc/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "53cf45390c11276c2291f67c44fb642d42c3dd608a12cf3206c6bfc1c5ff5568",
+    "qlen.txt": "7d1cea048ac95867753df1074f6618ecd730c1dc03cf0ae873f4c61d3fa35404",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "e339e43fdd0f60afc4c12bcd101e17d5d3c40b1c01c2de73992eb488d50803c6"
+  },
+  "status": "PASSED"
+}

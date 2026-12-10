@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/nsu_proxy/background/20261230/nominal/hpcc/ai_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "a9109237781960a59a86974ddd80a31d63658fcd968a70f0c812c700cc2f8628",
+    "qlen.txt": "96a97c7ad2eb4166603707cb6f1c2ee895c2deac8e72172782be96619ad43886",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

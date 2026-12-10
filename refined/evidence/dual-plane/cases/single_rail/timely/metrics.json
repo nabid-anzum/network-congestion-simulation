@@ -1,0 +1,22 @@
+{
+  "algorithm": "timely",
+  "profile": "single_rail",
+  "offered_flows": 63,
+  "completed_flows": 63,
+  "short_flows": 16,
+  "short_fct_p95_us": 512.253,
+  "overall_fct_p95_us": 1602.636,
+  "queue_mean_bin_kb": 20.388645508691376,
+  "queue_p95_bin_kb": 0,
+  "queue_peak_bin_kb": 10968,
+  "queue_samples": 7680256,
+  "pfc_pause_frames": 148,
+  "pfc_resume_frames": 148,
+  "plane_a_flows": 63,
+  "plane_b_flows": 0,
+  "plane_a_peak_queue": 10968,
+  "plane_b_peak_queue": 0,
+  "plane_a_pfc_pauses": 148,
+  "plane_b_pfc_pauses": 0,
+  "status": "PASSED"
+}

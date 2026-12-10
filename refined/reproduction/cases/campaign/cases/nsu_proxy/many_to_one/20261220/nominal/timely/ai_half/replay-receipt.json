@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/nsu_proxy/many_to_one/20261220/nominal/timely/ai_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "8dd7c35de2a486dfa083eb135cc130031c6e61219b2e5a99c1940be4e7dba819",
+    "qlen.txt": "fe6c38628fd410ae5cdecffdd0a8258eacf5568c78f0fdd393ed1a4923bcddbe",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

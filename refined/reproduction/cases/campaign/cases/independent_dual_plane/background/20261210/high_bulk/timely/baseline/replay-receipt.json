@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/background/20261210/high_bulk/timely/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "823c72fb126aa862067ed0d4bca6cf30e65e1bb869a8f1a3675832f3493e0a29",
+    "qlen.txt": "41b206f73f56edcc8bf9974a6e3e0ac2841ece75ff16b662b6745342002d31db",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

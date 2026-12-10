@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/nsu_proxy/many_to_one/20261220/high_bulk/timely/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "7f60d80cb2b9716158e3a585fd0d621cc150fc8ef685a9c1a90659b65c76ff25",
+    "qlen.txt": "9c63611c5ba83689bfdae50a7214a346b15899518e6a3786f56b6a57933f4e9c",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

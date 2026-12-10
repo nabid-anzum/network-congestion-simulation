@@ -1,0 +1,142 @@
+=== FLOW INPUT AND COMPLETION CALLBACK ===
+std::unordered_map<uint32_t, unordered_map<uint32_t, uint16_t> > portNumder;
+
+struct FlowInput{
+	uint32_t src, dst, pg, maxPacketCount, port, dport;
+	double start_time;
+	uint32_t idx;
+};
+FlowInput flow_input = {0};
+uint32_t flow_num;
+
+void ReadFlowInput(){
+	if (flow_input.idx < flow_num){
+		flowf >> flow_input.src >> flow_input.dst >> flow_input.pg >> flow_input.dport >> flow_input.maxPacketCount >> flow_input.start_time;
+		NS_ASSERT(n.Get(flow_input.src)->GetNodeType() == 0 && n.Get(flow_input.dst)->GetNodeType() == 0);
+	}
+}
+void ScheduleFlowInputs(){
+	while (flow_input.idx < flow_num && Seconds(flow_input.start_time) == Simulator::Now()){
+		uint32_t port = portNumder[flow_input.src][flow_input.dst]++; // get a new port number 
+		RdmaClientHelper clientHelper(flow_input.pg, serverAddress[flow_input.src], serverAddress[flow_input.dst], port, flow_input.dport, flow_input.maxPacketCount, has_win?(global_t==1?maxBdp:pairBdp[n.Get(flow_input.src)][n.Get(flow_input.dst)]):0, global_t==1?maxRtt:pairRtt[flow_input.src][flow_input.dst]);
+		ApplicationContainer appCon = clientHelper.Install(n.Get(flow_input.src));
+		appCon.Start(Time(0));
+
+		// get the next flow input
+		flow_input.idx++;
+		ReadFlowInput();
+	}
+
+	// schedule the next time to run this function
+	if (flow_input.idx < flow_num){
+		Simulator::Schedule(Seconds(flow_input.start_time)-Simulator::Now(), ScheduleFlowInputs);
+	}else { // no more flows, close the file
+		flowf.close();
+	}
+}
+
+Ipv4Address node_id_to_ip(uint32_t id){
+	return Ipv4Address(0x0b000001 + ((id / 256) * 0x00010000) + ((id % 256) * 0x00000100));
+}
+
+uint32_t ip_to_node_id(Ipv4Address ip){
+	return (ip.Get() >> 8) & 0xffff;
+}
+
+void qp_finish(FILE* fout, Ptr<RdmaQueuePair> q){
+	uint32_t sid = ip_to_node_id(q->sip), did = ip_to_node_id(q->dip);
+	uint64_t base_rtt = pairRtt[sid][did], b = pairBw[sid][did];
+	uint32_t total_bytes = q->m_size + ((q->m_size-1) / packet_payload_size + 1) * (CustomHeader::GetStaticWholeHeaderSize() - IntHeader::GetStaticSize()); // translate to the minimum bytes required (with header but no INT)
+	uint64_t standalone_fct = base_rtt + total_bytes * 8000000000lu / b;
+	// sip, dip, sport, dport, size (B), start_time, fct (ns), standalone_fct (ns)
+	fprintf(fout, "%08x %08x %u %u %lu %lu %lu %lu\n", q->sip.Get(), q->dip.Get(), q->sport, q->dport, q->m_size, q->startTime.GetTimeStep(), (Simulator::Now() - q->startTime).GetTimeStep(), standalone_fct);
+	fflush(fout);
+
+	// remove rxQp from the receiver
+	Ptr<Node> dstNode = n.Get(did);
+	Ptr<RdmaDriver> rdma = dstNode->GetObject<RdmaDriver> ();
+
+=== ROUTING AND BDP CALCULATION ===
+	else
+		RdmaEgressQueue::ack_q_idx = 3;
+
+	// setup routing
+	CalculateRoutes(n);
+	SetRoutingEntries();
+
+	//
+	// get BDP and delay
+	//
+	maxRtt = maxBdp = 0;
+	for (uint32_t i = 0; i < node_num; i++){
+		if (n.Get(i)->GetNodeType() != 0)
+			continue;
+		for (uint32_t j = 0; j < node_num; j++){
+			if (n.Get(j)->GetNodeType() != 0)
+				continue;
+			uint64_t delay = pairDelay[n.Get(i)][n.Get(j)];
+			uint64_t txDelay = pairTxDelay[n.Get(i)][n.Get(j)];
+			uint64_t rtt = delay * 2 + txDelay;
+			uint64_t bw = pairBw[i][j];
+			uint64_t bdp = rtt * bw / 1000000000/8; 
+			pairBdp[n.Get(i)][n.Get(j)] = bdp;
+			pairRtt[i][j] = rtt;
+			if (bdp > maxBdp)
+				maxBdp = bdp;
+			if (rtt > maxRtt)
+				maxRtt = rtt;
+
+=== APPLICATION SCHEDULING ===
+
+	NS_LOG_INFO("Create Applications.");
+
+	Time interPacketInterval = Seconds(0.0000005 / 2);
+
+	// maintain port number for each host
+	for (uint32_t i = 0; i < node_num; i++){
+		if (n.Get(i)->GetNodeType() == 0)
+			for (uint32_t j = 0; j < node_num; j++){
+				if (n.Get(j)->GetNodeType() == 0)
+					portNumder[i][j] = 10000; // each host pair use port number from 10000
+			}
+	}
+
+	flow_input.idx = 0;
+	if (flow_num > 0){
+		ReadFlowInput();
+		Simulator::Schedule(Seconds(flow_input.start_time)-Simulator::Now(), ScheduleFlowInputs);
+	}
+
+	topof.close();
+	tracef.close();
+
+	// schedule link down
+	if (link_down_time > 0){
+		Simulator::Schedule(Seconds(2) + MicroSeconds(link_down_time), &TakeDownLink, n, n.Get(link_down_A), n.Get(link_down_B));
+	}
+
+	// schedule buffer monitor
+	FILE* qlen_output = fopen(qlen_mon_file.c_str(), "w");
+	Simulator::Schedule(NanoSeconds(qlen_mon_start), &monitor_buffer, qlen_output, &n);
+
+	//
+	// Now, do the actual simulation.
+	//
+	std::cout << "Running Simulation.\n";
+	fflush(stdout);
+	NS_LOG_INFO("Run Simulation.");
+	Simulator::Stop(Seconds(simulator_stop_time));
+
+=== RDMA COMPLETION IMPLEMENTATION ===
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-driver.cc:12:		.AddTraceSource ("QpComplete", "A qp completes.",
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-driver.cc:13:				MakeTraceSourceAccessor (&RdmaDriver::m_traceQpComplete))
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-driver.cc:52:	m_rdma->Setup(MakeCallback(&RdmaDriver::QpComplete, this));
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-driver.cc:67:void RdmaDriver::QpComplete(Ptr<RdmaQueuePair> q){
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-driver.cc:68:	m_traceQpComplete(q);
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-hw.cc:187:void RdmaHw::Setup(QpCompleteCallback cb){
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-hw.cc:202:	m_qpCompleteCallback = cb;
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-hw.cc:294:void RdmaHw::DeleteRxQp(uint32_t dip, uint16_t pg, uint16_t dport){
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-hw.cc:413:			QpComplete(qp);
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-hw.cc:499:void RdmaHw::QpComplete(Ptr<RdmaQueuePair> qp){
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-hw.cc:500:	NS_ASSERT(!m_qpCompleteCallback.IsNull());
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/build-src/simulation/src/point-to-point/model/rdma-hw.cc:509:	m_qpCompleteCallback(qp);

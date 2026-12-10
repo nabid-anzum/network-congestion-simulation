@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/nsu_proxy/all_reduce/20261220/nominal/dcqcn/ecn_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "eae38ce5f976924e6e0f792055f9f77d32148a9ab0b3c8e38872144259c49bd2",
+    "qlen.txt": "76f2dfa4bd3cfb4742c86313c5ee9a4ca65b874ffe24d7f42d969befc55fcd89",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "36abb7f70e0698222060ce488f633839de53b128587c41f455f5e42766a7b5e5"
+  },
+  "status": "PASSED"
+}

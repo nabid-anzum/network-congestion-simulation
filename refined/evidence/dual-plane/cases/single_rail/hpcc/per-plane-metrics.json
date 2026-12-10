@@ -1,0 +1,20 @@
+[
+  {
+    "rail": 0,
+    "completed_flows": 63,
+    "completed_bytes": 19005440,
+    "queue_samples": 3840128,
+    "queue_peak_bin_kb": 3912,
+    "pfc_pause_frames": 0,
+    "pfc_resume_frames": 0
+  },
+  {
+    "rail": 1,
+    "completed_flows": 0,
+    "completed_bytes": 0,
+    "queue_samples": 3840128,
+    "queue_peak_bin_kb": 0,
+    "pfc_pause_frames": 0,
+    "pfc_resume_frames": 0
+  }
+]

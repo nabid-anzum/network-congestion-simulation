@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261220/nominal/dcqcn/ecn_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "4fececb181f167e9c98b58f0f9dee04aa1967e375e49efdd3c1c08d19127f308",
+    "qlen.txt": "f807a63ad49f3b00cce3287ee0756eda33e65753ed57e3c071c7431d160ee8e8",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "d9d27a53c46c427399a6752350ac3c0b115f0a5411d5bbb9c7b2fc900f03cdd6"
+  },
+  "status": "PASSED"
+}

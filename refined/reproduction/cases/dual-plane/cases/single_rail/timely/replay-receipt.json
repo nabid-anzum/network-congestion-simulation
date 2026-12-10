@@ -1,0 +1,10 @@
+{
+  "case": "dual-plane/cases/single_rail/timely",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "b945dd38bee713f15ea08b70f6d09ee95c31f117ae7d2943ab36f693de558f9d",
+    "qlen.txt": "b7554a86736c8d7cf06898163edc375e1b229a20b2b54359d431b3d1181fce0a",
+    "pfc.txt": "9a7b1e0043e110bd0ae93d0592d560ac1b0cf60ffdf4b3694cd04a0c5f58c028"
+  },
+  "status": "PASSED"
+}

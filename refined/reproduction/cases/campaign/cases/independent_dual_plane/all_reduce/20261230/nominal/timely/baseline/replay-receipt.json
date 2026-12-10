@@ -1,0 +1,11 @@
+{
+  "case": "campaign/cases/independent_dual_plane/all_reduce/20261230/nominal/timely/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "7960b5b85612c2ceaed68b9fc5b35dc09e095a47ec6ee517bcd673d6bc28e22d",
+    "qlen.txt": "99d6036d24a3688fa6ddca1cc3a8ec1078248cceead278a797de4fd2b2231608",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "collective-events.csv": "ff57c38039bd83effec11f6562bc37c549bd1991029d5b3d098e7493a90f42c6"
+  },
+  "status": "PASSED"
+}

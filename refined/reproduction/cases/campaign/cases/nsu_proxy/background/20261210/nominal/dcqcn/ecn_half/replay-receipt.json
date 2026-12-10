@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/nsu_proxy/background/20261210/nominal/dcqcn/ecn_half",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "bf2019ae0ff858e64e194a31f8bcfa85fb50538e90c04cf33f202bab3dfde477",
+    "qlen.txt": "8565520e95bb8052261b6c4faca12d2a13f64cf00be010f3e57efff43f5e1b04",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

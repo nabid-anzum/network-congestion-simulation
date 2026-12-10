@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/many_to_one/20261220/high_bulk/dcqcn/baseline",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "1fa93fedaf802e54c884782b33230b7a475f0356b371ffa96dbef82b09cdd4b5",
+    "qlen.txt": "73f7d60ade82d3905df095ba0906fbb30694d6f1721757fd71221a95017b5ed4",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}

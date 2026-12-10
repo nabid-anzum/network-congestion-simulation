@@ -1,0 +1,10 @@
+{
+  "case": "campaign/cases/independent_dual_plane/background/20261210/nominal/dcqcn/ecn_double",
+  "engine_sha256": "c44ad2cf772fa413c03fa62d2f75cdd1d59ba6b1e2f9b6ba43c046b1c7f4224d",
+  "raw": {
+    "fct.txt": "72b8af8f865ddd16b9cd145b2d82c1ac307cca88fcc08e806e3012667c0099a4",
+    "qlen.txt": "2d28e19edab24c3bf53a32012187fa4223d1faa4c53afd82cff40b3c80f1e6f9",
+    "pfc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "status": "PASSED"
+}
