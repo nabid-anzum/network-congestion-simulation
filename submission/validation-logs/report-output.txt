@@ -1,0 +1,2 @@
+Report PDF generated.
+Report-ready figures: 8
