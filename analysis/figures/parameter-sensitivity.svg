@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="910" viewBox="0 0 1120 910">
+<rect x="0" y="0" width="1120" height="910" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="560.0" y="37" font-size="25" text-anchor="middle" font-weight="700" fill="#243247">Parameter sensitivity</text>
+<text x="560.0" y="65" font-size="14" text-anchor="middle" font-weight="400" fill="#243247">Mean paired short-flow p95 improvement (%) across two development seeds</text>
+<text x="550" y="108" font-size="15" text-anchor="middle" font-weight="700" fill="#243247">ECN half</text>
+<text x="695" y="108" font-size="15" text-anchor="middle" font-weight="700" fill="#243247">ECN double</text>
+<text x="840" y="108" font-size="15" text-anchor="middle" font-weight="700" fill="#243247">AI half</text>
+<text x="985" y="108" font-size="15" text-anchor="middle" font-weight="700" fill="#243247">AI double</text>
+<text x="30" y="152" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Ring approximation / DCQCN</text>
+<rect x="485" y="130" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="152" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="130" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="152" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="130" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="152" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="130" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="152" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="191" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Ring approximation / TIMELY</text>
+<rect x="485" y="169" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="191" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="169" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="191" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="169" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="191" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="169" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="191" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="230" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Ring approximation / HPCC</text>
+<rect x="485" y="208" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="230" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="208" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="230" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="208" width="130" height="33" fill="#D8F0E7"/>
+<text x="840" y="230" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.15%</text>
+<rect x="920" y="208" width="130" height="33" fill="#D8F0E7"/>
+<text x="985" y="230" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.24%</text>
+<text x="30" y="269" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Incast / DCQCN</text>
+<rect x="485" y="247" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="269" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="247" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="269" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="247" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="269" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="247" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="269" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="308" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Incast / TIMELY</text>
+<rect x="485" y="286" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="308" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="286" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="308" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="286" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="308" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="286" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="308" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="347" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Incast / HPCC</text>
+<rect x="485" y="325" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="347" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="325" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="347" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="325" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="347" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="325" width="130" height="33" fill="#FCE0DB"/>
+<text x="985" y="347" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">-0.06%</text>
+<text x="30" y="386" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Background / DCQCN</text>
+<rect x="485" y="364" width="130" height="33" fill="#91D5BC"/>
+<text x="550" y="386" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+15.76%</text>
+<rect x="630" y="364" width="130" height="33" fill="#D8F0E7"/>
+<text x="695" y="386" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+3.96%</text>
+<rect x="775" y="364" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="386" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="364" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="386" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="425" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Background / TIMELY</text>
+<rect x="485" y="403" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="425" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="403" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="425" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="403" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="425" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="403" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="425" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="464" font-size="13" text-anchor="start" font-weight="400" fill="#243247">NSU proxy / Background / HPCC</text>
+<rect x="485" y="442" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="464" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="442" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="464" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="442" width="130" height="33" fill="#D8F0E7"/>
+<text x="840" y="464" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+3.52%</text>
+<rect x="920" y="442" width="130" height="33" fill="#FCE0DB"/>
+<text x="985" y="464" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">-0.53%</text>
+<text x="30" y="503" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Ring approximation / DCQCN</text>
+<rect x="485" y="481" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="503" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="481" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="503" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="481" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="503" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="481" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="503" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="542" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Ring approximation / TIMELY</text>
+<rect x="485" y="520" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="542" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="520" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="542" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="520" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="542" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="520" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="542" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="581" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Ring approximation / HPCC</text>
+<rect x="485" y="559" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="581" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="559" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="581" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="559" width="130" height="33" fill="#D8F0E7"/>
+<text x="840" y="581" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.26%</text>
+<rect x="920" y="559" width="130" height="33" fill="#D8F0E7"/>
+<text x="985" y="581" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.26%</text>
+<text x="30" y="620" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Incast / DCQCN</text>
+<rect x="485" y="598" width="130" height="33" fill="#D8F0E7"/>
+<text x="550" y="620" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+2.66%</text>
+<rect x="630" y="598" width="130" height="33" fill="#FCE0DB"/>
+<text x="695" y="620" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">-0.64%</text>
+<rect x="775" y="598" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="620" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="598" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="620" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="659" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Incast / TIMELY</text>
+<rect x="485" y="637" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="659" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="637" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="659" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="637" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="659" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="637" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="659" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="698" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Incast / HPCC</text>
+<rect x="485" y="676" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="698" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="676" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="698" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="676" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="698" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="676" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="698" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="737" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Background / DCQCN</text>
+<rect x="485" y="715" width="130" height="33" fill="#D8F0E7"/>
+<text x="550" y="737" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+4.65%</text>
+<rect x="630" y="715" width="130" height="33" fill="#FCE0DB"/>
+<text x="695" y="737" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">-1.89%</text>
+<rect x="775" y="715" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="737" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="715" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="737" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="776" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Background / TIMELY</text>
+<rect x="485" y="754" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="776" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="754" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="776" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="754" width="130" height="33" fill="#EDF0F4"/>
+<text x="840" y="776" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="920" y="754" width="130" height="33" fill="#EDF0F4"/>
+<text x="985" y="776" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<text x="30" y="815" font-size="13" text-anchor="start" font-weight="400" fill="#243247">Larger fabric / Background / HPCC</text>
+<rect x="485" y="793" width="130" height="33" fill="#EDF0F4"/>
+<text x="550" y="815" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="630" y="793" width="130" height="33" fill="#EDF0F4"/>
+<text x="695" y="815" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+0.00%</text>
+<rect x="775" y="793" width="130" height="33" fill="#D8F0E7"/>
+<text x="840" y="815" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+2.66%</text>
+<rect x="920" y="793" width="130" height="33" fill="#D8F0E7"/>
+<text x="985" y="815" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">+2.83%</text>
+<text x="560" y="865" font-size="14" text-anchor="middle" font-weight="400" fill="#243247">Positive = lower latency; negative = higher latency.</text>
+<text x="560" y="888" font-size="13" text-anchor="middle" font-weight="400" fill="#243247">Development results only; other metric guardrails are not shown.</text>
+</g></svg>

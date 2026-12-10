@@ -1,0 +1,13 @@
+⚠ Shard Index for conda-forge/label/cf202003/linux-64 not available, falling back to flat repodata
+Using Flat Repodata for conda-forge/label/cf202003/linux-64                                     ✔ Starting
+Using Flat Repodata for conda-forge/label/cf202003/linux-64                               ✔ Done (4.2 sec)
+Parsing Packages' Records                                                                 ✔ Done (4.2 sec)
+critical libmamba Multiple errors occurred:
+    Download error (28) Timeout was reached [https://conda.anaconda.org/conda-forge/label/cf202003/noarch/repodata.json.zst]
+    Operation too slow. Less than 30 bytes/sec transferred the last 60 seconds
+    Subdir conda-forge/label/cf202003/noarch not loaded!
+    If you run into this error repeatedly, your package cache may be corrupted.
+    Please try running `mamba clean -a` to remove this cache before retrying the operation.
+    
+    If you still are having issues, please report the error on `mamba-org/mamba`'s issue tracker:
+    https://github.com/mamba-org/mamba/issues/new?assignees=&labels=&projects=&template=bug.yml

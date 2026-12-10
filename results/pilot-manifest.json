@@ -1,0 +1,56 @@
+{
+  "seed": 20261210,
+  "models": {
+    "nsu_proxy": {
+      "hosts": 16,
+      "racks": 4,
+      "spines": 2,
+      "planes": 1
+    },
+    "multi_plane": {
+      "hosts": 64,
+      "racks": 8,
+      "spines": 4,
+      "planes": 2
+    }
+  },
+  "algorithms": {
+    "dcqcn": {
+      "CC_MODE": 1,
+      "HAS_WIN": 0,
+      "VAR_WIN": 0,
+      "FAST_REACT": 0,
+      "ACK_HIGH_PRIO": 1,
+      "RATE_AI": "20Mb/s",
+      "RATE_HAI": "200Mb/s",
+      "INT_MULTI": 1
+    },
+    "timely": {
+      "CC_MODE": 7,
+      "HAS_WIN": 0,
+      "VAR_WIN": 0,
+      "FAST_REACT": 0,
+      "ACK_HIGH_PRIO": 1,
+      "RATE_AI": "100Mb/s",
+      "RATE_HAI": "500Mb/s",
+      "INT_MULTI": 1
+    },
+    "hpcc": {
+      "CC_MODE": 3,
+      "HAS_WIN": 1,
+      "VAR_WIN": 1,
+      "FAST_REACT": 1,
+      "ACK_HIGH_PRIO": 0,
+      "RATE_AI": "40Mb/s",
+      "RATE_HAI": "40Mb/s",
+      "INT_MULTI": 4
+    }
+  },
+  "short_flow_max_bytes": 65536,
+  "queue_monitor_start_ns": 1997000000,
+  "queue_monitor_end_ns": 2000000000,
+  "queue_sample_interval_ns": 100,
+  "simulation_stop_ns": 2001000000,
+  "status": "pilot",
+  "planned_cases": 18
+}

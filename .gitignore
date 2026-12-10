@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+*.bin
+*.tr
+.env
+.env.*
+*.pem
+*.key
+toolchain/
+build/
+downloads/

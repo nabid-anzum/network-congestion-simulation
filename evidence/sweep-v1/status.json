@@ -1,0 +1,14 @@
+{
+  "total_cases": 268,
+  "baseline_cases": 108,
+  "training_tuning_cases": 144,
+  "extra_heldout_cases": 16,
+  "paired_input_groups": 36,
+  "offered_flows": 83016,
+  "completed_flows": 83016,
+  "unfinished_flows": 0,
+  "cases_with_unfinished_flows": 0,
+  "cases_with_late_completions": 0,
+  "matrix_validation": "PASSED",
+  "scientific_acceptance": "PENDING_REVIEW"
+}

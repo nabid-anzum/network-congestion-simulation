@@ -1,0 +1,72 @@
+{
+  "fresh_simulations": 3,
+  "completed_flow_records": 189,
+  "raw_files_compared": 9,
+  "identical_raw_files": 9,
+  "reference_comparisons": [
+    {
+      "algorithm": "dcqcn",
+      "file": "fct.txt",
+      "reference_sha256": "76202c61f527b8df78d3681e5f53afa13977c7fe36cb0b8b22a18cb303aaf914",
+      "fresh_sha256": "76202c61f527b8df78d3681e5f53afa13977c7fe36cb0b8b22a18cb303aaf914",
+      "identical": true
+    },
+    {
+      "algorithm": "dcqcn",
+      "file": "qlen.txt",
+      "reference_sha256": "84e9153ea3a5e741a5f1f36a7ce3b8b276c45121fc197a94dbea859da3398beb",
+      "fresh_sha256": "84e9153ea3a5e741a5f1f36a7ce3b8b276c45121fc197a94dbea859da3398beb",
+      "identical": true
+    },
+    {
+      "algorithm": "dcqcn",
+      "file": "pfc.txt",
+      "reference_sha256": "ef61d7ce787a5f913e496dbd863e16c0a2642b032f3a9cb8f88b8c9230cb4ed2",
+      "fresh_sha256": "ef61d7ce787a5f913e496dbd863e16c0a2642b032f3a9cb8f88b8c9230cb4ed2",
+      "identical": true
+    },
+    {
+      "algorithm": "timely",
+      "file": "fct.txt",
+      "reference_sha256": "8795953668c42bf038e75627888ebb19ba815938a7b2b514d8122530a3e270f9",
+      "fresh_sha256": "8795953668c42bf038e75627888ebb19ba815938a7b2b514d8122530a3e270f9",
+      "identical": true
+    },
+    {
+      "algorithm": "timely",
+      "file": "qlen.txt",
+      "reference_sha256": "2957592f06e48ab3946d12fef479ea3c9d766e69a2cdf09f3ff38d9811670db9",
+      "fresh_sha256": "2957592f06e48ab3946d12fef479ea3c9d766e69a2cdf09f3ff38d9811670db9",
+      "identical": true
+    },
+    {
+      "algorithm": "timely",
+      "file": "pfc.txt",
+      "reference_sha256": "1831277022297b9eb26f2a60069834900ef57b63db8ad82b2cb6485dccebb6a4",
+      "fresh_sha256": "1831277022297b9eb26f2a60069834900ef57b63db8ad82b2cb6485dccebb6a4",
+      "identical": true
+    },
+    {
+      "algorithm": "hpcc",
+      "file": "fct.txt",
+      "reference_sha256": "76342775712fa931b93cb18467ba104ae7b6d44b07430cbbf1a59dae8dae1004",
+      "fresh_sha256": "76342775712fa931b93cb18467ba104ae7b6d44b07430cbbf1a59dae8dae1004",
+      "identical": true
+    },
+    {
+      "algorithm": "hpcc",
+      "file": "qlen.txt",
+      "reference_sha256": "ed6ba07b306096fd53a17d2362e4bd0d3589f7550350ea1731d5681de9b41de5",
+      "fresh_sha256": "ed6ba07b306096fd53a17d2362e4bd0d3589f7550350ea1731d5681de9b41de5",
+      "identical": true
+    },
+    {
+      "algorithm": "hpcc",
+      "file": "pfc.txt",
+      "reference_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fresh_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    }
+  ],
+  "status": "PASSED"
+}

@@ -1,0 +1,33 @@
+{
+  "baseline_runs": 108,
+  "sweep_runs": 268,
+  "baseline_aggregate_rows": 36,
+  "parameter_sensitivity_rows": 72,
+  "heldout_comparison_rows": 36,
+  "recommendation_rows": 18,
+  "figures_generated": 7,
+  "ranking_counts": {
+    "fct_p95_us_mean:dcqcn": 9,
+    "fct_p95_us_mean:timely": 3,
+    "pfc_pause_frames_total:dcqcn,hpcc,timely": 10,
+    "pfc_pause_frames_total:hpcc": 2,
+    "queue_max_bin_kb_mean:hpcc": 12,
+    "queue_mean_bin_kb_mean:hpcc": 12,
+    "short_fct_p95_us_mean:hpcc": 12
+  },
+  "supported_nonbaseline_candidates": [
+    {
+      "topology": "multi_plane",
+      "traffic": "many_to_one",
+      "algorithm": "dcqcn",
+      "development_selected_profile": "ecn_half",
+      "nominal_improvement_pct": 3.4412879121210707,
+      "high_bulk_improvement_pct": 8.791621146629941,
+      "heldout_guardrails_passed": true,
+      "decision": "candidate_supported_exploratory"
+    }
+  ],
+  "statistical_scope": "descriptive, three workload seeds",
+  "recommendation_scope": "exploratory post-hoc rule",
+  "status": "PASSED"
+}

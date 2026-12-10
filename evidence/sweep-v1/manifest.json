@@ -1,0 +1,91 @@
+{
+  "trial_seeds": [
+    20261210,
+    20261220,
+    20261230
+  ],
+  "training_seeds": [
+    20261210,
+    20261220
+  ],
+  "heldout_seed": 20261230,
+  "bulk_size_multipliers": {
+    "nominal": 1.0,
+    "high_bulk": 1.5
+  },
+  "profiles": {
+    "baseline": [
+      1.0,
+      1.0
+    ],
+    "ecn_half": [
+      0.5,
+      1.0
+    ],
+    "ecn_double": [
+      2.0,
+      1.0
+    ],
+    "ai_half": [
+      1.0,
+      0.5
+    ],
+    "ai_double": [
+      1.0,
+      2.0
+    ]
+  },
+  "models": {
+    "nsu_proxy": {
+      "hosts": 16,
+      "racks": 4,
+      "spines": 2,
+      "planes": 1
+    },
+    "multi_plane": {
+      "hosts": 64,
+      "racks": 8,
+      "spines": 4,
+      "planes": 2
+    }
+  },
+  "baseline_algorithm_settings": {
+    "dcqcn": {
+      "CC_MODE": 1,
+      "HAS_WIN": 0,
+      "VAR_WIN": 0,
+      "FAST_REACT": 0,
+      "ACK_HIGH_PRIO": 1,
+      "RATE_AI": "20Mb/s",
+      "RATE_HAI": "200Mb/s",
+      "INT_MULTI": 1
+    },
+    "timely": {
+      "CC_MODE": 7,
+      "HAS_WIN": 0,
+      "VAR_WIN": 0,
+      "FAST_REACT": 0,
+      "ACK_HIGH_PRIO": 1,
+      "RATE_AI": "100Mb/s",
+      "RATE_HAI": "500Mb/s",
+      "INT_MULTI": 1
+    },
+    "hpcc": {
+      "CC_MODE": 3,
+      "HAS_WIN": 1,
+      "VAR_WIN": 1,
+      "FAST_REACT": 1,
+      "ACK_HIGH_PRIO": 0,
+      "RATE_AI": "40Mb/s",
+      "RATE_HAI": "40Mb/s",
+      "INT_MULTI": 4
+    }
+  },
+  "short_flow_max_bytes": 65536,
+  "queue_monitor_start_ns": 1997000000,
+  "queue_monitor_end_ns": 2000000000,
+  "simulation_stop_ns": 2001000000,
+  "pilot_script_sha256": "c24241585c10d1b2ed20333d65d9c680073016621cdc90c8dc09d7665e413bf4",
+  "sweep_script_sha256": "d01c654e30f7a5899cbbf22b5c363831984a7cb1688fba3474df27b2bf54a71a",
+  "simulator_binary_sha256": "fc842712e278f436e1f9b4f6e5d2f4f5aa9efe0b7479bff85b2af59a895adaf4"
+}

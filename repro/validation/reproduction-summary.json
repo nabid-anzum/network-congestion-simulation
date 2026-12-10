@@ -1,0 +1,26 @@
+{
+  "clean_workspace_build": "PASSED",
+  "stage_counts": {
+    "smoke": {
+      "expected_cases": 3,
+      "original_raw_files": 9,
+      "reproduced_raw_files": 9
+    },
+    "pilot-v1": {
+      "expected_cases": 18,
+      "original_raw_files": 54,
+      "reproduced_raw_files": 54
+    },
+    "sweep-v1": {
+      "expected_cases": 268,
+      "original_raw_files": 804,
+      "reproduced_raw_files": 804
+    }
+  },
+  "raw_measurement_files_compared": 867,
+  "identical_raw_measurement_files": 867,
+  "raw_measurement_differences": 0,
+  "generated_input_files_compared": 96,
+  "generated_input_differences": [],
+  "status": "PASSED"
+}

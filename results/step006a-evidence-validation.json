@@ -1,0 +1,15 @@
+{
+  "evidence_files_verified": 2432,
+  "smoke_cases": 3,
+  "pilot_cases": 18,
+  "sweep_cases": 268,
+  "total_simulation_executions": 289,
+  "total_completed_flow_records": 88536,
+  "exact_pilot_replays": 18,
+  "fct_p95_recalculation": "PASSED",
+  "short_flow_p95_recalculation": "PASSED",
+  "pfc_count_recalculation": "PASSED",
+  "raw_output_checksum_verification": "PASSED",
+  "full_queue_statistical_audit": "PENDING",
+  "status": "PASSED"
+}

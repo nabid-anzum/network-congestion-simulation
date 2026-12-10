@@ -1,0 +1,4 @@
+algorithm,completed_flows,mean_fct_ns,pfc_pause_frames,pfc_resume_frames
+dcqcn,2,9500.5,0,0
+timely,2,9565.5,0,0
+hpcc,2,9771.0,0,0

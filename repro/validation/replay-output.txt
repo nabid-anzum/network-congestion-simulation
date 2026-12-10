@@ -1,0 +1,647 @@
+Reproducing 18 pilot experiments
+MODEL nsu_proxy: 16 hosts, 32 switch ports
+[1/18] nsu_proxy / all_reduce / dcqcn (224 flows)
+  Completed: 224/224; FCT p95 us: 61.127; queue max KB bin: 424; PFC pause frames: 0; wall seconds: 1.05
+[2/18] nsu_proxy / all_reduce / timely (224 flows)
+  Completed: 224/224; FCT p95 us: 61.784; queue max KB bin: 427; PFC pause frames: 0; wall seconds: 1.11
+[3/18] nsu_proxy / all_reduce / hpcc (224 flows)
+  Completed: 224/224; FCT p95 us: 88.771; queue max KB bin: 263; PFC pause frames: 0; wall seconds: 1.09
+[4/18] nsu_proxy / many_to_one / dcqcn (15 flows)
+  Completed: 15/15; FCT p95 us: 256.354; queue max KB bin: 1724; PFC pause frames: 0; wall seconds: 0.77
+[5/18] nsu_proxy / many_to_one / timely (15 flows)
+  Completed: 15/15; FCT p95 us: 259.365; queue max KB bin: 1738; PFC pause frames: 0; wall seconds: 0.76
+[6/18] nsu_proxy / many_to_one / hpcc (15 flows)
+  Completed: 15/15; FCT p95 us: 292.684; queue max KB bin: 764; PFC pause frames: 0; wall seconds: 0.78
+[7/18] nsu_proxy / background / dcqcn (128 flows)
+  Completed: 128/128; FCT p95 us: 273.194; queue max KB bin: 1628; PFC pause frames: 0; wall seconds: 1.31
+[8/18] nsu_proxy / background / timely (128 flows)
+  Completed: 128/128; FCT p95 us: 276.82; queue max KB bin: 1688; PFC pause frames: 0; wall seconds: 2.02
+[9/18] nsu_proxy / background / hpcc (128 flows)
+  Completed: 128/128; FCT p95 us: 512.376; queue max KB bin: 170; PFC pause frames: 0; wall seconds: 1.50
+MODEL multi_plane: 64 hosts, 128 switch ports
+[10/18] multi_plane / all_reduce / dcqcn (896 flows)
+  Completed: 896/896; FCT p95 us: 98.965; queue max KB bin: 1466; PFC pause frames: 0; wall seconds: 2.84
+[11/18] multi_plane / all_reduce / timely (896 flows)
+  Completed: 896/896; FCT p95 us: 101.897; queue max KB bin: 1486; PFC pause frames: 0; wall seconds: 2.89
+[12/18] multi_plane / all_reduce / hpcc (896 flows)
+  Completed: 896/896; FCT p95 us: 156.96; queue max KB bin: 456; PFC pause frames: 0; wall seconds: 2.94
+[13/18] multi_plane / many_to_one / dcqcn (63 flows)
+  Completed: 63/63; FCT p95 us: 1072.357; queue max KB bin: 9899; PFC pause frames: 3; wall seconds: 1.10
+[14/18] multi_plane / many_to_one / timely (63 flows)
+  Completed: 63/63; FCT p95 us: 1085.184; queue max KB bin: 9975; PFC pause frames: 5; wall seconds: 0.98
+[15/18] multi_plane / many_to_one / hpcc (63 flows)
+  Completed: 63/63; FCT p95 us: 1176.734; queue max KB bin: 4184; PFC pause frames: 0; wall seconds: 1.01
+[16/18] multi_plane / background / dcqcn (512 flows)
+  Completed: 512/512; FCT p95 us: 362.021; queue max KB bin: 3751; PFC pause frames: 0; wall seconds: 4.03
+[17/18] multi_plane / background / timely (512 flows)
+  Completed: 512/512; FCT p95 us: 347.28; queue max KB bin: 4091; PFC pause frames: 0; wall seconds: 4.10
+[18/18] multi_plane / background / hpcc (512 flows)
+  Completed: 512/512; FCT p95 us: 657.784; queue max KB bin: 310; PFC pause frames: 0; wall seconds: 3.10
+PILOT MATRIX EXECUTION COMPLETE
+Reproducing complete parameter sweep
+PHASE A: DEVELOPMENT WORKLOADS
+[1] nsu_proxy/all_reduce/dcqcn seed=20261210 load=nominal profile=baseline
+  flows=224/224 short_p95_us=49.901 all_p95_us=61.127 queue_max_kB=424 PFC=0 wall_s=1.02
+[2] nsu_proxy/all_reduce/dcqcn seed=20261210 load=nominal profile=ecn_half
+  flows=224/224 short_p95_us=49.901 all_p95_us=61.127 queue_max_kB=424 PFC=0 wall_s=1.14
+[3] nsu_proxy/all_reduce/dcqcn seed=20261210 load=nominal profile=ecn_double
+  flows=224/224 short_p95_us=49.901 all_p95_us=61.127 queue_max_kB=424 PFC=0 wall_s=1.08
+[4] nsu_proxy/all_reduce/dcqcn seed=20261210 load=nominal profile=ai_half
+  flows=224/224 short_p95_us=49.901 all_p95_us=61.127 queue_max_kB=424 PFC=0 wall_s=1.10
+[5] nsu_proxy/all_reduce/dcqcn seed=20261210 load=nominal profile=ai_double
+  flows=224/224 short_p95_us=49.901 all_p95_us=61.127 queue_max_kB=424 PFC=0 wall_s=1.10
+[6] nsu_proxy/all_reduce/dcqcn seed=20261210 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=73.055 all_p95_us=122.859 queue_max_kB=775 PFC=0 wall_s=1.36
+[7] nsu_proxy/all_reduce/timely seed=20261210 load=nominal profile=baseline
+  flows=224/224 short_p95_us=50.311 all_p95_us=61.784 queue_max_kB=427 PFC=0 wall_s=1.12
+[8] nsu_proxy/all_reduce/timely seed=20261210 load=nominal profile=ecn_half
+  flows=224/224 short_p95_us=50.311 all_p95_us=61.784 queue_max_kB=427 PFC=0 wall_s=1.08
+[9] nsu_proxy/all_reduce/timely seed=20261210 load=nominal profile=ecn_double
+  flows=224/224 short_p95_us=50.311 all_p95_us=61.784 queue_max_kB=427 PFC=0 wall_s=1.10
+[10] nsu_proxy/all_reduce/timely seed=20261210 load=nominal profile=ai_half
+  flows=224/224 short_p95_us=50.311 all_p95_us=61.784 queue_max_kB=427 PFC=0 wall_s=1.05
+[11] nsu_proxy/all_reduce/timely seed=20261210 load=nominal profile=ai_double
+  flows=224/224 short_p95_us=50.311 all_p95_us=61.784 queue_max_kB=427 PFC=0 wall_s=1.12
+[12] nsu_proxy/all_reduce/timely seed=20261210 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=75.182 all_p95_us=124.597 queue_max_kB=799 PFC=0 wall_s=1.27
+[13] nsu_proxy/all_reduce/hpcc seed=20261210 load=nominal profile=baseline
+  flows=224/224 short_p95_us=34.425 all_p95_us=88.771 queue_max_kB=263 PFC=0 wall_s=1.17
+[14] nsu_proxy/all_reduce/hpcc seed=20261210 load=nominal profile=ecn_half
+  flows=224/224 short_p95_us=34.425 all_p95_us=88.771 queue_max_kB=263 PFC=0 wall_s=1.12
+[15] nsu_proxy/all_reduce/hpcc seed=20261210 load=nominal profile=ecn_double
+  flows=224/224 short_p95_us=34.425 all_p95_us=88.771 queue_max_kB=263 PFC=0 wall_s=1.17
+[16] nsu_proxy/all_reduce/hpcc seed=20261210 load=nominal profile=ai_half
+  flows=224/224 short_p95_us=34.51 all_p95_us=88.791 queue_max_kB=263 PFC=0 wall_s=1.10
+[17] nsu_proxy/all_reduce/hpcc seed=20261210 load=nominal profile=ai_double
+  flows=224/224 short_p95_us=34.51 all_p95_us=88.763 queue_max_kB=263 PFC=0 wall_s=1.19
+[18] nsu_proxy/all_reduce/hpcc seed=20261210 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=36.799 all_p95_us=358.852 queue_max_kB=366 PFC=0 wall_s=1.22
+[19] nsu_proxy/many_to_one/dcqcn seed=20261210 load=nominal profile=baseline
+  flows=15/15 short_p95_us=81.24 all_p95_us=256.354 queue_max_kB=1724 PFC=0 wall_s=0.82
+[20] nsu_proxy/many_to_one/dcqcn seed=20261210 load=nominal profile=ecn_half
+  flows=15/15 short_p95_us=81.24 all_p95_us=256.354 queue_max_kB=1724 PFC=0 wall_s=0.81
+[21] nsu_proxy/many_to_one/dcqcn seed=20261210 load=nominal profile=ecn_double
+  flows=15/15 short_p95_us=81.24 all_p95_us=256.354 queue_max_kB=1724 PFC=0 wall_s=0.81
+[22] nsu_proxy/many_to_one/dcqcn seed=20261210 load=nominal profile=ai_half
+  flows=15/15 short_p95_us=81.24 all_p95_us=256.354 queue_max_kB=1724 PFC=0 wall_s=0.72
+[23] nsu_proxy/many_to_one/dcqcn seed=20261210 load=nominal profile=ai_double
+  flows=15/15 short_p95_us=81.24 all_p95_us=256.354 queue_max_kB=1724 PFC=0 wall_s=0.77
+[24] nsu_proxy/many_to_one/dcqcn seed=20261210 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=85.541 all_p95_us=376.023 queue_max_kB=2549 PFC=0 wall_s=0.76
+[25] nsu_proxy/many_to_one/timely seed=20261210 load=nominal profile=baseline
+  flows=15/15 short_p95_us=82.143 all_p95_us=259.365 queue_max_kB=1738 PFC=0 wall_s=0.81
+[26] nsu_proxy/many_to_one/timely seed=20261210 load=nominal profile=ecn_half
+  flows=15/15 short_p95_us=82.143 all_p95_us=259.365 queue_max_kB=1738 PFC=0 wall_s=0.79
+[27] nsu_proxy/many_to_one/timely seed=20261210 load=nominal profile=ecn_double
+  flows=15/15 short_p95_us=82.143 all_p95_us=259.365 queue_max_kB=1738 PFC=0 wall_s=0.80
+[28] nsu_proxy/many_to_one/timely seed=20261210 load=nominal profile=ai_half
+  flows=15/15 short_p95_us=82.143 all_p95_us=259.365 queue_max_kB=1738 PFC=0 wall_s=0.78
+[29] nsu_proxy/many_to_one/timely seed=20261210 load=nominal profile=ai_double
+  flows=15/15 short_p95_us=82.143 all_p95_us=259.365 queue_max_kB=1738 PFC=0 wall_s=0.77
+[30] nsu_proxy/many_to_one/timely seed=20261210 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=86.496 all_p95_us=380.475 queue_max_kB=2568 PFC=0 wall_s=0.75
+[31] nsu_proxy/many_to_one/hpcc seed=20261210 load=nominal profile=baseline
+  flows=15/15 short_p95_us=70.419 all_p95_us=292.684 queue_max_kB=764 PFC=0 wall_s=0.75
+[32] nsu_proxy/many_to_one/hpcc seed=20261210 load=nominal profile=ecn_half
+  flows=15/15 short_p95_us=70.419 all_p95_us=292.684 queue_max_kB=764 PFC=0 wall_s=0.75
+[33] nsu_proxy/many_to_one/hpcc seed=20261210 load=nominal profile=ecn_double
+  flows=15/15 short_p95_us=70.419 all_p95_us=292.684 queue_max_kB=764 PFC=0 wall_s=0.79
+[34] nsu_proxy/many_to_one/hpcc seed=20261210 load=nominal profile=ai_half
+  flows=15/15 short_p95_us=70.419 all_p95_us=294.455 queue_max_kB=764 PFC=0 wall_s=0.87
+[35] nsu_proxy/many_to_one/hpcc seed=20261210 load=nominal profile=ai_double
+  flows=15/15 short_p95_us=70.419 all_p95_us=290.812 queue_max_kB=764 PFC=0 wall_s=1.01
+[36] nsu_proxy/many_to_one/hpcc seed=20261210 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=70.419 all_p95_us=427.717 queue_max_kB=764 PFC=0 wall_s=1.29
+[37] nsu_proxy/background/dcqcn seed=20261210 load=nominal profile=baseline
+  flows=128/128 short_p95_us=219.411 all_p95_us=273.194 queue_max_kB=1628 PFC=0 wall_s=1.74
+[38] nsu_proxy/background/dcqcn seed=20261210 load=nominal profile=ecn_half
+  flows=128/128 short_p95_us=202.919 all_p95_us=421.37 queue_max_kB=1605 PFC=0 wall_s=1.38
+[39] nsu_proxy/background/dcqcn seed=20261210 load=nominal profile=ecn_double
+  flows=128/128 short_p95_us=219.316 all_p95_us=271.045 queue_max_kB=1650 PFC=0 wall_s=1.29
+[40] nsu_proxy/background/dcqcn seed=20261210 load=nominal profile=ai_half
+  flows=128/128 short_p95_us=219.411 all_p95_us=273.194 queue_max_kB=1628 PFC=0 wall_s=1.21
+[41] nsu_proxy/background/dcqcn seed=20261210 load=nominal profile=ai_double
+  flows=128/128 short_p95_us=219.411 all_p95_us=273.194 queue_max_kB=1628 PFC=0 wall_s=1.21
+[42] nsu_proxy/background/dcqcn seed=20261210 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=470.055 all_p95_us=627.595 queue_max_kB=3534 PFC=0 wall_s=1.73
+[43] nsu_proxy/background/timely seed=20261210 load=nominal profile=baseline
+  flows=128/128 short_p95_us=222.732 all_p95_us=276.82 queue_max_kB=1688 PFC=0 wall_s=1.31
+[44] nsu_proxy/background/timely seed=20261210 load=nominal profile=ecn_half
+  flows=128/128 short_p95_us=222.732 all_p95_us=276.82 queue_max_kB=1688 PFC=0 wall_s=1.28
+[45] nsu_proxy/background/timely seed=20261210 load=nominal profile=ecn_double
+  flows=128/128 short_p95_us=222.732 all_p95_us=276.82 queue_max_kB=1688 PFC=0 wall_s=1.28
+[46] nsu_proxy/background/timely seed=20261210 load=nominal profile=ai_half
+  flows=128/128 short_p95_us=222.732 all_p95_us=276.82 queue_max_kB=1688 PFC=0 wall_s=1.35
+[47] nsu_proxy/background/timely seed=20261210 load=nominal profile=ai_double
+  flows=128/128 short_p95_us=222.732 all_p95_us=276.82 queue_max_kB=1688 PFC=0 wall_s=1.24
+[48] nsu_proxy/background/timely seed=20261210 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=487.058 all_p95_us=607.985 queue_max_kB=3624 PFC=0 wall_s=1.68
+[49] nsu_proxy/background/hpcc seed=20261210 load=nominal profile=baseline
+  flows=128/128 short_p95_us=32.089 all_p95_us=512.376 queue_max_kB=170 PFC=0 wall_s=1.25
+[50] nsu_proxy/background/hpcc seed=20261210 load=nominal profile=ecn_half
+  flows=128/128 short_p95_us=32.089 all_p95_us=512.376 queue_max_kB=170 PFC=0 wall_s=1.19
+[51] nsu_proxy/background/hpcc seed=20261210 load=nominal profile=ecn_double
+  flows=128/128 short_p95_us=32.089 all_p95_us=512.376 queue_max_kB=170 PFC=0 wall_s=1.18
+[52] nsu_proxy/background/hpcc seed=20261210 load=nominal profile=ai_half
+  flows=128/128 short_p95_us=29.964 all_p95_us=521.848 queue_max_kB=161 PFC=0 wall_s=1.20
+[53] nsu_proxy/background/hpcc seed=20261210 load=nominal profile=ai_double
+  flows=128/128 short_p95_us=32.372 all_p95_us=536.809 queue_max_kB=182 PFC=0 wall_s=1.19
+[54] nsu_proxy/background/hpcc seed=20261210 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=34.587 all_p95_us=852.477 queue_max_kB=183 PFC=0 wall_s=1.39
+[55] multi_plane/all_reduce/dcqcn seed=20261210 load=nominal profile=baseline
+  flows=896/896 short_p95_us=59.815 all_p95_us=98.965 queue_max_kB=1466 PFC=0 wall_s=2.68
+[56] multi_plane/all_reduce/dcqcn seed=20261210 load=nominal profile=ecn_half
+  flows=896/896 short_p95_us=59.815 all_p95_us=98.965 queue_max_kB=1466 PFC=0 wall_s=2.75
+[57] multi_plane/all_reduce/dcqcn seed=20261210 load=nominal profile=ecn_double
+  flows=896/896 short_p95_us=59.815 all_p95_us=98.965 queue_max_kB=1466 PFC=0 wall_s=2.70
+[58] multi_plane/all_reduce/dcqcn seed=20261210 load=nominal profile=ai_half
+  flows=896/896 short_p95_us=59.815 all_p95_us=98.965 queue_max_kB=1466 PFC=0 wall_s=2.66
+[59] multi_plane/all_reduce/dcqcn seed=20261210 load=nominal profile=ai_double
+  flows=896/896 short_p95_us=59.815 all_p95_us=98.965 queue_max_kB=1466 PFC=0 wall_s=2.78
+[60] multi_plane/all_reduce/dcqcn seed=20261210 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=105.256 all_p95_us=214.409 queue_max_kB=2668 PFC=0 wall_s=3.92
+[61] multi_plane/all_reduce/timely seed=20261210 load=nominal profile=baseline
+  flows=896/896 short_p95_us=60.472 all_p95_us=101.897 queue_max_kB=1486 PFC=0 wall_s=2.92
+[62] multi_plane/all_reduce/timely seed=20261210 load=nominal profile=ecn_half
+  flows=896/896 short_p95_us=60.472 all_p95_us=101.897 queue_max_kB=1486 PFC=0 wall_s=2.82
+[63] multi_plane/all_reduce/timely seed=20261210 load=nominal profile=ecn_double
+  flows=896/896 short_p95_us=60.472 all_p95_us=101.897 queue_max_kB=1486 PFC=0 wall_s=2.93
+[64] multi_plane/all_reduce/timely seed=20261210 load=nominal profile=ai_half
+  flows=896/896 short_p95_us=60.472 all_p95_us=101.897 queue_max_kB=1486 PFC=0 wall_s=3.13
+[65] multi_plane/all_reduce/timely seed=20261210 load=nominal profile=ai_double
+  flows=896/896 short_p95_us=60.472 all_p95_us=101.897 queue_max_kB=1486 PFC=0 wall_s=3.23
+[66] multi_plane/all_reduce/timely seed=20261210 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=110.37 all_p95_us=219.52 queue_max_kB=2709 PFC=0 wall_s=7.64
+[67] multi_plane/all_reduce/hpcc seed=20261210 load=nominal profile=baseline
+  flows=896/896 short_p95_us=40.67 all_p95_us=156.96 queue_max_kB=456 PFC=0 wall_s=3.73
+[68] multi_plane/all_reduce/hpcc seed=20261210 load=nominal profile=ecn_half
+  flows=896/896 short_p95_us=40.67 all_p95_us=156.96 queue_max_kB=456 PFC=0 wall_s=3.17
+[69] multi_plane/all_reduce/hpcc seed=20261210 load=nominal profile=ecn_double
+  flows=896/896 short_p95_us=40.67 all_p95_us=156.96 queue_max_kB=456 PFC=0 wall_s=3.07
+[70] multi_plane/all_reduce/hpcc seed=20261210 load=nominal profile=ai_half
+  flows=896/896 short_p95_us=40.911 all_p95_us=160.243 queue_max_kB=444 PFC=0 wall_s=2.79
+[71] multi_plane/all_reduce/hpcc seed=20261210 load=nominal profile=ai_double
+  flows=896/896 short_p95_us=40.627 all_p95_us=156.608 queue_max_kB=460 PFC=0 wall_s=2.81
+[72] multi_plane/all_reduce/hpcc seed=20261210 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=43.269 all_p95_us=491.84 queue_max_kB=444 PFC=0 wall_s=3.83
+[73] multi_plane/many_to_one/dcqcn seed=20261210 load=nominal profile=baseline
+  flows=63/63 short_p95_us=373.976 all_p95_us=1072.357 queue_max_kB=9899 PFC=3 wall_s=1.10
+[74] multi_plane/many_to_one/dcqcn seed=20261210 load=nominal profile=ecn_half
+  flows=63/63 short_p95_us=365.699 all_p95_us=1068.856 queue_max_kB=9849 PFC=2 wall_s=1.07
+[75] multi_plane/many_to_one/dcqcn seed=20261210 load=nominal profile=ecn_double
+  flows=63/63 short_p95_us=375.734 all_p95_us=1072.357 queue_max_kB=9899 PFC=4 wall_s=1.09
+[76] multi_plane/many_to_one/dcqcn seed=20261210 load=nominal profile=ai_half
+  flows=63/63 short_p95_us=373.976 all_p95_us=1072.357 queue_max_kB=9899 PFC=3 wall_s=1.11
+[77] multi_plane/many_to_one/dcqcn seed=20261210 load=nominal profile=ai_double
+  flows=63/63 short_p95_us=373.976 all_p95_us=1072.357 queue_max_kB=9899 PFC=3 wall_s=1.04
+[78] multi_plane/many_to_one/dcqcn seed=20261210 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=396.077 all_p95_us=1575.435 queue_max_kB=11242 PFC=135 wall_s=1.13
+[79] multi_plane/many_to_one/timely seed=20261210 load=nominal profile=baseline
+  flows=63/63 short_p95_us=380.175 all_p95_us=1085.184 queue_max_kB=9975 PFC=5 wall_s=1.04
+[80] multi_plane/many_to_one/timely seed=20261210 load=nominal profile=ecn_half
+  flows=63/63 short_p95_us=380.175 all_p95_us=1085.184 queue_max_kB=9975 PFC=5 wall_s=1.04
+[81] multi_plane/many_to_one/timely seed=20261210 load=nominal profile=ecn_double
+  flows=63/63 short_p95_us=380.175 all_p95_us=1085.184 queue_max_kB=9975 PFC=5 wall_s=1.11
+[82] multi_plane/many_to_one/timely seed=20261210 load=nominal profile=ai_half
+  flows=63/63 short_p95_us=380.175 all_p95_us=1085.184 queue_max_kB=9975 PFC=5 wall_s=0.98
+[83] multi_plane/many_to_one/timely seed=20261210 load=nominal profile=ai_double
+  flows=63/63 short_p95_us=380.175 all_p95_us=1085.184 queue_max_kB=9975 PFC=5 wall_s=1.04
+[84] multi_plane/many_to_one/timely seed=20261210 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=435.225 all_p95_us=1602.636 queue_max_kB=11348 PFC=147 wall_s=1.16
+[85] multi_plane/many_to_one/hpcc seed=20261210 load=nominal profile=baseline
+  flows=63/63 short_p95_us=298.566 all_p95_us=1176.734 queue_max_kB=4184 PFC=0 wall_s=1.07
+[86] multi_plane/many_to_one/hpcc seed=20261210 load=nominal profile=ecn_half
+  flows=63/63 short_p95_us=298.566 all_p95_us=1176.734 queue_max_kB=4184 PFC=0 wall_s=1.04
+[87] multi_plane/many_to_one/hpcc seed=20261210 load=nominal profile=ecn_double
+  flows=63/63 short_p95_us=298.566 all_p95_us=1176.734 queue_max_kB=4184 PFC=0 wall_s=1.04
+[88] multi_plane/many_to_one/hpcc seed=20261210 load=nominal profile=ai_half
+  flows=63/63 short_p95_us=298.566 all_p95_us=1182.93 queue_max_kB=4184 PFC=0 wall_s=1.03
+[89] multi_plane/many_to_one/hpcc seed=20261210 load=nominal profile=ai_double
+  flows=63/63 short_p95_us=298.566 all_p95_us=1167.356 queue_max_kB=4184 PFC=0 wall_s=1.13
+[90] multi_plane/many_to_one/hpcc seed=20261210 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=298.566 all_p95_us=1738.144 queue_max_kB=4184 PFC=0 wall_s=1.20
+[91] multi_plane/background/dcqcn seed=20261210 load=nominal profile=baseline
+  flows=512/512 short_p95_us=244.616 all_p95_us=362.021 queue_max_kB=3751 PFC=0 wall_s=3.96
+[92] multi_plane/background/dcqcn seed=20261210 load=nominal profile=ecn_half
+  flows=512/512 short_p95_us=231.538 all_p95_us=512.83 queue_max_kB=3564 PFC=0 wall_s=4.43
+[93] multi_plane/background/dcqcn seed=20261210 load=nominal profile=ecn_double
+  flows=512/512 short_p95_us=251.944 all_p95_us=337.339 queue_max_kB=3919 PFC=0 wall_s=4.20
+[94] multi_plane/background/dcqcn seed=20261210 load=nominal profile=ai_half
+  flows=512/512 short_p95_us=244.616 all_p95_us=362.021 queue_max_kB=3751 PFC=0 wall_s=5.29
+[95] multi_plane/background/dcqcn seed=20261210 load=nominal profile=ai_double
+  flows=512/512 short_p95_us=244.616 all_p95_us=362.021 queue_max_kB=3751 PFC=0 wall_s=4.17
+[96] multi_plane/background/dcqcn seed=20261210 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=481.294 all_p95_us=892.151 queue_max_kB=6388 PFC=0 wall_s=6.43
+[97] multi_plane/background/timely seed=20261210 load=nominal profile=baseline
+  flows=512/512 short_p95_us=264.755 all_p95_us=347.28 queue_max_kB=4091 PFC=0 wall_s=4.00
+[98] multi_plane/background/timely seed=20261210 load=nominal profile=ecn_half
+  flows=512/512 short_p95_us=264.755 all_p95_us=347.28 queue_max_kB=4091 PFC=0 wall_s=4.10
+[99] multi_plane/background/timely seed=20261210 load=nominal profile=ecn_double
+  flows=512/512 short_p95_us=264.755 all_p95_us=347.28 queue_max_kB=4091 PFC=0 wall_s=3.92
+[100] multi_plane/background/timely seed=20261210 load=nominal profile=ai_half
+  flows=512/512 short_p95_us=264.755 all_p95_us=347.28 queue_max_kB=4091 PFC=0 wall_s=3.91
+[101] multi_plane/background/timely seed=20261210 load=nominal profile=ai_double
+  flows=512/512 short_p95_us=264.755 all_p95_us=347.28 queue_max_kB=4091 PFC=0 wall_s=3.93
+[102] multi_plane/background/timely seed=20261210 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=541.813 all_p95_us=742.261 queue_max_kB=7682 PFC=0 wall_s=6.15
+[103] multi_plane/background/hpcc seed=20261210 load=nominal profile=baseline
+  flows=512/512 short_p95_us=33.916 all_p95_us=657.784 queue_max_kB=310 PFC=0 wall_s=3.08
+[104] multi_plane/background/hpcc seed=20261210 load=nominal profile=ecn_half
+  flows=512/512 short_p95_us=33.916 all_p95_us=657.784 queue_max_kB=310 PFC=0 wall_s=3.20
+[105] multi_plane/background/hpcc seed=20261210 load=nominal profile=ecn_double
+  flows=512/512 short_p95_us=33.916 all_p95_us=657.784 queue_max_kB=310 PFC=0 wall_s=3.26
+[106] multi_plane/background/hpcc seed=20261210 load=nominal profile=ai_half
+  flows=512/512 short_p95_us=32.99 all_p95_us=657.184 queue_max_kB=310 PFC=0 wall_s=3.24
+[107] multi_plane/background/hpcc seed=20261210 load=nominal profile=ai_double
+  flows=512/512 short_p95_us=32.078 all_p95_us=650.506 queue_max_kB=324 PFC=0 wall_s=3.49
+[108] multi_plane/background/hpcc seed=20261210 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=33.031 all_p95_us=1004.696 queue_max_kB=318 PFC=0 wall_s=5.45
+[109] nsu_proxy/all_reduce/dcqcn seed=20261220 load=nominal profile=baseline
+  flows=224/224 short_p95_us=47.855 all_p95_us=57.476 queue_max_kB=347 PFC=0 wall_s=1.32
+[110] nsu_proxy/all_reduce/dcqcn seed=20261220 load=nominal profile=ecn_half
+  flows=224/224 short_p95_us=47.855 all_p95_us=57.476 queue_max_kB=347 PFC=0 wall_s=1.28
+[111] nsu_proxy/all_reduce/dcqcn seed=20261220 load=nominal profile=ecn_double
+  flows=224/224 short_p95_us=47.855 all_p95_us=57.476 queue_max_kB=347 PFC=0 wall_s=1.21
+[112] nsu_proxy/all_reduce/dcqcn seed=20261220 load=nominal profile=ai_half
+  flows=224/224 short_p95_us=47.855 all_p95_us=57.476 queue_max_kB=347 PFC=0 wall_s=1.11
+[113] nsu_proxy/all_reduce/dcqcn seed=20261220 load=nominal profile=ai_double
+  flows=224/224 short_p95_us=47.855 all_p95_us=57.476 queue_max_kB=347 PFC=0 wall_s=1.10
+[114] nsu_proxy/all_reduce/dcqcn seed=20261220 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=57.299 all_p95_us=94.088 queue_max_kB=592 PFC=0 wall_s=1.26
+[115] nsu_proxy/all_reduce/timely seed=20261220 load=nominal profile=baseline
+  flows=224/224 short_p95_us=48.315 all_p95_us=58.085 queue_max_kB=350 PFC=0 wall_s=1.16
+[116] nsu_proxy/all_reduce/timely seed=20261220 load=nominal profile=ecn_half
+  flows=224/224 short_p95_us=48.315 all_p95_us=58.085 queue_max_kB=350 PFC=0 wall_s=1.24
+[117] nsu_proxy/all_reduce/timely seed=20261220 load=nominal profile=ecn_double
+  flows=224/224 short_p95_us=48.315 all_p95_us=58.085 queue_max_kB=350 PFC=0 wall_s=1.11
+[118] nsu_proxy/all_reduce/timely seed=20261220 load=nominal profile=ai_half
+  flows=224/224 short_p95_us=48.315 all_p95_us=58.085 queue_max_kB=350 PFC=0 wall_s=1.05
+[119] nsu_proxy/all_reduce/timely seed=20261220 load=nominal profile=ai_double
+  flows=224/224 short_p95_us=48.315 all_p95_us=58.085 queue_max_kB=350 PFC=0 wall_s=1.22
+[120] nsu_proxy/all_reduce/timely seed=20261220 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=58.555 all_p95_us=95.876 queue_max_kB=605 PFC=0 wall_s=1.25
+[121] nsu_proxy/all_reduce/hpcc seed=20261220 load=nominal profile=baseline
+  flows=224/224 short_p95_us=32.608 all_p95_us=68.164 queue_max_kB=216 PFC=0 wall_s=1.19
+[122] nsu_proxy/all_reduce/hpcc seed=20261220 load=nominal profile=ecn_half
+  flows=224/224 short_p95_us=32.608 all_p95_us=68.164 queue_max_kB=216 PFC=0 wall_s=1.17
+[123] nsu_proxy/all_reduce/hpcc seed=20261220 load=nominal profile=ecn_double
+  flows=224/224 short_p95_us=32.608 all_p95_us=68.164 queue_max_kB=216 PFC=0 wall_s=1.08
+[124] nsu_proxy/all_reduce/hpcc seed=20261220 load=nominal profile=ai_half
+  flows=224/224 short_p95_us=32.429 all_p95_us=68.016 queue_max_kB=216 PFC=0 wall_s=1.28
+[125] nsu_proxy/all_reduce/hpcc seed=20261220 load=nominal profile=ai_double
+  flows=224/224 short_p95_us=32.371 all_p95_us=68.032 queue_max_kB=216 PFC=0 wall_s=1.18
+[126] nsu_proxy/all_reduce/hpcc seed=20261220 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=33.641 all_p95_us=149.49 queue_max_kB=190 PFC=0 wall_s=1.29
+[127] nsu_proxy/many_to_one/dcqcn seed=20261220 load=nominal profile=baseline
+  flows=15/15 short_p95_us=97.176 all_p95_us=256.354 queue_max_kB=1133 PFC=0 wall_s=0.86
+[128] nsu_proxy/many_to_one/dcqcn seed=20261220 load=nominal profile=ecn_half
+  flows=15/15 short_p95_us=97.176 all_p95_us=256.354 queue_max_kB=1133 PFC=0 wall_s=0.85
+[129] nsu_proxy/many_to_one/dcqcn seed=20261220 load=nominal profile=ecn_double
+  flows=15/15 short_p95_us=97.176 all_p95_us=256.354 queue_max_kB=1133 PFC=0 wall_s=0.83
+[130] nsu_proxy/many_to_one/dcqcn seed=20261220 load=nominal profile=ai_half
+  flows=15/15 short_p95_us=97.176 all_p95_us=256.354 queue_max_kB=1133 PFC=0 wall_s=0.80
+[131] nsu_proxy/many_to_one/dcqcn seed=20261220 load=nominal profile=ai_double
+  flows=15/15 short_p95_us=97.176 all_p95_us=256.354 queue_max_kB=1133 PFC=0 wall_s=0.79
+[132] nsu_proxy/many_to_one/dcqcn seed=20261220 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=107.785 all_p95_us=376.023 queue_max_kB=1683 PFC=0 wall_s=0.85
+[133] nsu_proxy/many_to_one/timely seed=20261220 load=nominal profile=baseline
+  flows=15/15 short_p95_us=98.271 all_p95_us=259.365 queue_max_kB=1142 PFC=0 wall_s=0.77
+[134] nsu_proxy/many_to_one/timely seed=20261220 load=nominal profile=ecn_half
+  flows=15/15 short_p95_us=98.271 all_p95_us=259.365 queue_max_kB=1142 PFC=0 wall_s=0.77
+[135] nsu_proxy/many_to_one/timely seed=20261220 load=nominal profile=ecn_double
+  flows=15/15 short_p95_us=98.271 all_p95_us=259.365 queue_max_kB=1142 PFC=0 wall_s=0.79
+[136] nsu_proxy/many_to_one/timely seed=20261220 load=nominal profile=ai_half
+  flows=15/15 short_p95_us=98.271 all_p95_us=259.365 queue_max_kB=1142 PFC=0 wall_s=0.80
+[137] nsu_proxy/many_to_one/timely seed=20261220 load=nominal profile=ai_double
+  flows=15/15 short_p95_us=98.271 all_p95_us=259.365 queue_max_kB=1142 PFC=0 wall_s=0.80
+[138] nsu_proxy/many_to_one/timely seed=20261220 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=109.281 all_p95_us=380.475 queue_max_kB=1696 PFC=0 wall_s=0.86
+[139] nsu_proxy/many_to_one/hpcc seed=20261220 load=nominal profile=baseline
+  flows=15/15 short_p95_us=73.029 all_p95_us=302.304 queue_max_kB=493 PFC=0 wall_s=0.82
+[140] nsu_proxy/many_to_one/hpcc seed=20261220 load=nominal profile=ecn_half
+  flows=15/15 short_p95_us=73.029 all_p95_us=302.304 queue_max_kB=493 PFC=0 wall_s=0.79
+[141] nsu_proxy/many_to_one/hpcc seed=20261220 load=nominal profile=ecn_double
+  flows=15/15 short_p95_us=73.029 all_p95_us=302.304 queue_max_kB=493 PFC=0 wall_s=0.83
+[142] nsu_proxy/many_to_one/hpcc seed=20261220 load=nominal profile=ai_half
+  flows=15/15 short_p95_us=73.029 all_p95_us=304.25 queue_max_kB=493 PFC=0 wall_s=0.79
+[143] nsu_proxy/many_to_one/hpcc seed=20261220 load=nominal profile=ai_double
+  flows=15/15 short_p95_us=73.116 all_p95_us=301.898 queue_max_kB=493 PFC=0 wall_s=0.78
+[144] nsu_proxy/many_to_one/hpcc seed=20261220 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=73.029 all_p95_us=442.176 queue_max_kB=493 PFC=0 wall_s=0.83
+[145] nsu_proxy/background/dcqcn seed=20261220 load=nominal profile=baseline
+  flows=128/128 short_p95_us=145.795 all_p95_us=226.091 queue_max_kB=1141 PFC=0 wall_s=1.26
+[146] nsu_proxy/background/dcqcn seed=20261220 load=nominal profile=ecn_half
+  flows=128/128 short_p95_us=110.785 all_p95_us=482.138 queue_max_kB=1002 PFC=0 wall_s=1.24
+[147] nsu_proxy/background/dcqcn seed=20261220 load=nominal profile=ecn_double
+  flows=128/128 short_p95_us=134.316 all_p95_us=223.79 queue_max_kB=1130 PFC=0 wall_s=1.34
+[148] nsu_proxy/background/dcqcn seed=20261220 load=nominal profile=ai_half
+  flows=128/128 short_p95_us=145.795 all_p95_us=226.091 queue_max_kB=1141 PFC=0 wall_s=1.33
+[149] nsu_proxy/background/dcqcn seed=20261220 load=nominal profile=ai_double
+  flows=128/128 short_p95_us=145.795 all_p95_us=226.091 queue_max_kB=1141 PFC=0 wall_s=1.38
+[150] nsu_proxy/background/dcqcn seed=20261220 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=286.272 all_p95_us=867.305 queue_max_kB=2063 PFC=0 wall_s=1.74
+[151] nsu_proxy/background/timely seed=20261220 load=nominal profile=baseline
+  flows=128/128 short_p95_us=138.944 all_p95_us=230.14 queue_max_kB=1159 PFC=0 wall_s=1.22
+[152] nsu_proxy/background/timely seed=20261220 load=nominal profile=ecn_half
+  flows=128/128 short_p95_us=138.944 all_p95_us=230.14 queue_max_kB=1159 PFC=0 wall_s=1.33
+[153] nsu_proxy/background/timely seed=20261220 load=nominal profile=ecn_double
+  flows=128/128 short_p95_us=138.944 all_p95_us=230.14 queue_max_kB=1159 PFC=0 wall_s=1.25
+[154] nsu_proxy/background/timely seed=20261220 load=nominal profile=ai_half
+  flows=128/128 short_p95_us=138.944 all_p95_us=230.14 queue_max_kB=1159 PFC=0 wall_s=1.33
+[155] nsu_proxy/background/timely seed=20261220 load=nominal profile=ai_double
+  flows=128/128 short_p95_us=138.944 all_p95_us=230.14 queue_max_kB=1159 PFC=0 wall_s=1.24
+[156] nsu_proxy/background/timely seed=20261220 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=342.476 all_p95_us=656.939 queue_max_kB=2283 PFC=0 wall_s=1.68
+[157] nsu_proxy/background/hpcc seed=20261220 load=nominal profile=baseline
+  flows=128/128 short_p95_us=33.409 all_p95_us=558.501 queue_max_kB=200 PFC=0 wall_s=1.20
+[158] nsu_proxy/background/hpcc seed=20261220 load=nominal profile=ecn_half
+  flows=128/128 short_p95_us=33.409 all_p95_us=558.501 queue_max_kB=200 PFC=0 wall_s=1.24
+[159] nsu_proxy/background/hpcc seed=20261220 load=nominal profile=ecn_double
+  flows=128/128 short_p95_us=33.409 all_p95_us=558.501 queue_max_kB=200 PFC=0 wall_s=1.27
+[160] nsu_proxy/background/hpcc seed=20261220 load=nominal profile=ai_half
+  flows=128/128 short_p95_us=33.269 all_p95_us=483.623 queue_max_kB=196 PFC=0 wall_s=1.94
+[161] nsu_proxy/background/hpcc seed=20261220 load=nominal profile=ai_double
+  flows=128/128 short_p95_us=33.466 all_p95_us=477.86 queue_max_kB=197 PFC=0 wall_s=2.19
+[162] nsu_proxy/background/hpcc seed=20261220 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=36.269 all_p95_us=877.898 queue_max_kB=171 PFC=0 wall_s=1.63
+[163] multi_plane/all_reduce/dcqcn seed=20261220 load=nominal profile=baseline
+  flows=896/896 short_p95_us=57.248 all_p95_us=90.798 queue_max_kB=890 PFC=0 wall_s=2.92
+[164] multi_plane/all_reduce/dcqcn seed=20261220 load=nominal profile=ecn_half
+  flows=896/896 short_p95_us=57.248 all_p95_us=90.798 queue_max_kB=886 PFC=0 wall_s=2.82
+[165] multi_plane/all_reduce/dcqcn seed=20261220 load=nominal profile=ecn_double
+  flows=896/896 short_p95_us=57.248 all_p95_us=90.798 queue_max_kB=890 PFC=0 wall_s=2.78
+[166] multi_plane/all_reduce/dcqcn seed=20261220 load=nominal profile=ai_half
+  flows=896/896 short_p95_us=57.248 all_p95_us=90.798 queue_max_kB=890 PFC=0 wall_s=2.88
+[167] multi_plane/all_reduce/dcqcn seed=20261220 load=nominal profile=ai_double
+  flows=896/896 short_p95_us=57.248 all_p95_us=90.798 queue_max_kB=890 PFC=0 wall_s=2.78
+[168] multi_plane/all_reduce/dcqcn seed=20261220 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=98.319 all_p95_us=178.919 queue_max_kB=1794 PFC=0 wall_s=4.06
+[169] multi_plane/all_reduce/timely seed=20261220 load=nominal profile=baseline
+  flows=896/896 short_p95_us=58.011 all_p95_us=92.778 queue_max_kB=896 PFC=0 wall_s=2.87
+[170] multi_plane/all_reduce/timely seed=20261220 load=nominal profile=ecn_half
+  flows=896/896 short_p95_us=58.011 all_p95_us=92.778 queue_max_kB=896 PFC=0 wall_s=2.84
+[171] multi_plane/all_reduce/timely seed=20261220 load=nominal profile=ecn_double
+  flows=896/896 short_p95_us=58.011 all_p95_us=92.778 queue_max_kB=896 PFC=0 wall_s=2.93
+[172] multi_plane/all_reduce/timely seed=20261220 load=nominal profile=ai_half
+  flows=896/896 short_p95_us=58.011 all_p95_us=92.778 queue_max_kB=896 PFC=0 wall_s=2.66
+[173] multi_plane/all_reduce/timely seed=20261220 load=nominal profile=ai_double
+  flows=896/896 short_p95_us=58.011 all_p95_us=92.778 queue_max_kB=896 PFC=0 wall_s=2.63
+[174] multi_plane/all_reduce/timely seed=20261220 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=103.963 all_p95_us=184.924 queue_max_kB=1834 PFC=0 wall_s=3.89
+[175] multi_plane/all_reduce/hpcc seed=20261220 load=nominal profile=baseline
+  flows=896/896 short_p95_us=40.5 all_p95_us=152.537 queue_max_kB=421 PFC=0 wall_s=2.68
+[176] multi_plane/all_reduce/hpcc seed=20261220 load=nominal profile=ecn_half
+  flows=896/896 short_p95_us=40.5 all_p95_us=152.537 queue_max_kB=421 PFC=0 wall_s=2.87
+[177] multi_plane/all_reduce/hpcc seed=20261220 load=nominal profile=ecn_double
+  flows=896/896 short_p95_us=40.5 all_p95_us=152.537 queue_max_kB=421 PFC=0 wall_s=2.83
+[178] multi_plane/all_reduce/hpcc seed=20261220 load=nominal profile=ai_half
+  flows=896/896 short_p95_us=40.049 all_p95_us=157.547 queue_max_kB=415 PFC=0 wall_s=2.72
+[179] multi_plane/all_reduce/hpcc seed=20261220 load=nominal profile=ai_double
+  flows=896/896 short_p95_us=40.333 all_p95_us=148.733 queue_max_kB=409 PFC=0 wall_s=2.71
+[180] multi_plane/all_reduce/hpcc seed=20261220 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=41.667 all_p95_us=493.022 queue_max_kB=411 PFC=0 wall_s=3.62
+[181] multi_plane/many_to_one/dcqcn seed=20261220 load=nominal profile=baseline
+  flows=63/63 short_p95_us=455.414 all_p95_us=1070.394 queue_max_kB=9876 PFC=6 wall_s=1.36
+[182] multi_plane/many_to_one/dcqcn seed=20261220 load=nominal profile=ecn_half
+  flows=63/63 short_p95_us=441.229 all_p95_us=1064.306 queue_max_kB=9863 PFC=3 wall_s=1.74
+[183] multi_plane/many_to_one/dcqcn seed=20261220 load=nominal profile=ecn_double
+  flows=63/63 short_p95_us=459.081 all_p95_us=1069.867 queue_max_kB=9881 PFC=7 wall_s=1.90
+[184] multi_plane/many_to_one/dcqcn seed=20261220 load=nominal profile=ai_half
+  flows=63/63 short_p95_us=455.414 all_p95_us=1070.394 queue_max_kB=9876 PFC=6 wall_s=1.33
+[185] multi_plane/many_to_one/dcqcn seed=20261220 load=nominal profile=ai_double
+  flows=63/63 short_p95_us=455.414 all_p95_us=1070.394 queue_max_kB=9876 PFC=6 wall_s=1.19
+[186] multi_plane/many_to_one/dcqcn seed=20261220 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=474.844 all_p95_us=1574.024 queue_max_kB=11278 PFC=128 wall_s=1.17
+[187] multi_plane/many_to_one/timely seed=20261220 load=nominal profile=baseline
+  flows=63/63 short_p95_us=464.526 all_p95_us=1082.496 queue_max_kB=9920 PFC=9 wall_s=1.02
+[188] multi_plane/many_to_one/timely seed=20261220 load=nominal profile=ecn_half
+  flows=63/63 short_p95_us=464.526 all_p95_us=1082.496 queue_max_kB=9920 PFC=9 wall_s=1.06
+[189] multi_plane/many_to_one/timely seed=20261220 load=nominal profile=ecn_double
+  flows=63/63 short_p95_us=464.526 all_p95_us=1082.496 queue_max_kB=9920 PFC=9 wall_s=1.02
+[190] multi_plane/many_to_one/timely seed=20261220 load=nominal profile=ai_half
+  flows=63/63 short_p95_us=464.526 all_p95_us=1082.496 queue_max_kB=9920 PFC=9 wall_s=1.02
+[191] multi_plane/many_to_one/timely seed=20261220 load=nominal profile=ai_double
+  flows=63/63 short_p95_us=464.526 all_p95_us=1082.496 queue_max_kB=9920 PFC=9 wall_s=1.01
+[192] multi_plane/many_to_one/timely seed=20261220 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=530.586 all_p95_us=1599.612 queue_max_kB=11544 PFC=142 wall_s=1.10
+[193] multi_plane/many_to_one/hpcc seed=20261220 load=nominal profile=baseline
+  flows=63/63 short_p95_us=332.496 all_p95_us=1173.71 queue_max_kB=4233 PFC=0 wall_s=1.07
+[194] multi_plane/many_to_one/hpcc seed=20261220 load=nominal profile=ecn_half
+  flows=63/63 short_p95_us=332.496 all_p95_us=1173.71 queue_max_kB=4233 PFC=0 wall_s=1.06
+[195] multi_plane/many_to_one/hpcc seed=20261220 load=nominal profile=ecn_double
+  flows=63/63 short_p95_us=332.496 all_p95_us=1173.71 queue_max_kB=4233 PFC=0 wall_s=0.99
+[196] multi_plane/many_to_one/hpcc seed=20261220 load=nominal profile=ai_half
+  flows=63/63 short_p95_us=332.496 all_p95_us=1184.272 queue_max_kB=4233 PFC=0 wall_s=1.05
+[197] multi_plane/many_to_one/hpcc seed=20261220 load=nominal profile=ai_double
+  flows=63/63 short_p95_us=332.496 all_p95_us=1166.556 queue_max_kB=4233 PFC=0 wall_s=1.06
+[198] multi_plane/many_to_one/hpcc seed=20261220 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=332.496 all_p95_us=1735.97 queue_max_kB=4233 PFC=0 wall_s=1.11
+[199] multi_plane/background/dcqcn seed=20261220 load=nominal profile=baseline
+  flows=512/512 short_p95_us=148.625 all_p95_us=299.709 queue_max_kB=3307 PFC=0 wall_s=3.77
+[200] multi_plane/background/dcqcn seed=20261220 load=nominal profile=ecn_half
+  flows=512/512 short_p95_us=142.763 all_p95_us=486.131 queue_max_kB=3370 PFC=0 wall_s=3.83
+[201] multi_plane/background/dcqcn seed=20261220 load=nominal profile=ecn_double
+  flows=512/512 short_p95_us=149.785 all_p95_us=272.37 queue_max_kB=3260 PFC=0 wall_s=3.51
+[202] multi_plane/background/dcqcn seed=20261220 load=nominal profile=ai_half
+  flows=512/512 short_p95_us=148.625 all_p95_us=299.709 queue_max_kB=3307 PFC=0 wall_s=3.85
+[203] multi_plane/background/dcqcn seed=20261220 load=nominal profile=ai_double
+  flows=512/512 short_p95_us=148.625 all_p95_us=299.709 queue_max_kB=3307 PFC=0 wall_s=3.69
+[204] multi_plane/background/dcqcn seed=20261220 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=346.599 all_p95_us=741.315 queue_max_kB=5255 PFC=0 wall_s=6.28
+[205] multi_plane/background/timely seed=20261220 load=nominal profile=baseline
+  flows=512/512 short_p95_us=153.475 all_p95_us=280.593 queue_max_kB=3282 PFC=0 wall_s=3.92
+[206] multi_plane/background/timely seed=20261220 load=nominal profile=ecn_half
+  flows=512/512 short_p95_us=153.475 all_p95_us=280.593 queue_max_kB=3282 PFC=0 wall_s=4.00
+[207] multi_plane/background/timely seed=20261220 load=nominal profile=ecn_double
+  flows=512/512 short_p95_us=153.475 all_p95_us=280.593 queue_max_kB=3282 PFC=0 wall_s=3.90
+[208] multi_plane/background/timely seed=20261220 load=nominal profile=ai_half
+  flows=512/512 short_p95_us=153.475 all_p95_us=280.595 queue_max_kB=3282 PFC=0 wall_s=6.32
+[209] multi_plane/background/timely seed=20261220 load=nominal profile=ai_double
+  flows=512/512 short_p95_us=153.475 all_p95_us=280.599 queue_max_kB=3282 PFC=0 wall_s=5.17
+[210] multi_plane/background/timely seed=20261220 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=389.328 all_p95_us=688.488 queue_max_kB=4926 PFC=0 wall_s=7.00
+[211] multi_plane/background/hpcc seed=20261220 load=nominal profile=baseline
+  flows=512/512 short_p95_us=31.407 all_p95_us=566.007 queue_max_kB=254 PFC=0 wall_s=3.44
+[212] multi_plane/background/hpcc seed=20261220 load=nominal profile=ecn_half
+  flows=512/512 short_p95_us=31.407 all_p95_us=566.007 queue_max_kB=254 PFC=0 wall_s=3.14
+[213] multi_plane/background/hpcc seed=20261220 load=nominal profile=ecn_double
+  flows=512/512 short_p95_us=31.407 all_p95_us=566.007 queue_max_kB=254 PFC=0 wall_s=3.21
+[214] multi_plane/background/hpcc seed=20261220 load=nominal profile=ai_half
+  flows=512/512 short_p95_us=30.595 all_p95_us=544.925 queue_max_kB=279 PFC=0 wall_s=3.03
+[215] multi_plane/background/hpcc seed=20261220 load=nominal profile=ai_double
+  flows=512/512 short_p95_us=31.33 all_p95_us=542.397 queue_max_kB=281 PFC=0 wall_s=3.11
+[216] multi_plane/background/hpcc seed=20261220 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=32.378 all_p95_us=888.837 queue_max_kB=272 PFC=0 wall_s=4.17
+PHASE B: SELECTING CANDIDATE SETTINGS
+{'topology': 'nsu_proxy', 'traffic': 'all_reduce', 'algorithm': 'dcqcn', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 48.878, 'selected_short_p95_us': 48.878}
+{'topology': 'nsu_proxy', 'traffic': 'all_reduce', 'algorithm': 'timely', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 49.313, 'selected_short_p95_us': 49.313}
+{'topology': 'nsu_proxy', 'traffic': 'all_reduce', 'algorithm': 'hpcc', 'selected_profile': 'ai_double', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 33.51649999999999, 'selected_short_p95_us': 33.4405}
+{'topology': 'nsu_proxy', 'traffic': 'many_to_one', 'algorithm': 'dcqcn', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 89.208, 'selected_short_p95_us': 89.208}
+{'topology': 'nsu_proxy', 'traffic': 'many_to_one', 'algorithm': 'timely', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 90.207, 'selected_short_p95_us': 90.207}
+{'topology': 'nsu_proxy', 'traffic': 'many_to_one', 'algorithm': 'hpcc', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 71.72399999999999, 'selected_short_p95_us': 71.72399999999999}
+{'topology': 'nsu_proxy', 'traffic': 'background', 'algorithm': 'dcqcn', 'selected_profile': 'ecn_double', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 182.603, 'selected_short_p95_us': 176.816}
+{'topology': 'nsu_proxy', 'traffic': 'background', 'algorithm': 'timely', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 180.838, 'selected_short_p95_us': 180.838}
+{'topology': 'nsu_proxy', 'traffic': 'background', 'algorithm': 'hpcc', 'selected_profile': 'ai_half', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 32.748999999999995, 'selected_short_p95_us': 31.6165}
+{'topology': 'multi_plane', 'traffic': 'all_reduce', 'algorithm': 'dcqcn', 'selected_profile': 'ecn_half', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 58.531499999999994, 'selected_short_p95_us': 58.531499999999994}
+{'topology': 'multi_plane', 'traffic': 'all_reduce', 'algorithm': 'timely', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 59.2415, 'selected_short_p95_us': 59.2415}
+{'topology': 'multi_plane', 'traffic': 'all_reduce', 'algorithm': 'hpcc', 'selected_profile': 'ai_double', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 40.585, 'selected_short_p95_us': 40.480000000000004}
+{'topology': 'multi_plane', 'traffic': 'many_to_one', 'algorithm': 'dcqcn', 'selected_profile': 'ecn_half', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 414.695, 'selected_short_p95_us': 403.464}
+{'topology': 'multi_plane', 'traffic': 'many_to_one', 'algorithm': 'timely', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 422.3505, 'selected_short_p95_us': 422.3505}
+{'topology': 'multi_plane', 'traffic': 'many_to_one', 'algorithm': 'hpcc', 'selected_profile': 'ai_double', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 315.53099999999995, 'selected_short_p95_us': 315.53099999999995}
+{'topology': 'multi_plane', 'traffic': 'background', 'algorithm': 'dcqcn', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 196.6205, 'selected_short_p95_us': 196.6205}
+{'topology': 'multi_plane', 'traffic': 'background', 'algorithm': 'timely', 'selected_profile': 'baseline', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 209.115, 'selected_short_p95_us': 209.115}
+{'topology': 'multi_plane', 'traffic': 'background', 'algorithm': 'hpcc', 'selected_profile': 'ai_double', 'selection_status': 'eligible_candidate', 'baseline_short_p95_us': 32.6615, 'selected_short_p95_us': 31.704}
+PHASE C: HELD-OUT VALIDATION
+[217] nsu_proxy/all_reduce/dcqcn seed=20261230 load=nominal profile=baseline
+  flows=224/224 short_p95_us=32.008 all_p95_us=57.12 queue_max_kB=343 PFC=0 wall_s=1.10
+[218] nsu_proxy/all_reduce/dcqcn seed=20261230 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=42.932 all_p95_us=88.598 queue_max_kB=638 PFC=0 wall_s=1.16
+[219] nsu_proxy/all_reduce/timely seed=20261230 load=nominal profile=baseline
+  flows=224/224 short_p95_us=32.338 all_p95_us=57.71 queue_max_kB=346 PFC=0 wall_s=1.08
+[220] nsu_proxy/all_reduce/timely seed=20261230 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=43.392 all_p95_us=90.201 queue_max_kB=651 PFC=0 wall_s=1.21
+[221] nsu_proxy/all_reduce/hpcc seed=20261230 load=nominal profile=baseline
+  flows=224/224 short_p95_us=25.964 all_p95_us=66.054 queue_max_kB=181 PFC=0 wall_s=1.11
+[222] nsu_proxy/all_reduce/hpcc seed=20261230 load=nominal profile=ai_double
+  flows=224/224 short_p95_us=25.964 all_p95_us=66.058 queue_max_kB=181 PFC=0 wall_s=1.09
+[223] nsu_proxy/all_reduce/hpcc seed=20261230 load=high_bulk profile=baseline
+  flows=224/224 short_p95_us=29.5 all_p95_us=129.082 queue_max_kB=221 PFC=0 wall_s=1.20
+[224] nsu_proxy/all_reduce/hpcc seed=20261230 load=high_bulk profile=ai_double
+  flows=224/224 short_p95_us=30.374 all_p95_us=134.676 queue_max_kB=237 PFC=0 wall_s=1.28
+[225] nsu_proxy/many_to_one/dcqcn seed=20261230 load=nominal profile=baseline
+  flows=15/15 short_p95_us=81.24 all_p95_us=256.354 queue_max_kB=1175 PFC=0 wall_s=0.85
+[226] nsu_proxy/many_to_one/dcqcn seed=20261230 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=85.541 all_p95_us=376.023 queue_max_kB=1725 PFC=0 wall_s=0.82
+[227] nsu_proxy/many_to_one/timely seed=20261230 load=nominal profile=baseline
+  flows=15/15 short_p95_us=82.143 all_p95_us=259.365 queue_max_kB=1184 PFC=0 wall_s=0.82
+[228] nsu_proxy/many_to_one/timely seed=20261230 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=86.496 all_p95_us=380.475 queue_max_kB=1738 PFC=0 wall_s=0.83
+[229] nsu_proxy/many_to_one/hpcc seed=20261230 load=nominal profile=baseline
+  flows=15/15 short_p95_us=70.419 all_p95_us=307.277 queue_max_kB=555 PFC=0 wall_s=0.82
+[230] nsu_proxy/many_to_one/hpcc seed=20261230 load=high_bulk profile=baseline
+  flows=15/15 short_p95_us=70.419 all_p95_us=442.303 queue_max_kB=555 PFC=0 wall_s=0.81
+[231] nsu_proxy/background/dcqcn seed=20261230 load=nominal profile=baseline
+  flows=128/128 short_p95_us=142.491 all_p95_us=244.595 queue_max_kB=1535 PFC=0 wall_s=1.28
+[232] nsu_proxy/background/dcqcn seed=20261230 load=nominal profile=ecn_double
+  flows=128/128 short_p95_us=144.14 all_p95_us=243.142 queue_max_kB=1552 PFC=0 wall_s=1.38
+[233] nsu_proxy/background/dcqcn seed=20261230 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=318.041 all_p95_us=588.021 queue_max_kB=2959 PFC=0 wall_s=1.75
+[234] nsu_proxy/background/dcqcn seed=20261230 load=high_bulk profile=ecn_double
+  flows=128/128 short_p95_us=345.451 all_p95_us=497.107 queue_max_kB=3208 PFC=0 wall_s=1.69
+[235] nsu_proxy/background/timely seed=20261230 load=nominal profile=baseline
+  flows=128/128 short_p95_us=163.664 all_p95_us=248.282 queue_max_kB=1665 PFC=0 wall_s=1.38
+[236] nsu_proxy/background/timely seed=20261230 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=364.352 all_p95_us=516.761 queue_max_kB=3479 PFC=0 wall_s=1.86
+[237] nsu_proxy/background/hpcc seed=20261230 load=nominal profile=baseline
+  flows=128/128 short_p95_us=26.785 all_p95_us=494.769 queue_max_kB=178 PFC=0 wall_s=2.13
+[238] nsu_proxy/background/hpcc seed=20261230 load=nominal profile=ai_half
+  flows=128/128 short_p95_us=27.668 all_p95_us=514.104 queue_max_kB=172 PFC=0 wall_s=1.34
+[239] nsu_proxy/background/hpcc seed=20261230 load=high_bulk profile=baseline
+  flows=128/128 short_p95_us=27.085 all_p95_us=757.329 queue_max_kB=177 PFC=0 wall_s=1.46
+[240] nsu_proxy/background/hpcc seed=20261230 load=high_bulk profile=ai_half
+  flows=128/128 short_p95_us=26.458 all_p95_us=779.729 queue_max_kB=164 PFC=0 wall_s=1.41
+[241] multi_plane/all_reduce/dcqcn seed=20261230 load=nominal profile=baseline
+  flows=896/896 short_p95_us=61.119 all_p95_us=90.928 queue_max_kB=895 PFC=0 wall_s=2.89
+[242] multi_plane/all_reduce/dcqcn seed=20261230 load=nominal profile=ecn_half
+  flows=896/896 short_p95_us=61.119 all_p95_us=90.928 queue_max_kB=895 PFC=0 wall_s=2.86
+[243] multi_plane/all_reduce/dcqcn seed=20261230 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=123.991 all_p95_us=216.479 queue_max_kB=2236 PFC=0 wall_s=4.35
+[244] multi_plane/all_reduce/dcqcn seed=20261230 load=high_bulk profile=ecn_half
+  flows=896/896 short_p95_us=123.779 all_p95_us=217.709 queue_max_kB=2236 PFC=0 wall_s=4.55
+[245] multi_plane/all_reduce/timely seed=20261230 load=nominal profile=baseline
+  flows=896/896 short_p95_us=61.492 all_p95_us=92.395 queue_max_kB=910 PFC=0 wall_s=2.81
+[246] multi_plane/all_reduce/timely seed=20261230 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=129.265 all_p95_us=222.937 queue_max_kB=2373 PFC=0 wall_s=4.14
+[247] multi_plane/all_reduce/hpcc seed=20261230 load=nominal profile=baseline
+  flows=896/896 short_p95_us=41.409 all_p95_us=143.472 queue_max_kB=477 PFC=0 wall_s=2.73
+[248] multi_plane/all_reduce/hpcc seed=20261230 load=nominal profile=ai_double
+  flows=896/896 short_p95_us=41.035 all_p95_us=144.541 queue_max_kB=484 PFC=0 wall_s=2.79
+[249] multi_plane/all_reduce/hpcc seed=20261230 load=high_bulk profile=baseline
+  flows=896/896 short_p95_us=43.168 all_p95_us=582.271 queue_max_kB=425 PFC=0 wall_s=3.51
+[250] multi_plane/all_reduce/hpcc seed=20261230 load=high_bulk profile=ai_double
+  flows=896/896 short_p95_us=43.3 all_p95_us=582.858 queue_max_kB=423 PFC=0 wall_s=3.72
+[251] multi_plane/many_to_one/dcqcn seed=20261230 load=nominal profile=baseline
+  flows=63/63 short_p95_us=397.729 all_p95_us=1072.357 queue_max_kB=9715 PFC=7 wall_s=1.05
+[252] multi_plane/many_to_one/dcqcn seed=20261230 load=nominal profile=ecn_half
+  flows=63/63 short_p95_us=384.042 all_p95_us=1068.358 queue_max_kB=9657 PFC=5 wall_s=1.05
+[253] multi_plane/many_to_one/dcqcn seed=20261230 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=421.06 all_p95_us=1582.054 queue_max_kB=11245 PFC=131 wall_s=1.16
+[254] multi_plane/many_to_one/dcqcn seed=20261230 load=high_bulk profile=ecn_half
+  flows=63/63 short_p95_us=384.042 all_p95_us=1573.676 queue_max_kB=11222 PFC=118 wall_s=1.24
+[255] multi_plane/many_to_one/timely seed=20261230 load=nominal profile=baseline
+  flows=63/63 short_p95_us=402.435 all_p95_us=1085.184 queue_max_kB=9752 PFC=10 wall_s=1.00
+[256] multi_plane/many_to_one/timely seed=20261230 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=457.485 all_p95_us=1602.636 queue_max_kB=11348 PFC=144 wall_s=1.09
+[257] multi_plane/many_to_one/hpcc seed=20261230 load=nominal profile=baseline
+  flows=63/63 short_p95_us=321.795 all_p95_us=1175.374 queue_max_kB=4177 PFC=0 wall_s=1.04
+[258] multi_plane/many_to_one/hpcc seed=20261230 load=nominal profile=ai_double
+  flows=63/63 short_p95_us=321.795 all_p95_us=1170.464 queue_max_kB=4177 PFC=0 wall_s=1.06
+[259] multi_plane/many_to_one/hpcc seed=20261230 load=high_bulk profile=baseline
+  flows=63/63 short_p95_us=321.795 all_p95_us=1735.298 queue_max_kB=4177 PFC=0 wall_s=1.08
+[260] multi_plane/many_to_one/hpcc seed=20261230 load=high_bulk profile=ai_double
+  flows=63/63 short_p95_us=321.795 all_p95_us=1717.464 queue_max_kB=4177 PFC=0 wall_s=1.09
+[261] multi_plane/background/dcqcn seed=20261230 load=nominal profile=baseline
+  flows=512/512 short_p95_us=169.58 all_p95_us=265.44 queue_max_kB=2041 PFC=0 wall_s=4.13
+[262] multi_plane/background/dcqcn seed=20261230 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=369.035 all_p95_us=679.023 queue_max_kB=4832 PFC=0 wall_s=7.51
+[263] multi_plane/background/timely seed=20261230 load=nominal profile=baseline
+  flows=512/512 short_p95_us=173.978 all_p95_us=272.367 queue_max_kB=2124 PFC=0 wall_s=4.30
+[264] multi_plane/background/timely seed=20261230 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=400.32 all_p95_us=601.819 queue_max_kB=4523 PFC=0 wall_s=6.00
+[265] multi_plane/background/hpcc seed=20261230 load=nominal profile=baseline
+  flows=512/512 short_p95_us=28.636 all_p95_us=599.976 queue_max_kB=239 PFC=0 wall_s=3.30
+[266] multi_plane/background/hpcc seed=20261230 load=nominal profile=ai_double
+  flows=512/512 short_p95_us=30.225 all_p95_us=593.262 queue_max_kB=256 PFC=0 wall_s=3.29
+[267] multi_plane/background/hpcc seed=20261230 load=high_bulk profile=baseline
+  flows=512/512 short_p95_us=32.452 all_p95_us=931.944 queue_max_kB=284 PFC=0 wall_s=4.56
+[268] multi_plane/background/hpcc seed=20261230 load=high_bulk profile=ai_double
+  flows=512/512 short_p95_us=31.043 all_p95_us=897.57 queue_max_kB=285 PFC=0 wall_s=4.60
+PHASE D: REPLAY AND MATRIX VERIFICATION
+Exact pilot raw-output replays: 18/18
+
+{
+  "total_cases": 268,
+  "baseline_cases": 108,
+  "training_tuning_cases": 144,
+  "extra_heldout_cases": 16,
+  "paired_input_groups": 36,
+  "offered_flows": 83016,
+  "completed_flows": 83016,
+  "unfinished_flows": 0,
+  "cases_with_unfinished_flows": 0,
+  "cases_with_late_completions": 0,
+  "matrix_validation": "PASSED",
+  "scientific_acceptance": "PENDING_REVIEW"
+}
+EXPERIMENT SWEEPS COMPLETE
+Reproducing smoke tests and comparing raw measurements
+Replaying smoke test: dcqcn
+Replaying smoke test: timely
+Replaying smoke test: hpcc
+{
+  "clean_workspace_build": "PASSED",
+  "stage_counts": {
+    "smoke": {
+      "expected_cases": 3,
+      "original_raw_files": 9,
+      "reproduced_raw_files": 9
+    },
+    "pilot-v1": {
+      "expected_cases": 18,
+      "original_raw_files": 54,
+      "reproduced_raw_files": 54
+    },
+    "sweep-v1": {
+      "expected_cases": 268,
+      "original_raw_files": 804,
+      "reproduced_raw_files": 804
+    }
+  },
+  "raw_measurement_files_compared": 867,
+  "identical_raw_measurement_files": 867,
+  "raw_measurement_differences": 0,
+  "generated_input_files_compared": 96,
+  "generated_input_differences": [],
+  "status": "PASSED"
+}
+FULL EXPERIMENT REPRODUCTION PASSED

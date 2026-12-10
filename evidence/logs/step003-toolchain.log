@@ -1,0 +1,11 @@
+
+--- Unprivileged execution identity ---
+uid=62053 gid=62053 groups=62053
+
+--- Downloading Micromamba ---
+
+--- Extracting standalone executable ---
+tar (child): bzip2: Cannot exec: No such file or directory
+tar (child): Error is not recoverable: exiting now
+tar: Child returned status 2
+tar: Error is not recoverable: exiting now

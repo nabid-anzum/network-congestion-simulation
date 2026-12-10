@@ -1,0 +1,645 @@
+Waf: Entering directory `/opt/msc-network-congestion/build-src/simulation/build'
+[ 14/975] install-ns3-header: src/applications/model/udp-client.h -> build/ns3/udp-client.h
+[ 15/975] install-ns3-header: src/applications/model/v4ping.h -> build/ns3/v4ping.h
+[ 16/975] install-ns3-header: src/applications/model/packet-sink.h -> build/ns3/packet-sink.h
+[ 17/975] install-ns3-header: src/applications/helper/ping6-helper.h -> build/ns3/ping6-helper.h
+[ 18/975] install-ns3-header: src/applications/model/udp-echo-client.h -> build/ns3/udp-echo-client.h
+[ 19/975] install-ns3-header: src/applications/model/radvd-prefix.h -> build/ns3/radvd-prefix.h
+[ 20/975] install-ns3-header: src/applications/model/ping6.h -> build/ns3/ping6.h
+[ 22/975] install-ns3-header: src/applications/helper/rdma-client-helper.h -> build/ns3/rdma-client-helper.h
+[ 22/975] install-ns3-header: src/applications/helper/udp-echo-helper.h -> build/ns3/udp-echo-helper.h
+[ 23/975] install-ns3-header: src/applications/helper/on-off-helper.h -> build/ns3/on-off-helper.h
+[ 24/975] install-ns3-header: src/applications/helper/v4ping-helper.h -> build/ns3/v4ping-helper.h
+[ 25/975] install-ns3-header: src/applications/model/packet-loss-counter.h -> build/ns3/packet-loss-counter.h
+[ 26/975] install-ns3-header: src/applications/model/udp-trace-client.h -> build/ns3/udp-trace-client.h
+[ 27/975] install-ns3-header: src/applications/helper/packet-sink-helper.h -> build/ns3/packet-sink-helper.h
+[ 28/975] install-ns3-header: src/applications/model/rdma-client.h -> build/ns3/rdma-client.h
+[ 29/975] install-ns3-header: src/applications/model/udp-echo-server.h -> build/ns3/udp-echo-server.h
+[ 30/975] install-ns3-header: src/applications/model/bulk-send-application.h -> build/ns3/bulk-send-application.h
+[ 31/975] install-ns3-header: src/applications/helper/udp-client-server-helper.h -> build/ns3/udp-client-server-helper.h
+[ 32/975] install-ns3-header: src/applications/model/radvd.h -> build/ns3/radvd.h
+[ 33/975] install-ns3-header: src/applications/helper/bulk-send-helper.h -> build/ns3/bulk-send-helper.h
+[ 34/975] install-ns3-header: src/applications/model/udp-server.h -> build/ns3/udp-server.h
+[ 47/975] install-ns3-header: src/applications/model/radvd-interface.h -> build/ns3/radvd-interface.h
+[ 48/975] install-ns3-header: src/bridge/model/bridge-net-device.h -> build/ns3/bridge-net-device.h
+[ 48/975] install-ns3-header: src/applications/model/onoff-application.h -> build/ns3/onoff-application.h
+[ 49/975] install-ns3-header: src/bridge/model/bridge-channel.h -> build/ns3/bridge-channel.h
+[ 50/975] install-ns3-header: src/bridge/helper/bridge-helper.h -> build/ns3/bridge-helper.h
+[ 51/975] install-ns3-header: src/config-store/model/file-config.h -> build/ns3/file-config.h
+[ 52/975] install-ns3-header: src/config-store/model/config-store.h -> build/ns3/config-store.h
+[ 53/975] install-ns3-header: src/core/model/hash.h -> build/ns3/hash.h
+[ 54/975] install-ns3-header: src/core/model/log.h -> build/ns3/log.h
+[ 55/975] install-ns3-header: src/core/model/object-vector.h -> build/ns3/object-vector.h
+[ 56/975] install-ns3-header: src/core/model/int-to-type.h -> build/ns3/int-to-type.h
+[ 57/975] install-ns3-header: src/core/model/synchronizer.h -> build/ns3/synchronizer.h
+[ 58/975] install-ns3-header: src/core/model/type-id.h -> build/ns3/type-id.h
+[ 59/975] install-ns3-header: src/core/model/object-map.h -> build/ns3/object-map.h
+[ 60/975] install-ns3-header: src/core/model/calendar-scheduler.h -> build/ns3/calendar-scheduler.h
+[ 61/975] install-ns3-header: src/core/model/math.h -> build/ns3/math.h
+[ 62/975] install-ns3-header: src/core/model/scheduler.h -> build/ns3/scheduler.h
+[ 63/975] install-ns3-header: src/core/model/integer.h -> build/ns3/integer.h
+[ 64/975] install-ns3-header: src/core/model/list-scheduler.h -> build/ns3/list-scheduler.h
+[ 65/975] install-ns3-header: src/core/model/attribute-helper.h -> build/ns3/attribute-helper.h
+[ 66/975] install-ns3-header: src/core/model/simulator.h -> build/ns3/simulator.h
+[ 67/975] install-ns3-header: src/core/model/rng-seed-manager.h -> build/ns3/rng-seed-manager.h
+[ 68/975] install-ns3-header: src/core/model/boolean.h -> build/ns3/boolean.h
+[ 70/975] install-ns3-header: src/core/model/hash-fnv.h -> build/ns3/hash-fnv.h
+[ 70/975] install-ns3-header: src/core/model/abort.h -> build/ns3/abort.h
+[ 71/975] install-ns3-header: src/core/model/trace-source-accessor.h -> build/ns3/trace-source-accessor.h
+[ 72/975] install-ns3-header: src/core/model/callback.h -> build/ns3/callback.h
+[ 73/975] install-ns3-header: src/core/model/system-condition.h -> build/ns3/system-condition.h
+[ 74/975] install-ns3-header: src/core/model/assert.h -> build/ns3/assert.h
+[ 75/975] install-ns3-header: src/core/model/singleton.h -> build/ns3/singleton.h
+[ 77/975] install-ns3-header: src/core/model/type-name.h -> build/ns3/type-name.h
+[ 77/975] install-ns3-header: src/core/model/test.h -> build/ns3/test.h
+[ 78/975] install-ns3-header: src/core/model/make-event.h -> build/ns3/make-event.h
+[ 79/975] install-ns3-header: src/core/model/attribute-construction-list.h -> build/ns3/attribute-construction-list.h
+[ 80/975] install-ns3-header: src/core/model/int64x64.h -> build/ns3/int64x64.h
+[ 81/975] install-ns3-header: src/core/model/timer.h -> build/ns3/timer.h
+[ 82/975] install-ns3-header: src/core/model/pointer.h -> build/ns3/pointer.h
+[ 83/975] install-ns3-header: src/core/model/deprecated.h -> build/ns3/deprecated.h
+[ 84/975] install-ns3-header: src/core/model/hash-murmur3.h -> build/ns3/hash-murmur3.h
+[ 85/975] install-ns3-header: src/core/model/unix-fd-reader.h -> build/ns3/unix-fd-reader.h
+[ 86/975] install-ns3-header: src/core/model/default-simulator-impl.h -> build/ns3/default-simulator-impl.h
+[ 87/975] install-ns3-header: src/core/model/unused.h -> build/ns3/unused.h
+[ 88/975] install-ns3-header: src/core/model/attribute.h -> build/ns3/attribute.h
+[ 89/975] install-ns3-header: src/core/model/ref-count-base.h -> build/ns3/ref-count-base.h
+[ 91/975] install-ns3-header: src/core/model/simulator-impl.h -> build/ns3/simulator-impl.h
+[ 90/975] install-ns3-header: src/core/model/random-variable.h -> build/ns3/random-variable.h
+[ 93/975] install-ns3-header: src/core/model/wall-clock-synchronizer.h -> build/ns3/wall-clock-synchronizer.h
+[ 94/975] install-ns3-header: src/core/model/system-thread.h -> build/ns3/system-thread.h
+[ 95/975] install-ns3-header: src/core/model/realtime-simulator-impl.h -> build/ns3/realtime-simulator-impl.h
+[ 92/975] install-ns3-header: src/core/model/system-mutex.h -> build/ns3/system-mutex.h
+[ 96/975] install-ns3-header: src/core/model/hash-function.h -> build/ns3/hash-function.h
+[ 97/975] install-ns3-header: src/core/model/map-scheduler.h -> build/ns3/map-scheduler.h
+[ 98/975] install-ns3-header: src/core/model/watchdog.h -> build/ns3/watchdog.h
+[ 99/975] install-ns3-header: src/core/model/int64x64-double.h -> build/ns3/int64x64-double.h
+[100/975] install-ns3-header: src/core/model/traced-callback.h -> build/ns3/traced-callback.h
+[101/975] install-ns3-header: src/core/model/traced-value.h -> build/ns3/traced-value.h
+[102/975] install-ns3-header: src/core/model/int64x64-128.h -> build/ns3/int64x64-128.h
+[103/975] install-ns3-header: src/core/model/random-variable-stream.h -> build/ns3/random-variable-stream.h
+[104/975] install-ns3-header: src/core/model/event-id.h -> build/ns3/event-id.h
+[105/975] install-ns3-header: src/core/model/vector.h -> build/ns3/vector.h
+[106/975] install-ns3-header: src/core/model/timer-impl.h -> build/ns3/timer-impl.h
+[107/975] install-ns3-header: src/core/model/uinteger.h -> build/ns3/uinteger.h
+[108/975] install-ns3-header: src/core/model/object-ptr-container.h -> build/ns3/object-ptr-container.h
+[109/975] install-ns3-header: src/core/model/breakpoint.h -> build/ns3/breakpoint.h
+[110/975] install-ns3-header: src/core/model/fatal-error.h -> build/ns3/fatal-error.h
+[111/975] install-ns3-header: src/core/model/object-base.h -> build/ns3/object-base.h
+[112/975] install-ns3-header: src/core/model/simple-ref-count.h -> build/ns3/simple-ref-count.h
+[113/975] install-ns3-header: src/core/model/global-value.h -> build/ns3/global-value.h
+[114/975] install-ns3-header: src/core/model/object-factory.h -> build/ns3/object-factory.h
+[115/975] install-ns3-header: src/core/model/names.h -> build/ns3/names.h
+[116/975] install-ns3-header: src/core/model/attribute-accessor-helper.h -> build/ns3/attribute-accessor-helper.h
+[162/975] install-ns3-header: src/core/model/event-impl.h -> build/ns3/event-impl.h
+[163/975] install-ns3-header: src/core/model/object.h -> build/ns3/object.h
+[165/975] install-ns3-header: src/core/model/heap-scheduler.h -> build/ns3/heap-scheduler.h
+[166/975] install-ns3-header: src/core/model/simulation-singleton.h -> build/ns3/simulation-singleton.h
+[166/975] install-ns3-header: src/core/model/rng-stream.h -> build/ns3/rng-stream.h
+[167/975] install-ns3-header: src/core/model/enum.h -> build/ns3/enum.h
+[168/975] install-ns3-header: src/core/model/config.h -> build/ns3/config.h
+[169/975] install-ns3-header: src/core/model/system-path.h -> build/ns3/system-path.h
+[170/975] install-ns3-header: src/core/model/command-line.h -> build/ns3/command-line.h
+[171/975] install-ns3-header: src/core/model/nstime.h -> build/ns3/nstime.h
+[173/975] install-ns3-header: src/core/model/ptr.h -> build/ns3/ptr.h
+[174/975] install-ns3-header: src/core/model/double.h -> build/ns3/double.h
+[175/975] install-ns3-header: src/core/model/empty.h -> build/ns3/empty.h
+[175/975] install-ns3-header: src/core/model/default-deleter.h -> build/ns3/default-deleter.h
+[176/975] install-ns3-header: src/core/model/fatal-impl.h -> build/ns3/fatal-impl.h
+[177/975] install-ns3-header: src/core/model/string.h -> build/ns3/string.h
+[178/975] install-ns3-header: src/core/model/system-wall-clock-ms.h -> build/ns3/system-wall-clock-ms.h
+[179/975] install-ns3-header: src/core/model/type-traits.h -> build/ns3/type-traits.h
+[180/975] install-ns3-header: src/internet/model/ipv4-address-generator.h -> build/ns3/ipv4-address-generator.h
+[181/975] install-ns3-header: src/internet/model/tcp-option-no-op.h -> build/ns3/tcp-option-no-op.h
+[182/975] install-ns3-header: src/internet/model/ipv4-header.h -> build/ns3/ipv4-header.h
+[183/975] install-ns3-header: src/internet/model/ipv4-route.h -> build/ns3/ipv4-route.h
+[184/975] install-ns3-header: src/internet/helper/ipv6-static-routing-helper.h -> build/ns3/ipv6-static-routing-helper.h
+[185/975] install-ns3-header: src/internet/model/udp-socket-factory.h -> build/ns3/udp-socket-factory.h
+[186/975] install-ns3-header: src/internet/model/arp-cache.h -> build/ns3/arp-cache.h
+[187/975] install-ns3-header: src/internet/model/ipv6-l3-protocol.h -> build/ns3/ipv6-l3-protocol.h
+[188/975] install-ns3-header: src/internet/model/tcp-tahoe.h -> build/ns3/tcp-tahoe.h
+[189/975] install-ns3-header: src/internet/model/ipv4-static-routing.h -> build/ns3/ipv4-static-routing.h
+[190/975] install-ns3-header: src/internet/model/arp-l3-protocol.h -> build/ns3/arp-l3-protocol.h
+[191/975] install-ns3-header: src/internet/model/icmpv6-header.h -> build/ns3/icmpv6-header.h
+[192/975] install-ns3-header: src/internet/model/ipv4-global-routing.h -> build/ns3/ipv4-global-routing.h
+[193/975] install-ns3-header: src/internet/model/tcp-reno.h -> build/ns3/tcp-reno.h
+[194/975] install-ns3-header: src/internet/model/tcp-rx-buffer.h -> build/ns3/tcp-rx-buffer.h
+[195/975] install-ns3-header: src/internet/helper/ipv6-address-helper.h -> build/ns3/ipv6-address-helper.h
+[196/975] install-ns3-header: src/internet/model/icmpv6-l4-protocol.h -> build/ns3/icmpv6-l4-protocol.h
+[197/975] install-ns3-header: src/internet/helper/ipv6-interface-container.h -> build/ns3/ipv6-interface-container.h
+[198/975] install-ns3-header: src/internet/model/ipv4-raw-socket-impl.h -> build/ns3/ipv4-raw-socket-impl.h
+[199/975] install-ns3-header: src/internet/model/ipv6-raw-socket-factory.h -> build/ns3/ipv6-raw-socket-factory.h
+[200/975] install-ns3-header: src/internet/helper/ipv6-routing-helper.h -> build/ns3/ipv6-routing-helper.h
+[201/975] install-ns3-header: src/internet/model/ipv6-interface-address.h -> build/ns3/ipv6-interface-address.h
+[202/975] install-ns3-header: src/internet/model/ipv6-extension.h -> build/ns3/ipv6-extension.h
+[203/975] install-ns3-header: src/internet/helper/ipv4-global-routing-helper.h -> build/ns3/ipv4-global-routing-helper.h
+[204/975] install-ns3-header: src/internet/helper/ipv4-address-helper.h -> build/ns3/ipv4-address-helper.h
+[205/975] install-ns3-header: src/internet/model/ipv6-header.h -> build/ns3/ipv6-header.h
+[206/975] install-ns3-header: src/internet/model/ipv4-list-routing.h -> build/ns3/ipv4-list-routing.h
+[207/975] install-ns3-header: src/internet/model/ipv6-static-routing.h -> build/ns3/ipv6-static-routing.h
+[208/975] install-ns3-header: src/internet/helper/ipv6-list-routing-helper.h -> build/ns3/ipv6-list-routing-helper.h
+[209/975] install-ns3-header: src/internet/model/ipv4-interface.h -> build/ns3/ipv4-interface.h
+[210/975] install-ns3-header: src/internet/model/ipv6-route.h -> build/ns3/ipv6-route.h
+[211/975] install-ns3-header: src/internet/model/ipv6-routing-table-entry.h -> build/ns3/ipv6-routing-table-entry.h
+[212/975] install-ns3-header: src/internet/model/tcp-header.h -> build/ns3/tcp-header.h
+[213/975] install-ns3-header: src/internet/model/global-route-manager.h -> build/ns3/global-route-manager.h
+[215/975] install-ns3-header: src/internet/model/ipv6-extension-demux.h -> build/ns3/ipv6-extension-demux.h
+[215/975] install-ns3-header: src/internet/model/udp-l4-protocol.h -> build/ns3/udp-l4-protocol.h
+[216/975] install-ns3-header: src/internet/model/udp-header.h -> build/ns3/udp-header.h
+[217/975] install-ns3-header: src/internet/helper/ipv4-list-routing-helper.h -> build/ns3/ipv4-list-routing-helper.h
+[219/975] install-ns3-header: src/internet/model/ipv4-end-point.h -> build/ns3/ipv4-end-point.h
+[220/975] install-ns3-header: src/internet/model/rdma.h -> build/ns3/rdma.h
+[218/975] install-ns3-header: src/internet/model/ipv4-l3-protocol.h -> build/ns3/ipv4-l3-protocol.h
+[221/975] install-ns3-header: src/internet/model/tcp-newreno.h -> build/ns3/tcp-newreno.h
+[222/975] install-ns3-header: src/internet/model/ipv4-routing-protocol.h -> build/ns3/ipv4-routing-protocol.h
+[223/975] install-ns3-header: src/internet/model/ip-l4-protocol.h -> build/ns3/ip-l4-protocol.h
+[224/975] install-ns3-header: src/internet/model/ipv4.h -> build/ns3/ipv4.h
+[225/975] install-ns3-header: src/internet/helper/ipv4-routing-helper.h -> build/ns3/ipv4-routing-helper.h
+[226/975] install-ns3-header: src/internet/model/arp-header.h -> build/ns3/arp-header.h
+[227/975] install-ns3-header: src/internet/model/ipv6-packet-info-tag.h -> build/ns3/ipv6-packet-info-tag.h
+[228/975] install-ns3-header: src/internet/model/ipv6-address-generator.h -> build/ns3/ipv6-address-generator.h
+[230/975] install-ns3-header: src/internet/model/ipv6-interface.h -> build/ns3/ipv6-interface.h
+[230/975] install-ns3-header: src/internet/model/global-router-interface.h -> build/ns3/global-router-interface.h
+[231/975] install-ns3-header: src/internet/helper/ipv4-static-routing-helper.h -> build/ns3/ipv4-static-routing-helper.h
+[232/975] install-ns3-header: src/internet/model/tcp-socket-base.h -> build/ns3/tcp-socket-base.h
+[233/975] install-ns3-header: src/internet/model/ipv4-packet-info-tag.h -> build/ns3/ipv4-packet-info-tag.h
+[234/975] install-ns3-header: src/internet/model/ipv4-raw-socket-factory.h -> build/ns3/ipv4-raw-socket-factory.h
+[235/975] install-ns3-header: src/internet/model/udp-socket.h -> build/ns3/udp-socket.h
+[236/975] install-ns3-header: src/internet/model/tcp-rfc793.h -> build/ns3/tcp-rfc793.h
+[237/975] install-ns3-header: src/internet/model/ipv6-routing-protocol.h -> build/ns3/ipv6-routing-protocol.h
+[238/975] install-ns3-header: src/internet/helper/internet-stack-helper.h -> build/ns3/internet-stack-helper.h
+[239/975] install-ns3-header: src/internet/model/ipv6-option-header.h -> build/ns3/ipv6-option-header.h
+[240/975] install-ns3-header: src/internet/model/ipv6-extension-header.h -> build/ns3/ipv6-extension-header.h
+[241/975] install-ns3-header: src/internet/model/tcp-option.h -> build/ns3/tcp-option.h
+[249/975] install-ns3-header: src/internet/model/loopback-net-device.h -> build/ns3/loopback-net-device.h
+[325/975] install-ns3-header: src/internet/model/rtt-estimator.h -> build/ns3/rtt-estimator.h
+[328/975] install-ns3-header: src/internet/helper/internet-trace-helper.h -> build/ns3/internet-trace-helper.h
+[357/975] install-ns3-header: src/internet/model/ipv6.h -> build/ns3/ipv6.h
+[358/975] install-ns3-header: src/internet/model/tcp-l4-protocol.h -> build/ns3/tcp-l4-protocol.h
+[359/975] install-ns3-header: src/internet/helper/ipv4-interface-container.h -> build/ns3/ipv4-interface-container.h
+[360/975] install-ns3-header: src/internet/model/candidate-queue.h -> build/ns3/candidate-queue.h
+[361/975] install-ns3-header: src/internet/model/ndisc-cache.h -> build/ns3/ndisc-cache.h
+[363/975] install-ns3-header: src/internet/model/tcp-socket-factory.h -> build/ns3/tcp-socket-factory.h
+[363/975] install-ns3-header: src/internet/model/ipv6-list-routing.h -> build/ns3/ipv6-list-routing.h
+[364/975] install-ns3-header: src/internet/model/icmpv4.h -> build/ns3/icmpv4.h
+[365/975] install-ns3-header: src/internet/model/icmpv4-l4-protocol.h -> build/ns3/icmpv4-l4-protocol.h
+[366/975] install-ns3-header: src/internet/model/tcp-tx-buffer.h -> build/ns3/tcp-tx-buffer.h
+[367/975] install-ns3-header: src/internet/model/ipv4-interface-address.h -> build/ns3/ipv4-interface-address.h
+[368/975] install-ns3-header: src/internet/model/global-route-manager-impl.h -> build/ns3/global-route-manager-impl.h
+[369/975] install-ns3-header: src/internet/model/ipv4-routing-table-entry.h -> build/ns3/ipv4-routing-table-entry.h
+[370/975] install-ns3-header: src/internet/model/seq-ts-header.h -> build/ns3/seq-ts-header.h
+[371/975] install-ns3-header: src/internet/model/tcp-socket.h -> build/ns3/tcp-socket.h
+[372/975] install-ns3-header: src/mpi/model/mpi-interface.h -> build/ns3/mpi-interface.h
+[373/975] install-ns3-header: src/mpi/model/mpi-receiver.h -> build/ns3/mpi-receiver.h
+[374/975] install-ns3-header: src/mpi/model/distributed-simulator-impl.h -> build/ns3/distributed-simulator-impl.h
+[375/975] install-ns3-header: src/network/helper/trace-helper.h -> build/ns3/trace-helper.h
+[376/975] install-ns3-header: src/network/utils/mac64-address.h -> build/ns3/mac64-address.h
+[378/975] install-ns3-header: src/network/utils/output-stream-wrapper.h -> build/ns3/output-stream-wrapper.h
+[378/975] install-ns3-header: src/network/utils/packetbb.h -> build/ns3/packetbb.h
+[379/975] install-ns3-header: src/network/utils/llc-snap-header.h -> build/ns3/llc-snap-header.h
+[381/975] install-ns3-header: src/network/utils/simple-channel.h -> build/ns3/simple-channel.h
+[381/975] install-ns3-header: src/network/utils/pcap-file-wrapper.h -> build/ns3/pcap-file-wrapper.h
+[382/975] install-ns3-header: src/network/utils/drop-tail-queue.h -> build/ns3/drop-tail-queue.h
+[383/975] install-ns3-header: src/network/utils/ipv6-address.h -> build/ns3/ipv6-address.h
+[384/975] install-ns3-header: src/network/utils/pcap-file.h -> build/ns3/pcap-file.h
+[385/975] install-ns3-header: src/network/utils/packet-socket.h -> build/ns3/packet-socket.h
+[386/975] install-ns3-header: src/network/model/node-list.h -> build/ns3/node-list.h
+[387/975] install-ns3-header: src/network/model/header.h -> build/ns3/header.h
+[388/975] install-ns3-header: src/network/utils/ipv4-address.h -> build/ns3/ipv4-address.h
+[389/975] install-ns3-header: src/network/model/node.h -> build/ns3/node.h
+[390/975] install-ns3-header: src/network/model/net-device.h -> build/ns3/net-device.h
+[391/975] install-ns3-header: src/network/utils/radiotap-header.h -> build/ns3/radiotap-header.h
+[392/975] install-ns3-header: src/network/model/address.h -> build/ns3/address.h
+[393/975] install-ns3-header: src/network/model/packet-metadata.h -> build/ns3/packet-metadata.h
+[394/975] install-ns3-header: src/network/utils/red-queue.h -> build/ns3/red-queue.h
+[395/975] install-ns3-header: src/network/model/packet-tag-list.h -> build/ns3/packet-tag-list.h
+[396/975] install-ns3-header: src/network/utils/custom-header.h -> build/ns3/custom-header.h
+[397/975] install-ns3-header: src/network/model/application.h -> build/ns3/application.h
+[398/975] install-ns3-header: src/network/model/chunk.h -> build/ns3/chunk.h
+[399/975] install-ns3-header: src/network/model/packet.h -> build/ns3/packet.h
+[400/975] install-ns3-header: src/network/utils/queue.h -> build/ns3/queue.h
+[401/975] install-ns3-header: src/network/utils/sgi-hashmap.h -> build/ns3/sgi-hashmap.h
+[402/975] install-ns3-header: src/network/model/channel.h -> build/ns3/channel.h
+[403/975] install-ns3-header: src/network/model/byte-tag-list.h -> build/ns3/byte-tag-list.h
+[404/975] install-ns3-header: src/network/utils/pcap-test.h -> build/ns3/pcap-test.h
+[405/975] install-ns3-header: src/network/utils/error-model.h -> build/ns3/error-model.h
+[406/975] install-ns3-header: src/network/utils/address-utils.h -> build/ns3/address-utils.h
+[407/975] install-ns3-header: src/network/utils/flow-id-tag.h -> build/ns3/flow-id-tag.h
+[408/975] install-ns3-header: src/network/helper/node-container.h -> build/ns3/node-container.h
+[409/975] install-ns3-header: src/network/utils/simple-net-device.h -> build/ns3/simple-net-device.h
+[410/975] install-ns3-header: src/network/utils/data-rate.h -> build/ns3/data-rate.h
+[411/975] install-ns3-header: src/network/helper/packet-socket-helper.h -> build/ns3/packet-socket-helper.h
+[412/975] install-ns3-header: src/network/model/tag-buffer.h -> build/ns3/tag-buffer.h
+[413/975] install-ns3-header: src/network/utils/generic-phy.h -> build/ns3/generic-phy.h
+[414/975] install-ns3-header: src/network/utils/inet-socket-address.h -> build/ns3/inet-socket-address.h
+[415/975] install-ns3-header: src/network/model/buffer.h -> build/ns3/buffer.h
+[416/975] install-ns3-header: src/network/helper/application-container.h -> build/ns3/application-container.h
+[417/975] install-ns3-header: src/network/utils/packet-burst.h -> build/ns3/packet-burst.h
+[418/975] install-ns3-header: src/network/utils/mac48-address.h -> build/ns3/mac48-address.h
+[419/975] install-ns3-header: src/network/helper/leaky-bucket-helper.h -> build/ns3/leaky-bucket-helper.h
+[429/975] install-ns3-header: src/network/utils/packet-socket-factory.h -> build/ns3/packet-socket-factory.h
+[429/975] install-ns3-header: src/network/utils/broadcom-egress-queue.h -> build/ns3/broadcom-egress-queue.h
+[429/975] install-ns3-header: src/network/model/tag.h -> build/ns3/tag.h
+[430/975] install-ns3-header: src/network/model/socket.h -> build/ns3/socket.h
+[431/975] install-ns3-header: src/network/helper/net-device-container.h -> build/ns3/net-device-container.h
+[432/975] install-ns3-header: src/network/utils/sequence-number.h -> build/ns3/sequence-number.h
+[433/975] install-ns3-header: src/network/utils/inet6-socket-address.h -> build/ns3/inet6-socket-address.h
+[434/975] install-ns3-header: src/network/utils/ethernet-header.h -> build/ns3/ethernet-header.h
+[435/975] install-ns3-header: src/network/utils/ethernet-trailer.h -> build/ns3/ethernet-trailer.h
+[436/975] install-ns3-header: src/network/model/socket-factory.h -> build/ns3/socket-factory.h
+[437/975] install-ns3-header: src/network/utils/leaky-bucket.h -> build/ns3/leaky-bucket.h
+[438/975] install-ns3-header: src/network/model/trailer.h -> build/ns3/trailer.h
+[439/975] install-ns3-header: src/network/utils/int-header.h -> build/ns3/int-header.h
+[440/975] install-ns3-header: src/network/model/channel-list.h -> build/ns3/channel-list.h
+[441/975] install-ns3-header: src/network/utils/packet-socket-address.h -> build/ns3/packet-socket-address.h
+[442/975] install-ns3-header: src/network/model/nix-vector.h -> build/ns3/nix-vector.h
+[443/975] install-ns3-header: src/point-to-point/model/trace-format.h -> build/ns3/trace-format.h
+[444/975] install-ns3-header: src/point-to-point/model/point-to-point-remote-channel.h -> build/ns3/point-to-point-remote-channel.h
+[448/975] install-ns3-header: src/point-to-point/model/switch-node.h -> build/ns3/switch-node.h
+[461/975] install-ns3-header: src/point-to-point/model/qbb-remote-channel.h -> build/ns3/qbb-remote-channel.h
+[478/975] install-ns3-header: src/point-to-point/model/ppp-header.h -> build/ns3/ppp-header.h
+[479/975] install-ns3-header: src/point-to-point/model/pause-header.h -> build/ns3/pause-header.h
+[480/975] install-ns3-header: src/point-to-point/model/pint.h -> build/ns3/pint.h
+[493/975] install-ns3-header: src/point-to-point/helper/qbb-helper.h -> build/ns3/qbb-helper.h
+[494/975] install-ns3-header: src/point-to-point/model/cn-header.h -> build/ns3/cn-header.h
+[495/975] install-ns3-header: src/point-to-point/model/rdma-hw.h -> build/ns3/rdma-hw.h
+[496/975] install-ns3-header: src/point-to-point/model/qbb-net-device.h -> build/ns3/qbb-net-device.h
+[497/975] install-ns3-header: src/point-to-point/helper/point-to-point-helper.h -> build/ns3/point-to-point-helper.h
+[498/975] install-ns3-header: src/point-to-point/model/qbb-header.h -> build/ns3/qbb-header.h
+[503/975] install-ns3-header: src/point-to-point/model/rdma-driver.h -> build/ns3/rdma-driver.h
+[503/975] install-ns3-header: src/point-to-point/helper/sim-setting.h -> build/ns3/sim-setting.h
+[504/975] install-ns3-header: src/point-to-point/model/point-to-point-net-device.h -> build/ns3/point-to-point-net-device.h
+[510/975] install-ns3-header: src/point-to-point/model/qbb-channel.h -> build/ns3/qbb-channel.h
+[511/975] install-ns3-header: src/point-to-point/model/point-to-point-channel.h -> build/ns3/point-to-point-channel.h
+[512/975] install-ns3-header: src/point-to-point/model/switch-mmu.h -> build/ns3/switch-mmu.h
+[521/975] install-ns3-header: src/point-to-point/model/rdma-queue-pair.h -> build/ns3/rdma-queue-pair.h
+[558/975] install-ns3-header: src/stats/model/basic-data-calculators.h -> build/ns3/basic-data-calculators.h
+[571/975] install-ns3-header: src/stats/model/data-calculator.h -> build/ns3/data-calculator.h
+[594/975] install-ns3-header: src/stats/model/data-collector.h -> build/ns3/data-collector.h
+[623/975] install-ns3-header: src/stats/model/time-data-calculators.h -> build/ns3/time-data-calculators.h
+[634/975] install-ns3-header: src/stats/model/data-output-interface.h -> build/ns3/data-output-interface.h
+[639/975] install-ns3-header: src/stats/model/packet-data-calculators.h -> build/ns3/packet-data-calculators.h
+[647/975] install-ns3-header: src/stats/model/omnet-data-output.h -> build/ns3/omnet-data-output.h
+[648/975] install-ns3-header: src/tools/model/gnuplot.h -> build/ns3/gnuplot.h
+[649/975] install-ns3-header: src/tools/model/delay-jitter-estimation.h -> build/ns3/delay-jitter-estimation.h
+[652/975] install-ns3-header: src/tools/model/average.h -> build/ns3/average.h
+[652/975] install-ns3-header: src/tools/model/event-garbage-collector.h -> build/ns3/event-garbage-collector.h
+[653/975] gen-module-header: build/ns3/bridge-net-device.h build/ns3/bridge-channel.h build/ns3/bridge-helper.h -> build/ns3/bridge-module.h
+[653/975] gen-module-header: build/ns3/udp-client.h build/ns3/v4ping.h build/ns3/packet-sink.h build/ns3/ping6-helper.h build/ns3/udp-echo-client.h build/ns3/radvd-prefix.h build/ns3/ping6.h build/ns3/udp-echo-helper.h build/ns3/rdma-client-helper.h build/ns3/on-off-helper.h build/ns3/v4ping-helper.h build/ns3/packet-loss-counter.h build/ns3/udp-trace-client.h build/ns3/packet-sink-helper.h build/ns3/rdma-client.h build/ns3/udp-echo-server.h build/ns3/bulk-send-application.h build/ns3/udp-client-server-helper.h build/ns3/radvd.h build/ns3/bulk-send-helper.h build/ns3/udp-server.h build/ns3/onoff-application.h build/ns3/radvd-interface.h -> build/ns3/applications-module.h
+[654/975] gen-module-header: build/ns3/file-config.h build/ns3/config-store.h -> build/ns3/config-store-module.h
+[656/975] gen-module-header: build/ns3/hash.h build/ns3/log.h build/ns3/object-vector.h build/ns3/int-to-type.h build/ns3/synchronizer.h build/ns3/type-id.h build/ns3/object-map.h build/ns3/calendar-scheduler.h build/ns3/math.h build/ns3/scheduler.h build/ns3/integer.h build/ns3/list-scheduler.h build/ns3/attribute-helper.h build/ns3/simulator.h build/ns3/rng-seed-manager.h build/ns3/boolean.h build/ns3/hash-fnv.h build/ns3/abort.h build/ns3/trace-source-accessor.h build/ns3/callback.h build/ns3/system-condition.h build/ns3/assert.h build/ns3/singleton.h build/ns3/test.h build/ns3/type-name.h build/ns3/make-event.h build/ns3/attribute-construction-list.h build/ns3/int64x64.h build/ns3/timer.h build/ns3/pointer.h build/ns3/deprecated.h build/ns3/hash-murmur3.h build/ns3/unix-fd-reader.h build/ns3/default-simulator-impl.h build/ns3/unused.h build/ns3/attribute.h build/ns3/ref-count-base.h build/ns3/random-variable.h build/ns3/simulator-impl.h build/ns3/system-mutex.h build/ns3/wall-clock-synchronizer.h build/ns3/system-thread.h build/ns3/realtime-simulator-impl.h build/ns3/hash-function.h build/ns3/map-scheduler.h build/ns3/watchdog.h build/ns3/int64x64-double.h build/ns3/traced-callback.h build/ns3/traced-value.h build/ns3/int64x64-128.h build/ns3/random-variable-stream.h build/ns3/event-id.h build/ns3/vector.h build/ns3/timer-impl.h build/ns3/uinteger.h build/ns3/object-ptr-container.h build/ns3/breakpoint.h build/ns3/fatal-error.h build/ns3/object-base.h build/ns3/simple-ref-count.h build/ns3/global-value.h build/ns3/object-factory.h build/ns3/names.h build/ns3/attribute-accessor-helper.h build/ns3/event-impl.h build/ns3/object.h build/ns3/heap-scheduler.h build/ns3/simulation-singleton.h build/ns3/rng-stream.h build/ns3/enum.h build/ns3/config.h build/ns3/system-path.h build/ns3/command-line.h build/ns3/nstime.h build/ns3/default-deleter.h build/ns3/ptr.h build/ns3/double.h build/ns3/empty.h build/ns3/fatal-impl.h build/ns3/string.h build/ns3/system-wall-clock-ms.h build/ns3/type-traits.h -> build/ns3/core-module.h
+[656/975] gen-module-header: build/ns3/ipv4-address-generator.h build/ns3/tcp-option-no-op.h build/ns3/ipv4-header.h build/ns3/ipv4-route.h build/ns3/ipv6-static-routing-helper.h build/ns3/udp-socket-factory.h build/ns3/arp-cache.h build/ns3/ipv6-l3-protocol.h build/ns3/tcp-tahoe.h build/ns3/ipv4-static-routing.h build/ns3/arp-l3-protocol.h build/ns3/icmpv6-header.h build/ns3/ipv4-global-routing.h build/ns3/tcp-reno.h build/ns3/tcp-rx-buffer.h build/ns3/ipv6-address-helper.h build/ns3/icmpv6-l4-protocol.h build/ns3/ipv6-interface-container.h build/ns3/ipv4-raw-socket-impl.h build/ns3/ipv6-raw-socket-factory.h build/ns3/ipv6-routing-helper.h build/ns3/ipv6-interface-address.h build/ns3/ipv6-extension.h build/ns3/ipv4-global-routing-helper.h build/ns3/ipv4-address-helper.h build/ns3/ipv6-header.h build/ns3/ipv4-list-routing.h build/ns3/ipv6-static-routing.h build/ns3/ipv6-list-routing-helper.h build/ns3/ipv4-interface.h build/ns3/ipv6-route.h build/ns3/ipv6-routing-table-entry.h build/ns3/tcp-header.h build/ns3/global-route-manager.h build/ns3/udp-l4-protocol.h build/ns3/ipv6-extension-demux.h build/ns3/udp-header.h build/ns3/ipv4-list-routing-helper.h build/ns3/ipv4-l3-protocol.h build/ns3/ipv4-end-point.h build/ns3/rdma.h build/ns3/tcp-newreno.h build/ns3/ipv4-routing-protocol.h build/ns3/ip-l4-protocol.h build/ns3/ipv4.h build/ns3/ipv4-routing-helper.h build/ns3/arp-header.h build/ns3/ipv6-packet-info-tag.h build/ns3/ipv6-address-generator.h build/ns3/ipv6-interface.h build/ns3/global-router-interface.h build/ns3/ipv4-static-routing-helper.h build/ns3/tcp-socket-base.h build/ns3/ipv4-packet-info-tag.h build/ns3/ipv4-raw-socket-factory.h build/ns3/udp-socket.h build/ns3/tcp-rfc793.h build/ns3/ipv6-routing-protocol.h build/ns3/internet-stack-helper.h build/ns3/ipv6-option-header.h build/ns3/ipv6-extension-header.h build/ns3/tcp-option.h build/ns3/loopback-net-device.h build/ns3/rtt-estimator.h build/ns3/internet-trace-helper.h build/ns3/ipv6.h build/ns3/tcp-l4-protocol.h build/ns3/ipv4-interface-container.h build/ns3/candidate-queue.h build/ns3/ndisc-cache.h build/ns3/ipv6-list-routing.h build/ns3/tcp-socket-factory.h build/ns3/icmpv4.h build/ns3/icmpv4-l4-protocol.h build/ns3/tcp-tx-buffer.h build/ns3/ipv4-interface-address.h build/ns3/global-route-manager-impl.h build/ns3/ipv4-routing-table-entry.h build/ns3/seq-ts-header.h build/ns3/tcp-socket.h -> build/ns3/internet-module.h
+[657/975] gen-module-header: build/ns3/mpi-interface.h build/ns3/mpi-receiver.h build/ns3/distributed-simulator-impl.h -> build/ns3/mpi-module.h
+[658/975] gen-module-header: build/ns3/trace-helper.h build/ns3/mac64-address.h build/ns3/output-stream-wrapper.h build/ns3/packetbb.h build/ns3/llc-snap-header.h build/ns3/pcap-file-wrapper.h build/ns3/simple-channel.h build/ns3/drop-tail-queue.h build/ns3/ipv6-address.h build/ns3/pcap-file.h build/ns3/packet-socket.h build/ns3/node-list.h build/ns3/header.h build/ns3/ipv4-address.h build/ns3/node.h build/ns3/net-device.h build/ns3/radiotap-header.h build/ns3/address.h build/ns3/packet-metadata.h build/ns3/red-queue.h build/ns3/packet-tag-list.h build/ns3/custom-header.h build/ns3/application.h build/ns3/chunk.h build/ns3/packet.h build/ns3/queue.h build/ns3/sgi-hashmap.h build/ns3/channel.h build/ns3/byte-tag-list.h build/ns3/pcap-test.h build/ns3/error-model.h build/ns3/address-utils.h build/ns3/flow-id-tag.h build/ns3/node-container.h build/ns3/simple-net-device.h build/ns3/data-rate.h build/ns3/packet-socket-helper.h build/ns3/tag-buffer.h build/ns3/generic-phy.h build/ns3/inet-socket-address.h build/ns3/buffer.h build/ns3/application-container.h build/ns3/packet-burst.h build/ns3/mac48-address.h build/ns3/leaky-bucket-helper.h build/ns3/broadcom-egress-queue.h build/ns3/packet-socket-factory.h build/ns3/tag.h build/ns3/socket.h build/ns3/net-device-container.h build/ns3/sequence-number.h build/ns3/inet6-socket-address.h build/ns3/ethernet-header.h build/ns3/ethernet-trailer.h build/ns3/socket-factory.h build/ns3/leaky-bucket.h build/ns3/trailer.h build/ns3/int-header.h build/ns3/channel-list.h build/ns3/packet-socket-address.h build/ns3/nix-vector.h -> build/ns3/network-module.h
+[659/975] gen-module-header: build/ns3/trace-format.h build/ns3/point-to-point-remote-channel.h build/ns3/switch-node.h build/ns3/qbb-remote-channel.h build/ns3/ppp-header.h build/ns3/pause-header.h build/ns3/pint.h build/ns3/qbb-helper.h build/ns3/cn-header.h build/ns3/rdma-hw.h build/ns3/qbb-net-device.h build/ns3/point-to-point-helper.h build/ns3/qbb-header.h build/ns3/rdma-driver.h build/ns3/sim-setting.h build/ns3/point-to-point-net-device.h build/ns3/qbb-channel.h build/ns3/point-to-point-channel.h build/ns3/switch-mmu.h build/ns3/rdma-queue-pair.h -> build/ns3/point-to-point-module.h
+[660/975] gen-module-header: build/ns3/basic-data-calculators.h build/ns3/data-calculator.h build/ns3/data-collector.h build/ns3/time-data-calculators.h build/ns3/data-output-interface.h build/ns3/packet-data-calculators.h build/ns3/omnet-data-output.h -> build/ns3/stats-module.h
+[661/975] gen-module-header: build/ns3/gnuplot.h build/ns3/delay-jitter-estimation.h build/ns3/average.h build/ns3/event-garbage-collector.h -> build/ns3/tools-module.h
+[662/975] cxx: src/network/model/chunk.cc -> build/src/network/model/chunk.cc.1.o
+[663/975] cxx: src/mpi/model/distributed-simulator-impl.cc -> build/src/mpi/model/distributed-simulator-impl.cc.1.o
+[664/975] cxx: src/internet/model/seq-ts-header.cc -> build/src/internet/model/seq-ts-header.cc.1.o
+[665/975] cxx: src/internet/model/ipv6-address-generator.cc -> build/src/internet/model/ipv6-address-generator.cc.1.o
+[666/975] cxx: src/internet/helper/ipv6-routing-helper.cc -> build/src/internet/helper/ipv6-routing-helper.cc.1.o
+[667/975] cxx: src/internet/helper/ipv4-interface-container.cc -> build/src/internet/helper/ipv4-interface-container.cc.1.o
+[668/975] cxx: src/internet/model/global-route-manager-impl.cc -> build/src/internet/model/global-route-manager-impl.cc.1.o
+[669/975] cxx: src/internet/model/ipv6-route.cc -> build/src/internet/model/ipv6-route.cc.1.o
+[670/975] cxx: src/internet/model/udp-socket.cc -> build/src/internet/model/udp-socket.cc.1.o
+[671/975] cxx: src/internet/model/ipv4-route.cc -> build/src/internet/model/ipv4-route.cc.1.o
+[672/975] cxx: src/internet/model/ipv4-address-generator.cc -> build/src/internet/model/ipv4-address-generator.cc.1.o
+[673/975] cxx: src/internet/model/tcp-option-ts.cc -> build/src/internet/model/tcp-option-ts.cc.1.o
+[674/975] cxx: src/internet/model/tcp-tx-buffer.cc -> build/src/internet/model/tcp-tx-buffer.cc.1.o
+[675/975] cxx: src/internet/model/ipv6-option.cc -> build/src/internet/model/ipv6-option.cc.1.o
+[676/975] cxx: src/internet/model/ipv6-raw-socket-factory-impl.cc -> build/src/internet/model/ipv6-raw-socket-factory-impl.cc.1.o
+[677/975] cxx: src/internet/model/ipv6-interface.cc -> build/src/internet/model/ipv6-interface.cc.1.o
+[678/975] cxx: src/internet/model/ipv4-raw-socket-factory-impl.cc -> build/src/internet/model/ipv4-raw-socket-factory-impl.cc.1.o
+[679/975] cxx: src/internet/model/ipv4-end-point-demux.cc -> build/src/internet/model/ipv4-end-point-demux.cc.1.o
+[680/975] cxx: src/internet/model/arp-l3-protocol.cc -> build/src/internet/model/arp-l3-protocol.cc.1.o
+[681/975] cxx: src/internet/model/arp-cache.cc -> build/src/internet/model/arp-cache.cc.1.o
+[682/975] cxx: src/internet/model/udp-l4-protocol.cc -> build/src/internet/model/udp-l4-protocol.cc.1.o
+[683/975] cxx: src/internet/model/ipv4-end-point.cc -> build/src/internet/model/ipv4-end-point.cc.1.o
+[684/975] cxx: src/internet/model/udp-header.cc -> build/src/internet/model/udp-header.cc.1.o
+[685/975] cxx: src/core/model/unix-system-condition.cc -> build/src/core/model/unix-system-condition.cc.1.o
+[686/975] cxx: src/core/model/unix-fd-reader.cc -> build/src/core/model/unix-fd-reader.cc.1.o
+[687/975] cxx: src/core/model/wall-clock-synchronizer.cc -> build/src/core/model/wall-clock-synchronizer.cc.1.o
+[688/975] cxx: src/core/model/hash.cc -> build/src/core/model/hash.cc.1.o
+[689/975] cxx: src/core/model/system-path.cc -> build/src/core/model/system-path.cc.1.o
+[690/975] cxx: src/core/model/vector.cc -> build/src/core/model/vector.cc.1.o
+[691/975] cxx: src/core/model/config.cc -> build/src/core/model/config.cc.1.o
+[692/975] cxx: src/core/model/object-ptr-container.cc -> build/src/core/model/object-ptr-container.cc.1.o
+[693/975] cxx: src/core/model/pointer.cc -> build/src/core/model/pointer.cc.1.o
+[694/975] cxx: src/core/model/string.cc -> build/src/core/model/string.cc.1.o
+[695/975] cxx: src/core/model/uinteger.cc -> build/src/core/model/uinteger.cc.1.o
+[696/975] cxx: src/core/model/attribute.cc -> build/src/core/model/attribute.cc.1.o
+[697/975] cxx: src/core/model/test.cc -> build/src/core/model/test.cc.1.o
+[698/975] cxx: src/core/model/object.cc -> build/src/core/model/object.cc.1.o
+[699/975] cxx: src/core/model/object-base.cc -> build/src/core/model/object-base.cc.1.o
+[700/975] cxx: src/core/model/watchdog.cc -> build/src/core/model/watchdog.cc.1.o
+[701/975] cxx: src/core/model/simulator.cc -> build/src/core/model/simulator.cc.1.o
+[702/975] cxx: src/core/model/map-scheduler.cc -> build/src/core/model/map-scheduler.cc.1.o
+[703/975] cxx: src/core/model/scheduler.cc -> build/src/core/model/scheduler.cc.1.o
+[704/975] cxx: src/config-store/model/raw-text-config.cc -> build/src/config-store/model/raw-text-config.cc.1.o
+[705/975] cxx: src/config-store/model/file-config.cc -> build/src/config-store/model/file-config.cc.1.o
+[706/975] cxx: src/config-store/model/attribute-default-iterator.cc -> build/src/config-store/model/attribute-default-iterator.cc.1.o
+[707/975] cxx: src/config-store/model/config-store.cc -> build/src/config-store/model/config-store.cc.1.o
+[708/975] cxx: src/applications/helper/ping6-helper.cc -> build/src/applications/helper/ping6-helper.cc.1.o
+[709/975] cxx: src/applications/model/udp-trace-client.cc -> build/src/applications/model/udp-trace-client.cc.1.o
+[710/975] cxx: src/applications/model/radvd-interface.cc -> build/src/applications/model/radvd-interface.cc.1.o
+[711/975] cxx: src/applications/model/packet-sink.cc -> build/src/applications/model/packet-sink.cc.1.o
+[712/975] cxx: src/applications/model/bulk-send-application.cc -> build/src/applications/model/bulk-send-application.cc.1.o
+[713/975] cxx: src/applications/model/onoff-application.cc -> build/src/applications/model/onoff-application.cc.1.o
+[714/975] cxx: src/applications/model/radvd-prefix.cc -> build/src/applications/model/radvd-prefix.cc.1.o
+[715/975] cxx: src/applications/model/udp-client.cc -> build/src/applications/model/udp-client.cc.1.o
+[716/975] cxx: src/applications/model/udp-echo-client.cc -> build/src/applications/model/udp-echo-client.cc.1.o
+[717/975] cxx: src/applications/model/v4ping.cc -> build/src/applications/model/v4ping.cc.1.o
+[718/975] cxx: src/applications/helper/udp-echo-helper.cc -> build/src/applications/helper/udp-echo-helper.cc.1.o
+[719/975] cxx: src/applications/helper/v4ping-helper.cc -> build/src/applications/helper/v4ping-helper.cc.1.o
+[720/975] cxx: src/bridge/model/bridge-channel.cc -> build/src/bridge/model/bridge-channel.cc.1.o
+[721/975] cxx: src/core/model/time.cc -> build/src/core/model/time.cc.1.o
+[722/975] cxx: src/core/model/default-simulator-impl.cc -> build/src/core/model/default-simulator-impl.cc.1.o
+[723/975] cxx: src/core/model/timer.cc -> build/src/core/model/timer.cc.1.o
+[724/975] cxx: src/core/model/log.cc -> build/src/core/model/log.cc.1.o
+[725/975] cxx: src/core/model/breakpoint.cc -> build/src/core/model/breakpoint.cc.1.o
+[726/975] cxx: src/core/model/type-id.cc -> build/src/core/model/type-id.cc.1.o
+[727/975] cxx: src/core/model/rng-seed-manager.cc -> build/src/core/model/rng-seed-manager.cc.1.o
+[728/975] cxx: src/core/model/rng-stream.cc -> build/src/core/model/rng-stream.cc.1.o
+[729/975] cxx: src/core/model/integer.cc -> build/src/core/model/integer.cc.1.o
+[730/975] cxx: src/core/model/global-value.cc -> build/src/core/model/global-value.cc.1.o
+[731/975] cxx: src/core/model/trace-source-accessor.cc -> build/src/core/model/trace-source-accessor.cc.1.o
+[732/975] cxx: src/core/model/hash-fnv.cc -> build/src/core/model/hash-fnv.cc.1.o
+[733/975] cxx: src/core/model/unix-system-wall-clock-ms.cc -> build/src/core/model/unix-system-wall-clock-ms.cc.1.o
+[734/975] cxx: src/core/model/realtime-simulator-impl.cc -> build/src/core/model/realtime-simulator-impl.cc.1.o
+[735/975] cxx: src/core/model/system-thread.cc -> build/src/core/model/system-thread.cc.1.o
+[736/975] cxx: src/internet/model/tcp-header.cc -> build/src/internet/model/tcp-header.cc.1.o
+[737/975] cxx: src/internet/model/udp-socket-factory-impl.cc -> build/src/internet/model/udp-socket-factory-impl.cc.1.o
+[738/975] cxx: src/internet/model/tcp-socket-factory-impl.cc -> build/src/internet/model/tcp-socket-factory-impl.cc.1.o
+[739/975] cxx: src/internet/model/rtt-estimator.cc -> build/src/internet/model/rtt-estimator.cc.1.o
+[740/975] cxx: src/internet/model/ipv6-end-point.cc -> build/src/internet/model/ipv6-end-point.cc.1.o
+[741/975] cxx: src/internet/model/ipv6-extension.cc -> build/src/internet/model/ipv6-extension.cc.1.o
+[742/975] cxx: src/internet/model/ipv6-option-header.cc -> build/src/internet/model/ipv6-option-header.cc.1.o
+[743/975] cxx: src/internet/model/icmpv6-l4-protocol.cc -> build/src/internet/model/icmpv6-l4-protocol.cc.1.o
+[744/975] cxx: src/internet/model/tcp-socket-base.cc -> build/src/internet/model/tcp-socket-base.cc.1.o
+[745/975] cxx: src/internet/model/tcp-tahoe.cc -> build/src/internet/model/tcp-tahoe.cc.1.o
+[746/975] cxx: src/internet/model/tcp-rx-buffer.cc -> build/src/internet/model/tcp-rx-buffer.cc.1.o
+[747/975] cxx: src/internet/model/tcp-option-no-op.cc -> build/src/internet/model/tcp-option-no-op.cc.1.o
+[748/975] cxx: src/internet/model/tcp-option-mss.cc -> build/src/internet/model/tcp-option-mss.cc.1.o
+[749/975] cxx: src/internet/model/tcp-option-sack-permitted.cc -> build/src/internet/model/tcp-option-sack-permitted.cc.1.o
+[750/975] cxx: src/internet/model/tcp-option-sack.cc -> build/src/internet/model/tcp-option-sack.cc.1.o
+[751/975] cxx: src/internet/model/ipv4-packet-info-tag.cc -> build/src/internet/model/ipv4-packet-info-tag.cc.1.o
+[752/975] cxx: src/internet/model/ipv6-packet-info-tag.cc -> build/src/internet/model/ipv6-packet-info-tag.cc.1.o
+[753/975] cxx: src/internet/model/udp-socket-factory.cc -> build/src/internet/model/udp-socket-factory.cc.1.o
+[754/975] cxx: src/internet/model/tcp-socket.cc -> build/src/internet/model/tcp-socket.cc.1.o
+[755/975] cxx: src/internet/model/tcp-socket-factory.cc -> build/src/internet/model/tcp-socket-factory.cc.1.o
+[756/975] cxx: src/internet/model/ipv4.cc -> build/src/internet/model/ipv4.cc.1.o
+[757/975] cxx: src/internet/model/ipv6-interface-address.cc -> build/src/internet/model/ipv6-interface-address.cc.1.o
+[758/975] cxx: src/internet/model/ipv6-routing-protocol.cc -> build/src/internet/model/ipv6-routing-protocol.cc.1.o
+[759/975] cxx: src/internet/model/ipv4-list-routing.cc -> build/src/internet/model/ipv4-list-routing.cc.1.o
+[760/975] cxx: src/internet/helper/ipv4-list-routing-helper.cc -> build/src/internet/helper/ipv4-list-routing-helper.cc.1.o
+[762/975] cxx: src/internet/model/ipv4-routing-table-entry.cc -> build/src/internet/model/ipv4-routing-table-entry.cc.1.o
+[762/975] cxx: src/internet/model/ipv4-static-routing.cc -> build/src/internet/model/ipv4-static-routing.cc.1.o
+[763/975] cxx: src/internet/helper/ipv4-static-routing-helper.cc -> build/src/internet/helper/ipv4-static-routing-helper.cc.1.o
+[764/975] cxx: src/internet/model/global-router-interface.cc -> build/src/internet/model/global-router-interface.cc.1.o
+[765/975] cxx: src/internet/model/candidate-queue.cc -> build/src/internet/model/candidate-queue.cc.1.o
+[766/975] cxx: src/internet/helper/ipv4-global-routing-helper.cc -> build/src/internet/helper/ipv4-global-routing-helper.cc.1.o
+[767/975] cxx: src/internet/helper/ipv6-interface-container.cc -> build/src/internet/helper/ipv6-interface-container.cc.1.o
+[768/975] cxx: src/network/model/byte-tag-list.cc -> build/src/network/model/byte-tag-list.cc.1.o
+[769/975] cxx: src/network/model/header.cc -> build/src/network/model/header.cc.1.o
+[770/975] cxx: src/network/model/node.cc -> build/src/network/model/node.cc.1.o
+[771/975] cxx: src/network/model/socket.cc -> build/src/network/model/socket.cc.1.o
+[772/975] cxx: src/network/model/tag.cc -> build/src/network/model/tag.cc.1.o
+[773/975] cxx: src/network/utils/data-rate.cc -> build/src/network/utils/data-rate.cc.1.o
+[774/975] cxx: src/network/utils/inet-socket-address.cc -> build/src/network/utils/inet-socket-address.cc.1.o
+[775/975] cxx: src/network/utils/ipv6-address.cc -> build/src/network/utils/ipv6-address.cc.1.o
+[776/975] cxx: src/network/utils/mac48-address.cc -> build/src/network/utils/mac48-address.cc.1.o
+[777/975] cxx: src/network/utils/simple-channel.cc -> build/src/network/utils/simple-channel.cc.1.o
+[778/975] cxx: src/network/utils/simple-net-device.cc -> build/src/network/utils/simple-net-device.cc.1.o
+[779/975] cxx: src/network/utils/broadcom-egress-queue.cc -> build/src/network/utils/broadcom-egress-queue.cc.1.o
+[780/975] cxx: src/network/helper/application-container.cc -> build/src/network/helper/application-container.cc.1.o
+[781/975] cxx: src/network/helper/node-container.cc -> build/src/network/helper/node-container.cc.1.o
+[782/975] cxx: src/network/helper/packet-socket-helper.cc -> build/src/network/helper/packet-socket-helper.cc.1.o
+[783/975] cxx: src/network/helper/leaky-bucket-helper.cc -> build/src/network/helper/leaky-bucket-helper.cc.1.o
+[784/975] cxx: src/point-to-point/helper/point-to-point-helper.cc -> build/src/point-to-point/helper/point-to-point-helper.cc.1.o
+[785/975] cxx: src/point-to-point/model/switch-node.cc -> build/src/point-to-point/model/switch-node.cc.1.o
+[786/975] cxx: src/point-to-point/model/pint.cc -> build/src/point-to-point/model/pint.cc.1.o
+[787/975] cxx: src/stats/model/packet-data-calculators.cc -> build/src/stats/model/packet-data-calculators.cc.1.o
+[788/975] cxx: src/stats/model/data-output-interface.cc -> build/src/stats/model/data-output-interface.cc.1.o
+[789/975] cxx: src/tools/model/delay-jitter-estimation.cc -> build/src/tools/model/delay-jitter-estimation.cc.1.o
+[790/975] cxx: scratch/scratch-simulator.cc -> build/scratch/scratch-simulator.cc.1.o
+[791/975] cxx: utils/test-runner.cc -> build/utils/test-runner.cc.1.o
+[792/975] cxx: src/network/model/packet.cc -> build/src/network/model/packet.cc.1.o
+[793/975] cxx: src/network/utils/leaky-bucket.cc -> build/src/network/utils/leaky-bucket.cc.1.o
+[794/975] cxx: src/network/utils/custom-header.cc -> build/src/network/utils/custom-header.cc.1.o
+[795/975] cxx: src/point-to-point/model/point-to-point-net-device.cc -> build/src/point-to-point/model/point-to-point-net-device.cc.1.o
+[796/975] cxx: src/point-to-point/model/ppp-header.cc -> build/src/point-to-point/model/ppp-header.cc.1.o
+[797/975] cxx: src/point-to-point/model/qbb-net-device.cc -> build/src/point-to-point/model/qbb-net-device.cc.1.o
+[798/975] cxx: src/point-to-point/model/rdma-driver.cc -> build/src/point-to-point/model/rdma-driver.cc.1.o
+[799/975] cxx: src/point-to-point/model/rdma-queue-pair.cc -> build/src/point-to-point/model/rdma-queue-pair.cc.1.o
+[800/975] cxx: src/stats/model/data-collector.cc -> build/src/stats/model/data-collector.cc.1.o
+[801/975] cxx: utils/bench-simulator.cc -> build/utils/bench-simulator.cc.2.o
+[802/975] cxx: src/tools/model/gnuplot.cc -> build/src/tools/model/gnuplot.cc.1.o
+[803/975] cxx: src/stats/model/time-data-calculators.cc -> build/src/stats/model/time-data-calculators.cc.1.o
+[804/975] cxx: src/point-to-point/model/cn-header.cc -> build/src/point-to-point/model/cn-header.cc.1.o
+[805/975] cxx: src/network/utils/queue.cc -> build/src/network/utils/queue.cc.1.o
+[806/975] cxx: src/network/utils/packet-socket-address.cc -> build/src/network/utils/packet-socket-address.cc.1.o
+[807/975] cxx: src/network/model/channel-list.cc -> build/src/network/model/channel-list.cc.1.o
+[808/975] cxx: src/network/model/channel.cc -> build/src/network/model/channel.cc.1.o
+[809/975] cxx: src/internet/helper/ipv4-routing-helper.cc -> build/src/internet/helper/ipv4-routing-helper.cc.1.o
+[810/975] cxx: src/internet/helper/ipv4-address-helper.cc -> build/src/internet/helper/ipv4-address-helper.cc.1.o
+[811/975] cxx: src/internet/model/global-route-manager.cc -> build/src/internet/model/global-route-manager.cc.1.o
+[812/975] cxx: src/internet/model/ipv6-routing-table-entry.cc -> build/src/internet/model/ipv6-routing-table-entry.cc.1.o
+[813/975] cxx: src/internet/model/ipv6-static-routing.cc -> build/src/internet/model/ipv6-static-routing.cc.1.o
+[814/975] cxx: src/internet/helper/ipv6-list-routing-helper.cc -> build/src/internet/helper/ipv6-list-routing-helper.cc.1.o
+[815/975] cxx: src/internet/model/ipv4-raw-socket-factory.cc -> build/src/internet/model/ipv4-raw-socket-factory.cc.1.o
+[816/975] cxx: src/internet/model/ipv4-interface-address.cc -> build/src/internet/model/ipv4-interface-address.cc.1.o
+[817/975] cxx: src/internet/model/ipv6-l3-protocol.cc -> build/src/internet/model/ipv6-l3-protocol.cc.1.o
+[818/975] cxx: src/internet/model/ndisc-cache.cc -> build/src/internet/model/ndisc-cache.cc.1.o
+[819/975] cxx: src/internet/model/loopback-net-device.cc -> build/src/internet/model/loopback-net-device.cc.1.o
+[820/975] cxx: src/internet/model/icmpv4.cc -> build/src/internet/model/icmpv4.cc.1.o
+[821/975] cxx: src/internet/model/pending-data.cc -> build/src/internet/model/pending-data.cc.1.o
+[822/975] cxx: src/internet/model/ipv4-l3-protocol.cc -> build/src/internet/model/ipv4-l3-protocol.cc.1.o
+[823/975] cxx: src/core/model/unix-system-mutex.cc -> build/src/core/model/unix-system-mutex.cc.1.o
+[824/975] cxx: src/core/model/callback.cc -> build/src/core/model/callback.cc.1.o
+[825/975] cxx: src/core/model/int64x64.cc -> build/src/core/model/int64x64.cc.1.o
+[826/975] cxx: src/core/model/command-line.cc -> build/src/core/model/command-line.cc.1.o
+[827/975] cxx: src/core/model/random-variable-stream.cc -> build/src/core/model/random-variable-stream.cc.1.o
+[828/975] cxx: src/core/model/ref-count-base.cc -> build/src/core/model/ref-count-base.cc.1.o
+[829/975] cxx: src/core/model/make-event.cc -> build/src/core/model/make-event.cc.1.o
+[830/975] cxx: src/core/model/simulator-impl.cc -> build/src/core/model/simulator-impl.cc.1.o
+[831/975] cxx: src/core/model/event-id.cc -> build/src/core/model/event-id.cc.1.o
+[832/975] cxx: src/applications/helper/packet-sink-helper.cc -> build/src/applications/helper/packet-sink-helper.cc.1.o
+[833/975] cxx: src/applications/model/udp-echo-server.cc -> build/src/applications/model/udp-echo-server.cc.1.o
+[834/975] cxx: src/applications/model/ping6.cc -> build/src/applications/model/ping6.cc.1.o
+[835/975] cxx: src/applications/model/udp-server.cc -> build/src/applications/model/udp-server.cc.1.o
+[836/975] cxx: src/applications/helper/bulk-send-helper.cc -> build/src/applications/helper/bulk-send-helper.cc.1.o
+[837/975] cxx: src/bridge/model/bridge-net-device.cc -> build/src/bridge/model/bridge-net-device.cc.1.o
+[838/975] cxx: src/bridge/helper/bridge-helper.cc -> build/src/bridge/helper/bridge-helper.cc.1.o
+[839/975] cxx: src/config-store/model/attribute-iterator.cc -> build/src/config-store/model/attribute-iterator.cc.1.o
+[840/975] cxx: src/core/model/list-scheduler.cc -> build/src/core/model/list-scheduler.cc.1.o
+[841/975] cxx: src/core/model/heap-scheduler.cc -> build/src/core/model/heap-scheduler.cc.1.o
+[842/975] cxx: src/core/model/event-impl.cc -> build/src/core/model/event-impl.cc.1.o
+[843/975] cxx: src/core/model/enum.cc -> build/src/core/model/enum.cc.1.o
+[844/975] cxx: src/core/model/object-factory.cc -> build/src/core/model/object-factory.cc.1.o
+[845/975] cxx: src/core/model/int64x64-128.cc -> build/src/core/model/int64x64-128.cc.1.o
+[846/975] cxx: src/internet/model/udp-socket-impl.cc -> build/src/internet/model/udp-socket-impl.cc.1.o
+[847/975] cxx: src/internet/model/ipv4-raw-socket-impl.cc -> build/src/internet/model/ipv4-raw-socket-impl.cc.1.o
+[848/975] cxx: src/internet/model/icmpv6-header.cc -> build/src/internet/model/icmpv6-header.cc.1.o
+[849/975] cxx: src/internet/model/ipv6-end-point-demux.cc -> build/src/internet/model/ipv6-end-point-demux.cc.1.o
+[850/975] cxx: src/internet/model/ipv6-raw-socket-impl.cc -> build/src/internet/model/ipv6-raw-socket-impl.cc.1.o
+[851/975] cxx: src/internet/model/ipv6-autoconfigured-prefix.cc -> build/src/internet/model/ipv6-autoconfigured-prefix.cc.1.o
+[852/975] cxx: src/internet/model/tcp-rfc793.cc -> build/src/internet/model/tcp-rfc793.cc.1.o
+[853/975] cxx: src/internet/model/tcp-option-end.cc -> build/src/internet/model/tcp-option-end.cc.1.o
+[854/975] cxx: src/internet/model/tcp-option-winscale.cc -> build/src/internet/model/tcp-option-winscale.cc.1.o
+[855/975] cxx: src/internet/model/ipv4-header.cc -> build/src/internet/model/ipv4-header.cc.1.o
+[856/975] cxx: src/internet/model/ipv6-header.cc -> build/src/internet/model/ipv6-header.cc.1.o
+[857/975] cxx: src/internet/model/ipv6-list-routing.cc -> build/src/internet/model/ipv6-list-routing.cc.1.o
+[858/975] cxx: src/internet/helper/ipv6-static-routing-helper.cc -> build/src/internet/helper/ipv6-static-routing-helper.cc.1.o
+[859/975] cxx: src/internet/model/ipv4-global-routing.cc -> build/src/internet/model/ipv4-global-routing.cc.1.o
+[860/975] cxx: src/internet/helper/ipv6-address-helper.cc -> build/src/internet/helper/ipv6-address-helper.cc.1.o
+[861/975] cxx: src/network/model/buffer.cc -> build/src/network/model/buffer.cc.1.o
+[862/975] cxx: src/network/model/packet-tag-list.cc -> build/src/network/model/packet-tag-list.cc.1.o
+[863/975] cxx: src/network/utils/address-utils.cc -> build/src/network/utils/address-utils.cc.1.o
+[864/975] cxx: src/network/utils/flow-id-tag.cc -> build/src/network/utils/flow-id-tag.cc.1.o
+[865/975] cxx: src/network/utils/mac64-address.cc -> build/src/network/utils/mac64-address.cc.1.o
+[866/975] cxx: src/network/utils/llc-snap-header.cc -> build/src/network/utils/llc-snap-header.cc.1.o
+[867/975] cxx: src/network/utils/packet-socket.cc -> build/src/network/utils/packet-socket.cc.1.o
+[868/975] cxx: src/network/helper/net-device-container.cc -> build/src/network/helper/net-device-container.cc.1.o
+[869/975] cxx: src/point-to-point/model/point-to-point-channel.cc -> build/src/point-to-point/model/point-to-point-channel.cc.1.o
+[870/975] cxx: src/point-to-point/model/point-to-point-remote-channel.cc -> build/src/point-to-point/model/point-to-point-remote-channel.cc.1.o
+[871/975] cxx: src/point-to-point/model/qbb-channel.cc -> build/src/point-to-point/model/qbb-channel.cc.1.o
+[872/975] cxx: src/stats/model/omnet-data-output.cc -> build/src/stats/model/omnet-data-output.cc.1.o
+[873/975] cxx: src/tools/model/event-garbage-collector.cc -> build/src/tools/model/event-garbage-collector.cc.1.o
+[874/975] cxx: scratch/third.cc -> build/scratch/third.cc.2.o
+[875/975] cxx: scratch/subdir/scratch-simulator-subdir.cc -> build/scratch/subdir/scratch-simulator-subdir.cc.3.o
+[876/975] cxx: src/point-to-point/model/qbb-header.cc -> build/src/point-to-point/model/qbb-header.cc.1.o
+[877/975] cxx: src/network/helper/trace-helper.cc -> build/src/network/helper/trace-helper.cc.1.o
+[878/975] cxx: src/network/utils/pcap-file-wrapper.cc -> build/src/network/utils/pcap-file-wrapper.cc.1.o
+[879/975] cxx: src/network/utils/ethernet-trailer.cc -> build/src/network/utils/ethernet-trailer.cc.1.o
+[880/975] cxx: src/network/utils/ethernet-header.cc -> build/src/network/utils/ethernet-header.cc.1.o
+In file included from ../scratch/third.cc:38:0:
+./ns3/sim-setting.h: In member function 'void SimSetting::Serialize(FILE*)':
+./ns3/sim-setting.h:21:9: warning: ignoring return value of 'size_t fwrite(const void*, size_t, size_t, FILE*)', declared with attribute warn_unused_result [-Wunused-result]
+   fwrite(&len, sizeof(len), 1, file);
+   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./ns3/sim-setting.h:24:11: warning: ignoring return value of 'size_t fwrite(const void*, size_t, size_t, FILE*)', declared with attribute warn_unused_result [-Wunused-result]
+     fwrite(&i.first, sizeof(i.first), 1, file);
+     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./ns3/sim-setting.h:25:11: warning: ignoring return value of 'size_t fwrite(const void*, size_t, size_t, FILE*)', declared with attribute warn_unused_result [-Wunused-result]
+     fwrite(&j.first, sizeof(j.first), 1, file);
+     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./ns3/sim-setting.h:26:11: warning: ignoring return value of 'size_t fwrite(const void*, size_t, size_t, FILE*)', declared with attribute warn_unused_result [-Wunused-result]
+     fwrite(&j.second, sizeof(j.second), 1, file);
+     ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./ns3/sim-setting.h:29:9: warning: ignoring return value of 'size_t fwrite(const void*, size_t, size_t, FILE*)', declared with attribute warn_unused_result [-Wunused-result]
+   fwrite(&win, sizeof(win), 1, file);
+   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[881/975] cxx: src/network/model/tag-buffer.cc -> build/src/network/model/tag-buffer.cc.1.o
+[882/975] cxx: src/network/model/net-device.cc -> build/src/network/model/net-device.cc.1.o
+[883/975] cxx: src/network/model/application.cc -> build/src/network/model/application.cc.1.o
+[884/975] cxx: src/mpi/model/mpi-interface.cc -> build/src/mpi/model/mpi-interface.cc.1.o
+[885/975] cxx: src/internet/helper/internet-stack-helper.cc -> build/src/internet/helper/internet-stack-helper.cc.1.o
+[886/975] cxx: src/internet/model/ipv6.cc -> build/src/internet/model/ipv6.cc.1.o
+[887/975] cxx: src/internet/model/ipv4-routing-protocol.cc -> build/src/internet/model/ipv4-routing-protocol.cc.1.o
+[888/975] cxx: src/internet/model/tcp-newreno.cc -> build/src/internet/model/tcp-newreno.cc.1.o
+[889/975] cxx: src/internet/model/tcp-reno.cc -> build/src/internet/model/tcp-reno.cc.1.o
+[890/975] cxx: src/internet/model/ipv6-option-demux.cc -> build/src/internet/model/ipv6-option-demux.cc.1.o
+[891/975] cxx: src/internet/model/ipv6-extension-demux.cc -> build/src/internet/model/ipv6-extension-demux.cc.1.o
+[892/975] cxx: src/internet/model/icmpv4-l4-protocol.cc -> build/src/internet/model/icmpv4-l4-protocol.cc.1.o
+[893/975] cxx: src/internet/model/arp-header.cc -> build/src/internet/model/arp-header.cc.1.o
+[894/975] cxx: src/internet/model/ipv4-interface.cc -> build/src/internet/model/ipv4-interface.cc.1.o
+[895/975] cxx: src/internet/model/ip-l4-protocol.cc -> build/src/internet/model/ip-l4-protocol.cc.1.o
+[896/975] cxx: src/core/model/hash-murmur3.cc -> build/src/core/model/hash-murmur3.cc.1.o
+[897/975] cxx: src/core/model/names.cc -> build/src/core/model/names.cc.1.o
+[898/975] cxx: src/core/model/attribute-construction-list.cc -> build/src/core/model/attribute-construction-list.cc.1.o
+[899/975] cxx: src/core/model/synchronizer.cc -> build/src/core/model/synchronizer.cc.1.o
+[900/975] cxx: src/core/model/calendar-scheduler.cc -> build/src/core/model/calendar-scheduler.cc.1.o
+[901/975] cxx: src/applications/helper/rdma-client-helper.cc -> build/src/applications/helper/rdma-client-helper.cc.1.o
+[902/975] cxx: src/applications/model/packet-loss-counter.cc -> build/src/applications/model/packet-loss-counter.cc.1.o
+[903/975] cxx: src/applications/model/radvd.cc -> build/src/applications/model/radvd.cc.1.o
+[904/975] cxx: src/applications/helper/on-off-helper.cc -> build/src/applications/helper/on-off-helper.cc.1.o
+[905/975] cxx: src/applications/helper/udp-client-server-helper.cc -> build/src/applications/helper/udp-client-server-helper.cc.1.o
+[906/975] cxx: src/applications/model/rdma-client.cc -> build/src/applications/model/rdma-client.cc.1.o
+[907/975] cxx: src/core/model/random-variable.cc -> build/src/core/model/random-variable.cc.1.o
+[908/975] cxx: src/core/model/type-name.cc -> build/src/core/model/type-name.cc.1.o
+[909/975] cxx: src/core/model/boolean.cc -> build/src/core/model/boolean.cc.1.o
+[910/975] cxx: src/core/model/double.cc -> build/src/core/model/double.cc.1.o
+[911/975] cxx: src/core/model/fatal-impl.cc -> build/src/core/model/fatal-impl.cc.1.o
+[912/975] cxx: src/core/model/hash-function.cc -> build/src/core/model/hash-function.cc.1.o
+[913/975] cxx: src/internet/model/tcp-l4-protocol.cc -> build/src/internet/model/tcp-l4-protocol.cc.1.o
+[914/975] cxx: src/internet/model/ipv6-extension-header.cc -> build/src/internet/model/ipv6-extension-header.cc.1.o
+[915/975] cxx: src/internet/model/tcp-option.cc -> build/src/internet/model/tcp-option.cc.1.o
+[916/975] cxx: src/internet/model/ipv6-raw-socket-factory.cc -> build/src/internet/model/ipv6-raw-socket-factory.cc.1.o
+[917/975] cxx: src/internet/helper/internet-trace-helper.cc -> build/src/internet/helper/internet-trace-helper.cc.1.o
+[918/975] cxx: src/mpi/model/mpi-receiver.cc -> build/src/mpi/model/mpi-receiver.cc.1.o
+[919/975] cxx: src/network/model/address.cc -> build/src/network/model/address.cc.1.o
+[920/975] cxx: src/network/model/packet-metadata.cc -> build/src/network/model/packet-metadata.cc.1.o
+[921/975] cxx: src/network/utils/error-model.cc -> build/src/network/utils/error-model.cc.1.o
+[922/975] cxx: src/network/utils/inet6-socket-address.cc -> build/src/network/utils/inet6-socket-address.cc.1.o
+[923/975] cxx: src/network/utils/packetbb.cc -> build/src/network/utils/packetbb.cc.1.o
+[924/975] cxx: src/network/utils/red-queue.cc -> build/src/network/utils/red-queue.cc.1.o
+[925/975] cxx: src/network/utils/int-header.cc -> build/src/network/utils/int-header.cc.1.o
+[926/975] cxx: src/point-to-point/helper/qbb-helper.cc -> build/src/point-to-point/helper/qbb-helper.cc.1.o
+[927/975] cxx: src/point-to-point/model/qbb-remote-channel.cc -> build/src/point-to-point/model/qbb-remote-channel.cc.1.o
+[928/975] cxx: src/stats/model/data-calculator.cc -> build/src/stats/model/data-calculator.cc.1.o
+[929/975] cxx: utils/bench-packets.cc -> build/utils/bench-packets.cc.3.o
+In file included from ../src/point-to-point/helper/qbb-helper.h:30:0,
+                 from ../src/point-to-point/helper/qbb-helper.cc:40:
+./ns3/trace-format.h: In member function 'void ns3::TraceFormat::Serialize(FILE*)':
+./ns3/trace-format.h:68:9: warning: ignoring return value of 'size_t fwrite(const void*, size_t, size_t, FILE*)', declared with attribute warn_unused_result [-Wunused-result]
+   fwrite(this, sizeof(TraceFormat), 1, file);
+   ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[930/975] cxx: src/point-to-point/model/switch-mmu.cc -> build/src/point-to-point/model/switch-mmu.cc.1.o
+[931/975] cxx: src/point-to-point/model/rdma-hw.cc -> build/src/point-to-point/model/rdma-hw.cc.1.o
+[932/975] cxx: src/point-to-point/model/pause-header.cc -> build/src/point-to-point/model/pause-header.cc.1.o
+[933/975] cxx: src/network/utils/radiotap-header.cc -> build/src/network/utils/radiotap-header.cc.1.o
+[934/975] cxx: src/network/utils/pcap-file.cc -> build/src/network/utils/pcap-file.cc.1.o
+[935/975] cxx: src/network/utils/packet-socket-factory.cc -> build/src/network/utils/packet-socket-factory.cc.1.o
+[936/975] cxx: src/network/utils/packet-burst.cc -> build/src/network/utils/packet-burst.cc.1.o
+[937/975] cxx: src/network/utils/output-stream-wrapper.cc -> build/src/network/utils/output-stream-wrapper.cc.1.o
+[938/975] cxx: src/network/utils/ipv4-address.cc -> build/src/network/utils/ipv4-address.cc.1.o
+[939/975] cxx: src/network/utils/drop-tail-queue.cc -> build/src/network/utils/drop-tail-queue.cc.1.o
+[940/975] cxx: src/network/model/trailer.cc -> build/src/network/model/trailer.cc.1.o
+[941/975] cxx: src/network/model/socket-factory.cc -> build/src/network/model/socket-factory.cc.1.o
+[942/975] cxx: src/network/model/node-list.cc -> build/src/network/model/node-list.cc.1.o
+[943/975] cxx: src/network/model/nix-vector.cc -> build/src/network/model/nix-vector.cc.1.o
+[944/975] cxxshlib: build/src/core/model/time.cc.1.o build/src/core/model/event-id.cc.1.o build/src/core/model/scheduler.cc.1.o build/src/core/model/list-scheduler.cc.1.o build/src/core/model/map-scheduler.cc.1.o build/src/core/model/heap-scheduler.cc.1.o build/src/core/model/calendar-scheduler.cc.1.o build/src/core/model/event-impl.cc.1.o build/src/core/model/simulator.cc.1.o build/src/core/model/simulator-impl.cc.1.o build/src/core/model/default-simulator-impl.cc.1.o build/src/core/model/timer.cc.1.o build/src/core/model/watchdog.cc.1.o build/src/core/model/synchronizer.cc.1.o build/src/core/model/make-event.cc.1.o build/src/core/model/log.cc.1.o build/src/core/model/breakpoint.cc.1.o build/src/core/model/type-id.cc.1.o build/src/core/model/attribute-construction-list.cc.1.o build/src/core/model/object-base.cc.1.o build/src/core/model/ref-count-base.cc.1.o build/src/core/model/object.cc.1.o build/src/core/model/test.cc.1.o build/src/core/model/random-variable.cc.1.o build/src/core/model/random-variable-stream.cc.1.o build/src/core/model/rng-seed-manager.cc.1.o build/src/core/model/rng-stream.cc.1.o build/src/core/model/command-line.cc.1.o build/src/core/model/type-name.cc.1.o build/src/core/model/attribute.cc.1.o build/src/core/model/boolean.cc.1.o build/src/core/model/integer.cc.1.o build/src/core/model/uinteger.cc.1.o build/src/core/model/enum.cc.1.o build/src/core/model/double.cc.1.o build/src/core/model/int64x64.cc.1.o build/src/core/model/string.cc.1.o build/src/core/model/pointer.cc.1.o build/src/core/model/object-ptr-container.cc.1.o build/src/core/model/object-factory.cc.1.o build/src/core/model/global-value.cc.1.o build/src/core/model/trace-source-accessor.cc.1.o build/src/core/model/config.cc.1.o build/src/core/model/callback.cc.1.o build/src/core/model/names.cc.1.o build/src/core/model/vector.cc.1.o build/src/core/model/fatal-impl.cc.1.o build/src/core/model/system-path.cc.1.o build/src/core/model/hash-function.cc.1.o build/src/core/model/hash-murmur3.cc.1.o build/src/core/model/hash-fnv.cc.1.o build/src/core/model/hash.cc.1.o build/src/core/model/unix-system-wall-clock-ms.cc.1.o build/src/core/model/int64x64-128.cc.1.o build/src/core/model/realtime-simulator-impl.cc.1.o build/src/core/model/wall-clock-synchronizer.cc.1.o build/src/core/model/system-thread.cc.1.o build/src/core/model/unix-fd-reader.cc.1.o build/src/core/model/unix-system-mutex.cc.1.o build/src/core/model/unix-system-condition.cc.1.o -> build/libns3.18-core-optimized.so
+[945/975] pcfile: build/src/bridge/libns3.18-bridge-optimized.pc
+[946/975] pcfile: build/src/core/libns3.18-core-optimized.pc
+[947/975] pcfile: build/src/mpi/libns3.18-mpi-optimized.pc
+[948/975] pcfile: build/src/stats/libns3.18-stats-optimized.pc
+[949/975] pcfile: build/src/tools/libns3.18-tools-optimized.pc
+[950/975] pcfile: build/src/network/libns3.18-network-optimized.pc
+[951/975] pcfile: build/src/config-store/libns3.18-config-store-optimized.pc
+[952/975] pcfile: build/src/point-to-point/libns3.18-point-to-point-optimized.pc
+[953/975] pcfile: build/src/applications/libns3.18-applications-optimized.pc
+[954/975] pcfile: build/src/internet/libns3.18-internet-optimized.pc
+[956/975] cxxprogram: build/utils/bench-simulator.cc.2.o -> build/utils/ns3.18-bench-simulator-optimized
+[956/975] cxxshlib: build/src/network/model/address.cc.1.o build/src/network/model/application.cc.1.o build/src/network/model/buffer.cc.1.o build/src/network/model/byte-tag-list.cc.1.o build/src/network/model/channel.cc.1.o build/src/network/model/channel-list.cc.1.o build/src/network/model/chunk.cc.1.o build/src/network/model/header.cc.1.o build/src/network/model/nix-vector.cc.1.o build/src/network/model/node.cc.1.o build/src/network/model/node-list.cc.1.o build/src/network/model/net-device.cc.1.o build/src/network/model/packet.cc.1.o build/src/network/model/packet-metadata.cc.1.o build/src/network/model/packet-tag-list.cc.1.o build/src/network/model/socket.cc.1.o build/src/network/model/socket-factory.cc.1.o build/src/network/model/tag.cc.1.o build/src/network/model/tag-buffer.cc.1.o build/src/network/model/trailer.cc.1.o build/src/network/utils/address-utils.cc.1.o build/src/network/utils/data-rate.cc.1.o build/src/network/utils/drop-tail-queue.cc.1.o build/src/network/utils/error-model.cc.1.o build/src/network/utils/ethernet-header.cc.1.o build/src/network/utils/ethernet-trailer.cc.1.o build/src/network/utils/flow-id-tag.cc.1.o build/src/network/utils/inet-socket-address.cc.1.o build/src/network/utils/inet6-socket-address.cc.1.o build/src/network/utils/ipv4-address.cc.1.o build/src/network/utils/ipv6-address.cc.1.o build/src/network/utils/mac48-address.cc.1.o build/src/network/utils/mac64-address.cc.1.o build/src/network/utils/llc-snap-header.cc.1.o build/src/network/utils/output-stream-wrapper.cc.1.o build/src/network/utils/packetbb.cc.1.o build/src/network/utils/packet-burst.cc.1.o build/src/network/utils/packet-socket.cc.1.o build/src/network/utils/packet-socket-address.cc.1.o build/src/network/utils/packet-socket-factory.cc.1.o build/src/network/utils/pcap-file.cc.1.o build/src/network/utils/pcap-file-wrapper.cc.1.o build/src/network/utils/queue.cc.1.o build/src/network/utils/radiotap-header.cc.1.o build/src/network/utils/red-queue.cc.1.o build/src/network/utils/simple-channel.cc.1.o build/src/network/utils/simple-net-device.cc.1.o build/src/network/utils/broadcom-egress-queue.cc.1.o build/src/network/helper/application-container.cc.1.o build/src/network/helper/net-device-container.cc.1.o build/src/network/helper/node-container.cc.1.o build/src/network/helper/packet-socket-helper.cc.1.o build/src/network/helper/trace-helper.cc.1.o build/src/network/helper/leaky-bucket-helper.cc.1.o build/src/network/utils/leaky-bucket.cc.1.o build/src/network/utils/custom-header.cc.1.o build/src/network/utils/int-header.cc.1.o -> build/libns3.18-network-optimized.so
+[957/975] cxxshlib: build/src/mpi/model/distributed-simulator-impl.cc.1.o build/src/mpi/model/mpi-interface.cc.1.o build/src/mpi/model/mpi-receiver.cc.1.o -> build/libns3.18-mpi-optimized.so
+[958/975] cxxshlib: build/src/config-store/model/attribute-iterator.cc.1.o build/src/config-store/model/config-store.cc.1.o build/src/config-store/model/attribute-default-iterator.cc.1.o build/src/config-store/model/file-config.cc.1.o build/src/config-store/model/raw-text-config.cc.1.o -> build/libns3.18-config-store-optimized.so
+[959/975] cxxshlib: build/src/stats/model/data-calculator.cc.1.o build/src/stats/model/packet-data-calculators.cc.1.o build/src/stats/model/time-data-calculators.cc.1.o build/src/stats/model/data-output-interface.cc.1.o build/src/stats/model/omnet-data-output.cc.1.o build/src/stats/model/data-collector.cc.1.o -> build/libns3.18-stats-optimized.so
+[960/975] cxxprogram: build/utils/bench-packets.cc.3.o -> build/utils/ns3.18-bench-packets-optimized
+[961/975] cxxshlib: build/src/bridge/model/bridge-net-device.cc.1.o build/src/bridge/model/bridge-channel.cc.1.o build/src/bridge/helper/bridge-helper.cc.1.o -> build/libns3.18-bridge-optimized.so
+[962/975] cxxshlib: build/src/tools/model/event-garbage-collector.cc.1.o build/src/tools/model/gnuplot.cc.1.o build/src/tools/model/delay-jitter-estimation.cc.1.o -> build/libns3.18-tools-optimized.so
+[963/975] cxxshlib: build/src/internet/model/ip-l4-protocol.cc.1.o build/src/internet/model/udp-header.cc.1.o build/src/internet/model/tcp-header.cc.1.o build/src/internet/model/ipv4-interface.cc.1.o build/src/internet/model/ipv4-l3-protocol.cc.1.o build/src/internet/model/ipv4-end-point.cc.1.o build/src/internet/model/udp-l4-protocol.cc.1.o build/src/internet/model/tcp-l4-protocol.cc.1.o build/src/internet/model/arp-header.cc.1.o build/src/internet/model/arp-cache.cc.1.o build/src/internet/model/arp-l3-protocol.cc.1.o build/src/internet/model/udp-socket-impl.cc.1.o build/src/internet/model/ipv4-end-point-demux.cc.1.o build/src/internet/model/udp-socket-factory-impl.cc.1.o build/src/internet/model/tcp-socket-factory-impl.cc.1.o build/src/internet/model/pending-data.cc.1.o build/src/internet/model/rtt-estimator.cc.1.o build/src/internet/model/ipv4-raw-socket-factory-impl.cc.1.o build/src/internet/model/ipv4-raw-socket-impl.cc.1.o build/src/internet/model/icmpv4.cc.1.o build/src/internet/model/icmpv4-l4-protocol.cc.1.o build/src/internet/model/loopback-net-device.cc.1.o build/src/internet/model/ndisc-cache.cc.1.o build/src/internet/model/ipv6-interface.cc.1.o build/src/internet/model/icmpv6-header.cc.1.o build/src/internet/model/ipv6-l3-protocol.cc.1.o build/src/internet/model/ipv6-end-point.cc.1.o build/src/internet/model/ipv6-end-point-demux.cc.1.o build/src/internet/model/ipv6-raw-socket-factory-impl.cc.1.o build/src/internet/model/ipv6-raw-socket-impl.cc.1.o build/src/internet/model/ipv6-autoconfigured-prefix.cc.1.o build/src/internet/model/ipv6-extension.cc.1.o build/src/internet/model/ipv6-extension-header.cc.1.o build/src/internet/model/ipv6-extension-demux.cc.1.o build/src/internet/model/ipv6-option.cc.1.o build/src/internet/model/ipv6-option-header.cc.1.o build/src/internet/model/ipv6-option-demux.cc.1.o build/src/internet/model/icmpv6-l4-protocol.cc.1.o build/src/internet/model/tcp-socket-base.cc.1.o build/src/internet/model/tcp-rfc793.cc.1.o build/src/internet/model/tcp-tahoe.cc.1.o build/src/internet/model/tcp-reno.cc.1.o build/src/internet/model/tcp-newreno.cc.1.o build/src/internet/model/tcp-rx-buffer.cc.1.o build/src/internet/model/tcp-tx-buffer.cc.1.o build/src/internet/model/tcp-option.cc.1.o build/src/internet/model/tcp-option-end.cc.1.o build/src/internet/model/tcp-option-no-op.cc.1.o build/src/internet/model/tcp-option-mss.cc.1.o build/src/internet/model/tcp-option-winscale.cc.1.o build/src/internet/model/tcp-option-sack-permitted.cc.1.o build/src/internet/model/tcp-option-sack.cc.1.o build/src/internet/model/tcp-option-ts.cc.1.o build/src/internet/model/ipv4-packet-info-tag.cc.1.o build/src/internet/model/ipv6-packet-info-tag.cc.1.o build/src/internet/model/ipv4-interface-address.cc.1.o build/src/internet/model/ipv4-address-generator.cc.1.o build/src/internet/model/ipv4-header.cc.1.o build/src/internet/model/ipv4-route.cc.1.o build/src/internet/model/ipv4-routing-protocol.cc.1.o build/src/internet/model/udp-socket.cc.1.o build/src/internet/model/udp-socket-factory.cc.1.o build/src/internet/model/tcp-socket.cc.1.o build/src/internet/model/tcp-socket-factory.cc.1.o build/src/internet/model/ipv4.cc.1.o build/src/internet/model/ipv4-raw-socket-factory.cc.1.o build/src/internet/model/ipv6-header.cc.1.o build/src/internet/model/ipv6-interface-address.cc.1.o build/src/internet/model/ipv6-route.cc.1.o build/src/internet/model/ipv6.cc.1.o build/src/internet/model/ipv6-raw-socket-factory.cc.1.o build/src/internet/model/ipv6-routing-protocol.cc.1.o build/src/internet/model/ipv4-list-routing.cc.1.o build/src/internet/model/ipv6-list-routing.cc.1.o build/src/internet/helper/ipv4-list-routing-helper.cc.1.o build/src/internet/helper/ipv6-list-routing-helper.cc.1.o build/src/internet/model/ipv4-static-routing.cc.1.o build/src/internet/model/ipv4-routing-table-entry.cc.1.o build/src/internet/model/ipv6-static-routing.cc.1.o build/src/internet/model/ipv6-routing-table-entry.cc.1.o build/src/internet/helper/ipv4-static-routing-helper.cc.1.o build/src/internet/helper/ipv6-static-routing-helper.cc.1.o build/src/internet/model/global-router-interface.cc.1.o build/src/internet/model/global-route-manager.cc.1.o build/src/internet/model/global-route-manager-impl.cc.1.o build/src/internet/model/candidate-queue.cc.1.o build/src/internet/model/ipv4-global-routing.cc.1.o build/src/internet/helper/ipv4-global-routing-helper.cc.1.o build/src/internet/helper/internet-stack-helper.cc.1.o build/src/internet/helper/internet-trace-helper.cc.1.o build/src/internet/helper/ipv4-address-helper.cc.1.o build/src/internet/helper/ipv4-interface-container.cc.1.o build/src/internet/helper/ipv4-routing-helper.cc.1.o build/src/internet/helper/ipv6-address-helper.cc.1.o build/src/internet/helper/ipv6-interface-container.cc.1.o build/src/internet/helper/ipv6-routing-helper.cc.1.o build/src/internet/model/ipv6-address-generator.cc.1.o build/src/internet/model/seq-ts-header.cc.1.o -> build/libns3.18-internet-optimized.so
+[964/975] cxxshlib: build/src/point-to-point/model/point-to-point-net-device.cc.1.o build/src/point-to-point/model/point-to-point-channel.cc.1.o build/src/point-to-point/model/point-to-point-remote-channel.cc.1.o build/src/point-to-point/model/ppp-header.cc.1.o build/src/point-to-point/helper/point-to-point-helper.cc.1.o build/src/point-to-point/helper/qbb-helper.cc.1.o build/src/point-to-point/model/qbb-net-device.cc.1.o build/src/point-to-point/model/pause-header.cc.1.o build/src/point-to-point/model/cn-header.cc.1.o build/src/point-to-point/model/qbb-header.cc.1.o build/src/point-to-point/model/qbb-channel.cc.1.o build/src/point-to-point/model/qbb-remote-channel.cc.1.o build/src/point-to-point/model/rdma-driver.cc.1.o build/src/point-to-point/model/rdma-queue-pair.cc.1.o build/src/point-to-point/model/rdma-hw.cc.1.o build/src/point-to-point/model/switch-node.cc.1.o build/src/point-to-point/model/switch-mmu.cc.1.o build/src/point-to-point/model/pint.cc.1.o -> build/libns3.18-point-to-point-optimized.so
+[965/975] cxxshlib: build/src/applications/model/bulk-send-application.cc.1.o build/src/applications/model/onoff-application.cc.1.o build/src/applications/model/packet-sink.cc.1.o build/src/applications/model/ping6.cc.1.o build/src/applications/model/radvd.cc.1.o build/src/applications/model/radvd-interface.cc.1.o build/src/applications/model/radvd-prefix.cc.1.o build/src/applications/model/udp-client.cc.1.o build/src/applications/model/udp-server.cc.1.o build/src/applications/model/udp-trace-client.cc.1.o build/src/applications/model/packet-loss-counter.cc.1.o build/src/applications/model/udp-echo-client.cc.1.o build/src/applications/model/udp-echo-server.cc.1.o build/src/applications/model/v4ping.cc.1.o build/src/applications/helper/bulk-send-helper.cc.1.o build/src/applications/helper/on-off-helper.cc.1.o build/src/applications/helper/packet-sink-helper.cc.1.o build/src/applications/helper/ping6-helper.cc.1.o build/src/applications/helper/udp-client-server-helper.cc.1.o build/src/applications/helper/udp-echo-helper.cc.1.o build/src/applications/helper/v4ping-helper.cc.1.o build/src/applications/model/rdma-client.cc.1.o build/src/applications/helper/rdma-client-helper.cc.1.o -> build/libns3.18-applications-optimized.so
+[966/975] cxxprogram: build/scratch/third.cc.2.o -> build/scratch/third
+[967/975] cxxprogram: build/utils/test-runner.cc.1.o -> build/utils/ns3.18-test-runner-optimized
+[969/975] cxxprogram: build/scratch/scratch-simulator.cc.1.o -> build/scratch/scratch-simulator
+[969/975] cxxprogram: build/scratch/subdir/scratch-simulator-subdir.cc.3.o -> build/scratch/subdir/subdir
+[970/975] cxx: src/emu/model/emu-sock-creator.cc -> build/src/emu/model/emu-sock-creator.cc.4.o
+[971/975] cxx: src/emu/model/emu-encode-decode.cc -> build/src/emu/model/emu-encode-decode.cc.4.o
+[972/975] cxxprogram: build/src/emu/model/emu-sock-creator.cc.4.o build/src/emu/model/emu-encode-decode.cc.4.o -> build/src/emu/ns3.18-emu-sock-creator-optimized
+[973/975] cxx: src/tap-bridge/model/tap-creator.cc -> build/src/tap-bridge/model/tap-creator.cc.4.o
+[974/975] cxx: src/tap-bridge/model/tap-encode-decode.cc -> build/src/tap-bridge/model/tap-encode-decode.cc.4.o
+[975/975] cxxprogram: build/src/tap-bridge/model/tap-creator.cc.4.o build/src/tap-bridge/model/tap-encode-decode.cc.4.o -> build/src/tap-bridge/ns3.18-tap-creator-optimized
+Waf: Leaving directory `/opt/msc-network-congestion/build-src/simulation/build'
+'build' finished successfully (1m55.989s)
+
+Modules built:
+applications              bridge                    config-store             
+core                      internet                  mpi                      
+network                   point-to-point            stats                    
+tools                    
+
+Modules not built (see ns-3 tutorial for explanation):
+click                     openflow                  visualizer               
+

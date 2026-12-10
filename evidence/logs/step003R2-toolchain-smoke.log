@@ -1,0 +1,12 @@
+uid=62053 gid=62053 groups=62053
+Python 2.7.15
+CC=/opt/msc-network-congestion/toolchain/legacy/bin/x86_64-conda_cos6-linux-gnu-cc
+CXX=/opt/msc-network-congestion/toolchain/legacy/bin/x86_64-conda_cos6-linux-gnu-c++
+x86_64-conda_cos6-linux-gnu-cc (crosstool-NG 1.23.0.450-d54ae) 7.3.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+x86_64-conda_cos6-linux-gnu-c++ (crosstool-NG 1.23.0.450-d54ae) 7.3.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+C compiler: PASSED
+C++ compiler: PASSED
+Python 2.7: PASSED
+ALL TOOLCHAIN SMOKE TESTS PASSED

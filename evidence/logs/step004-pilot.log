@@ -1,0 +1,39 @@
+MODEL nsu_proxy: 16 hosts, 32 switch ports
+[1/18] nsu_proxy / all_reduce / dcqcn (224 flows)
+  Completed: 224/224; FCT p95 us: 61.127; queue max KB bin: 424; PFC pause frames: 0; wall seconds: 1.24
+[2/18] nsu_proxy / all_reduce / timely (224 flows)
+  Completed: 224/224; FCT p95 us: 61.784; queue max KB bin: 427; PFC pause frames: 0; wall seconds: 1.17
+[3/18] nsu_proxy / all_reduce / hpcc (224 flows)
+  Completed: 224/224; FCT p95 us: 88.771; queue max KB bin: 263; PFC pause frames: 0; wall seconds: 1.16
+[4/18] nsu_proxy / many_to_one / dcqcn (15 flows)
+  Completed: 15/15; FCT p95 us: 256.354; queue max KB bin: 1724; PFC pause frames: 0; wall seconds: 0.84
+[5/18] nsu_proxy / many_to_one / timely (15 flows)
+  Completed: 15/15; FCT p95 us: 259.365; queue max KB bin: 1738; PFC pause frames: 0; wall seconds: 0.85
+[6/18] nsu_proxy / many_to_one / hpcc (15 flows)
+  Completed: 15/15; FCT p95 us: 292.684; queue max KB bin: 764; PFC pause frames: 0; wall seconds: 0.80
+[7/18] nsu_proxy / background / dcqcn (128 flows)
+  Completed: 128/128; FCT p95 us: 273.194; queue max KB bin: 1628; PFC pause frames: 0; wall seconds: 1.44
+[8/18] nsu_proxy / background / timely (128 flows)
+  Completed: 128/128; FCT p95 us: 276.82; queue max KB bin: 1688; PFC pause frames: 0; wall seconds: 1.27
+[9/18] nsu_proxy / background / hpcc (128 flows)
+  Completed: 128/128; FCT p95 us: 512.376; queue max KB bin: 170; PFC pause frames: 0; wall seconds: 1.21
+MODEL multi_plane: 64 hosts, 128 switch ports
+[10/18] multi_plane / all_reduce / dcqcn (896 flows)
+  Completed: 896/896; FCT p95 us: 98.965; queue max KB bin: 1466; PFC pause frames: 0; wall seconds: 3.30
+[11/18] multi_plane / all_reduce / timely (896 flows)
+  Completed: 896/896; FCT p95 us: 101.897; queue max KB bin: 1486; PFC pause frames: 0; wall seconds: 2.96
+[12/18] multi_plane / all_reduce / hpcc (896 flows)
+  Completed: 896/896; FCT p95 us: 156.96; queue max KB bin: 456; PFC pause frames: 0; wall seconds: 2.95
+[13/18] multi_plane / many_to_one / dcqcn (63 flows)
+  Completed: 63/63; FCT p95 us: 1072.357; queue max KB bin: 9899; PFC pause frames: 3; wall seconds: 1.12
+[14/18] multi_plane / many_to_one / timely (63 flows)
+  Completed: 63/63; FCT p95 us: 1085.184; queue max KB bin: 9975; PFC pause frames: 5; wall seconds: 1.07
+[15/18] multi_plane / many_to_one / hpcc (63 flows)
+  Completed: 63/63; FCT p95 us: 1176.734; queue max KB bin: 4184; PFC pause frames: 0; wall seconds: 1.10
+[16/18] multi_plane / background / dcqcn (512 flows)
+  Completed: 512/512; FCT p95 us: 362.021; queue max KB bin: 3751; PFC pause frames: 0; wall seconds: 4.29
+[17/18] multi_plane / background / timely (512 flows)
+  Completed: 512/512; FCT p95 us: 347.28; queue max KB bin: 4091; PFC pause frames: 0; wall seconds: 4.19
+[18/18] multi_plane / background / hpcc (512 flows)
+  Completed: 512/512; FCT p95 us: 657.784; queue max KB bin: 310; PFC pause frames: 0; wall seconds: 3.28
+PILOT MATRIX EXECUTION COMPLETE

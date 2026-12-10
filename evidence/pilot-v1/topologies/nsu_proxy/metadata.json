@@ -1,0 +1,19 @@
+{
+  "hosts": 16,
+  "racks": 4,
+  "spines": 2,
+  "planes": 1,
+  "link_count": 24,
+  "switch_count": 6,
+  "switch_ports": 32,
+  "bandwidth_gbps": 100,
+  "propagation_delay_us": 1,
+  "oversubscription": "2:1",
+  "plane_spines": [
+    [
+      20,
+      21
+    ]
+  ],
+  "status": "provisional_model_assumptions"
+}

@@ -1,0 +1,38 @@
+upstream-source.tar.gz: OK
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/toolchain/downloads/micromamba.tar.bz2: OK
+Pinned source extraction: PASSED
+/opt/msc-network-congestion/.step007.Z0raJa/clean-reproduction/toolchain/bin/micromamba: OK
+2.10.0
+Installing exact pinned dependency versions
+Copying existing project-local package cache
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+error    libmamba Could not solve for environment specs
+    The following package could not be installed
+    └─ "/opt/msc-network-congestion/toolchain/legacy" =* * does not exist (perhaps a typo or a missing channel).
+critical libmamba Could not solve for environment specs
+Offline attempt failed; preserving partial environment
+Fetch Shard Index for conda-forge/linux-64                                                      ⧖ Starting
+Fetch Shard Index for conda-forge/linux-64                                                ✔ Done (0.2 sec)
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+Fetch Shard Index for conda-forge/noarch                                                  ✔ Done (0.4 sec)
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                    ✔ Done (13.2 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (1.0 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.0 sec)
+error    libmamba Could not solve for environment specs
+    The following package could not be installed
+    └─ "/opt/msc-network-congestion/toolchain/legacy" =* * does not exist (perhaps a typo or a missing channel).
+critical libmamba Could not solve for environment specs
